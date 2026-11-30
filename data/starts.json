@@ -1,0 +1,2718 @@
+{
+ "version": 1,
+ "note": "出だしの反射。GABA のレッスン記録（188 回・2023-09〜2026-11）に実際に出た「主語（助動詞）動詞」の出だし。例文はレッスンで先生が書いた文（短くしたものもある）。s=主語・t=時（past 過去／now 今／perf 過去から今／fut 未来／if 空想＝印はどれも光らない）・neg=打ち消し・tag=印の下の一言・hide=問題の面で主語を出さない（主語えらび）・alt=もう一つの言い方。",
+ "steps": [
+  {
+   "no": 1,
+   "name": "主語えらび",
+   "sub": "I か It か。日本語に主語が無いときに、人の話か物ごとの話かを決める"
+  },
+  {
+   "no": 2,
+   "name": "I ＋ した",
+   "sub": "週末の話はここから。I went が記録でいちばん多い"
+  },
+  {
+   "no": 3,
+   "name": "I ＋ 気持ち・いつも",
+   "sub": "現在形で言うのは、気持ち・状態・いつもの習慣だけ"
+  },
+  {
+   "no": 4,
+   "name": "I'm 〜",
+   "sub": "いまの自分の様子。I の次にいちばん多かった形"
+  },
+  {
+   "no": 5,
+   "name": "I've 〜 / I haven't 〜",
+   "sub": "過去から今までつながっている話。もう・ずっと・まだ"
+  },
+  {
+   "no": 6,
+   "name": "これからの話",
+   "sub": "I'll・I'm going to・I might。約束、決めた予定、かもしれない"
+  },
+  {
+   "no": 7,
+   "name": "〜ない",
+   "sub": "I don't・I didn't・I couldn't。打ち消しは記録に 100 回近く出る"
+  },
+  {
+   "no": 8,
+   "name": "助動詞をはさむ",
+   "sub": "〜したい・しなきゃ・できる・したほうがいい・空想"
+  },
+  {
+   "no": 9,
+   "name": "It / There",
+   "sub": "物ごとの説明。映画・店・天気・「〜がある」"
+  },
+  {
+   "no": 10,
+   "name": "人の話（He・She・We・They）",
+   "sub": "家族・友だち・絵の中の人。3 人称は s が付く"
+  }
+ ],
+ "items": [
+  {
+   "id": "s1-it-takes",
+   "step": 1,
+   "s": "It",
+   "t": "now",
+   "j": "10 分かかる",
+   "en": "It takes",
+   "kana": "イット テイクス",
+   "ex": {
+    "en": "It takes about 10 minutes to cook.",
+    "ja": "作るのに 10 分くらいかかる。"
+   },
+   "hide": true,
+   "note": "時間・距離・値段・天気は It。"
+  },
+  {
+   "id": "s1-it-s-raining",
+   "step": 1,
+   "s": "It",
+   "t": "now",
+   "j": "雨が降っている",
+   "en": "It's raining",
+   "kana": "イッツ レイニング",
+   "ex": {
+    "en": "It's raining today.",
+    "ja": "今日は雨が降っている。"
+   },
+   "hide": true,
+   "note": "天気は It。"
+  },
+  {
+   "id": "s1-i-m-glad",
+   "step": 1,
+   "s": "I",
+   "t": "now",
+   "j": "うれしい",
+   "en": "I'm glad",
+   "kana": "アイム グラッド",
+   "ex": {
+    "en": "I'm glad you liked it.",
+    "ja": "気に入ってもらえてうれしい。"
+   },
+   "hide": true,
+   "note": "気持ちを感じているのは人なので I。"
+  },
+  {
+   "id": "s1-i-had-fun",
+   "step": 1,
+   "s": "I",
+   "t": "past",
+   "j": "楽しかった",
+   "en": "I had fun",
+   "kana": "アイ ハッド ファン",
+   "ex": {
+    "en": "I had fun.",
+    "ja": "楽しかった。"
+   },
+   "hide": true,
+   "note": "人の側からも物ごとの側からも言える。どちらかで言い切れればよい。",
+   "alt": {
+    "s": "It",
+    "en": "It was fun",
+    "kana": "イット ワズ ファン",
+    "ex": {
+     "en": "It was fun.",
+     "ja": "（それは）楽しかった。"
+    }
+   }
+  },
+  {
+   "id": "s1-i-was-impressed",
+   "step": 1,
+   "s": "I",
+   "t": "past",
+   "j": "感動した",
+   "en": "I was impressed",
+   "kana": "アイ ワズ インプレスト",
+   "ex": {
+    "en": "I was very impressed.",
+    "ja": "とても感動した。"
+   },
+   "hide": true,
+   "note": "人の側は -ed（impressed）、物ごとの側は -ive / -ing（impressive）。",
+   "alt": {
+    "s": "It",
+    "en": "It was impressive",
+    "kana": "イット ワズ インプレッスィヴ",
+    "ex": {
+     "en": "It was very impressive.",
+     "ja": "（それは）とても見事だった。"
+    }
+   }
+  },
+  {
+   "id": "s1-it-depends",
+   "step": 1,
+   "s": "It",
+   "t": "now",
+   "j": "場合による",
+   "en": "It depends",
+   "kana": "イット ディペンズ",
+   "ex": {
+    "en": "It depends on my mood.",
+    "ja": "気分による。"
+   },
+   "hide": true
+  },
+  {
+   "id": "s1-it-s-been",
+   "step": 1,
+   "s": "It",
+   "t": "perf",
+   "j": "久しぶり",
+   "en": "It's been",
+   "kana": "イッツ ビン",
+   "ex": {
+    "en": "It's been a while.",
+    "ja": "久しぶりですね。"
+   },
+   "hide": true,
+   "note": "It's been ＝ It has been。前に会ってから今までの時間の話なので It。"
+  },
+  {
+   "id": "s1-it-was",
+   "step": 1,
+   "s": "It",
+   "t": "past",
+   "j": "風が強かった",
+   "en": "It was",
+   "kana": "イット ワズ",
+   "ex": {
+    "en": "It was very windy.",
+    "ja": "風がとても強かった。"
+   },
+   "hide": true,
+   "note": "天気は It。"
+  },
+  {
+   "id": "s1-i-m-scared",
+   "step": 1,
+   "s": "I",
+   "t": "now",
+   "j": "（高い所が）怖い",
+   "en": "I'm scared",
+   "kana": "アイム スケアド",
+   "ex": {
+    "en": "I'm scared of heights.",
+    "ja": "高い所が怖い。"
+   },
+   "hide": true
+  },
+  {
+   "id": "s1-i-know",
+   "step": 1,
+   "s": "I",
+   "t": "now",
+   "j": "気持ちが分かる",
+   "en": "I know",
+   "kana": "アイ ノウ",
+   "ex": {
+    "en": "I know how you feel.",
+    "ja": "その気持ち、分かります。"
+   },
+   "hide": true
+  },
+  {
+   "id": "s1-i-didn-t-know",
+   "step": 1,
+   "s": "I",
+   "t": "past",
+   "j": "知らなかった",
+   "en": "I didn't know",
+   "kana": "アイ ディドゥント ノウ",
+   "ex": {
+    "en": "I didn't know that!",
+    "ja": "それは知らなかった！"
+   },
+   "neg": true,
+   "hide": true
+  },
+  {
+   "id": "s1-i-haven-t-decided",
+   "step": 1,
+   "s": "I",
+   "t": "perf",
+   "j": "まだ決めていない",
+   "en": "I haven't decided",
+   "kana": "アイ ハヴント ディサイディッド",
+   "ex": {
+    "en": "I haven't decided yet.",
+    "ja": "まだ決めていません。"
+   },
+   "neg": true,
+   "hide": true
+  },
+  {
+   "id": "s1-i-have",
+   "step": 1,
+   "s": "I",
+   "t": "now",
+   "j": "風邪をひいている",
+   "en": "I have",
+   "kana": "アイ ハヴ",
+   "ex": {
+    "en": "I have a cold.",
+    "ja": "風邪をひいています。"
+   },
+   "hide": true,
+   "note": "病気や予定は「私が持っている」と言う。"
+  },
+  {
+   "id": "s1-there-is",
+   "step": 1,
+   "s": "There",
+   "t": "now",
+   "j": "花粉が多い",
+   "en": "There is",
+   "kana": "ゼア イズ",
+   "ex": {
+    "en": "There is a lot of pollen in the air.",
+    "ja": "花粉がたくさん飛んでいる。"
+   },
+   "hide": true,
+   "note": "「〜がある・いる」と初めて話に出すときは There is / There are。"
+  },
+  {
+   "id": "s1-there-are",
+   "step": 1,
+   "s": "There",
+   "t": "now",
+   "j": "梅の木がたくさんある",
+   "en": "There are",
+   "kana": "ゼア アー",
+   "ex": {
+    "en": "There are many plum trees in the garden.",
+    "ja": "庭に梅の木がたくさんある。"
+   },
+   "hide": true,
+   "note": "2 つ以上なら There are。"
+  },
+  {
+   "id": "s1-it-s-about",
+   "step": 1,
+   "s": "It",
+   "t": "now",
+   "j": "中心から 10 分くらい",
+   "en": "It's about",
+   "kana": "イッツ アバウト",
+   "ex": {
+    "en": "It's about 10 minutes from the city center.",
+    "ja": "街の中心から 10 分くらいです。"
+   },
+   "hide": true,
+   "note": "距離・時間は It。"
+  },
+  {
+   "id": "s1-it-was-nice",
+   "step": 1,
+   "s": "It",
+   "t": "past",
+   "j": "話せてよかった",
+   "en": "It was nice",
+   "kana": "イット ワズ ナイス",
+   "ex": {
+    "en": "It was nice talking to you.",
+    "ja": "お話しできてよかったです。"
+   },
+   "hide": true
+  },
+  {
+   "id": "s1-it-took",
+   "step": 1,
+   "s": "It",
+   "t": "past",
+   "j": "1 時間かかった",
+   "en": "It took",
+   "kana": "イット トゥック",
+   "ex": {
+    "en": "It took an hour by car.",
+    "ja": "車で 1 時間かかった。"
+   },
+   "hide": true
+  },
+  {
+   "id": "s1-it-looks",
+   "step": 1,
+   "s": "It",
+   "t": "now",
+   "j": "おもしろそう",
+   "en": "It looks",
+   "kana": "イット ルックス",
+   "ex": {
+    "en": "It looks interesting.",
+    "ja": "おもしろそう。"
+   },
+   "hide": true,
+   "note": "見た目の感想は物ごとの側なので It。"
+  },
+  {
+   "id": "s1-i-m-looking-forward",
+   "step": 1,
+   "s": "I",
+   "t": "now",
+   "j": "楽しみにしている",
+   "en": "I'm looking forward",
+   "kana": "アイム ルッキング フォワード",
+   "ex": {
+    "en": "I'm looking forward to it.",
+    "ja": "楽しみにしています。"
+   },
+   "hide": true
+  },
+  {
+   "id": "s1-it-was-my-first-time",
+   "step": 1,
+   "s": "It",
+   "t": "past",
+   "j": "はじめてだった",
+   "en": "It was my first time",
+   "kana": "イット ワズ マイ ファースト タイム",
+   "ex": {
+    "en": "It was my first time in a politician's office.",
+    "ja": "政治家の事務所ははじめてだった。"
+   },
+   "hide": true
+  },
+  {
+   "id": "s1-i-m-interested",
+   "step": 1,
+   "s": "I",
+   "t": "now",
+   "j": "興味がある",
+   "en": "I'm interested",
+   "kana": "アイム インタレスティッド",
+   "ex": {
+    "en": "I'm interested in sumo.",
+    "ja": "相撲に興味がある。"
+   },
+   "hide": true
+  },
+  {
+   "id": "s1-it-s-way-too",
+   "step": 1,
+   "s": "It",
+   "t": "now",
+   "j": "蒸し暑すぎる",
+   "en": "It's way too",
+   "kana": "イッツ ウェイ トゥー",
+   "ex": {
+    "en": "It's way too humid today.",
+    "ja": "今日は蒸し暑すぎる。"
+   },
+   "hide": true,
+   "note": "天気は It。way too ＝ あまりにも。"
+  },
+  {
+   "id": "s1-i-was-worried",
+   "step": 1,
+   "s": "I",
+   "t": "past",
+   "j": "心配だった",
+   "en": "I was worried",
+   "kana": "アイ ワズ ウォーリード",
+   "ex": {
+    "en": "I was worried about getting seasick.",
+    "ja": "船酔いが心配だった。"
+   },
+   "hide": true
+  },
+  {
+   "id": "s1-i-m-bored",
+   "step": 1,
+   "s": "I",
+   "t": "now",
+   "j": "退屈だ・飽きた",
+   "en": "I'm bored",
+   "kana": "アイム ボアド",
+   "ex": {
+    "en": "I'm a bit bored of fireworks.",
+    "ja": "花火はちょっと飽きた。"
+   },
+   "hide": true,
+   "note": "人の側は -ed（bored）、物ごとの側は -ing（boring）。",
+   "alt": {
+    "s": "It",
+    "en": "It's boring",
+    "kana": "イッツ ボアリング",
+    "ex": {
+     "en": "It's boring.",
+     "ja": "（それは）退屈だ。"
+    }
+   }
+  },
+  {
+   "id": "s1-i-m-excited",
+   "step": 1,
+   "s": "I",
+   "t": "now",
+   "j": "わくわくしている",
+   "en": "I'm excited",
+   "kana": "アイム イクサイティッド",
+   "ex": {
+    "en": "I'm excited to return to Tokyo.",
+    "ja": "東京に戻るのが楽しみ。"
+   },
+   "hide": true
+  },
+  {
+   "id": "s2-i-went",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　行った",
+   "en": "I went",
+   "kana": "アイ ウェント",
+   "ex": {
+    "en": "I went to a festival in my neighborhood.",
+    "ja": "近所のお祭りに行った。"
+   }
+  },
+  {
+   "id": "s2-i-saw",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　見た",
+   "en": "I saw",
+   "kana": "アイ ソー",
+   "ex": {
+    "en": "I saw a long line at an udon shop.",
+    "ja": "うどん屋に長い行列ができているのを見た。"
+   }
+  },
+  {
+   "id": "s2-i-took",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　取った",
+   "en": "I took",
+   "kana": "アイ トゥック",
+   "ex": {
+    "en": "I took the morning off.",
+    "ja": "午前休を取った。"
+   }
+  },
+  {
+   "id": "s2-i-thought",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　思った",
+   "en": "I thought",
+   "kana": "アイ ソート",
+   "ex": {
+    "en": "I thought \"Ballerina\" was pretty fun.",
+    "ja": "「バレリーナ」はけっこう面白いと思った。"
+   }
+  },
+  {
+   "id": "s2-i-drank",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　飲んだ",
+   "en": "I drank",
+   "kana": "アイ ドランク",
+   "ex": {
+    "en": "I drank too much, 3 days in a row.",
+    "ja": "3 日続けて飲みすぎた。"
+   }
+  },
+  {
+   "id": "s2-i-watched",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　（映画を）見た",
+   "en": "I watched",
+   "kana": "アイ ウォッチト",
+   "ex": {
+    "en": "I watched 2 movies you recommended.",
+    "ja": "おすすめしてもらった映画を 2 本見た。"
+   }
+  },
+  {
+   "id": "s2-i-came-back",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　戻ってきた",
+   "en": "I came back",
+   "kana": "アイ ケイム バック",
+   "ex": {
+    "en": "I came back to Tokyo on March the 14th.",
+    "ja": "3 月 14 日に東京に戻ってきた。"
+   }
+  },
+  {
+   "id": "s2-i-had",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　〜があった（過ごした）",
+   "en": "I had",
+   "kana": "アイ ハッド",
+   "ex": {
+    "en": "I had a productive weekend.",
+    "ja": "充実した週末だった。"
+   }
+  },
+  {
+   "id": "s2-i-did",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　した",
+   "en": "I did",
+   "kana": "アイ ディッド",
+   "ex": {
+    "en": "I did some laundry.",
+    "ja": "洗濯をした。"
+   }
+  },
+  {
+   "id": "s2-i-enjoyed",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　楽しんだ",
+   "en": "I enjoyed",
+   "kana": "アイ エンジョイド",
+   "ex": {
+    "en": "I enjoyed it.",
+    "ja": "楽しかった。"
+   }
+  },
+  {
+   "id": "s2-i-bought",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　買った",
+   "en": "I bought",
+   "kana": "アイ ボート",
+   "ex": {
+    "en": "I bought my son a long-sleeved shirt.",
+    "ja": "息子に長袖のシャツを買った。"
+   }
+  },
+  {
+   "id": "s2-i-ate",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　食べた",
+   "en": "I ate",
+   "kana": "アイ エイト",
+   "ex": {
+    "en": "I ate dinner by myself because I finished work late.",
+    "ja": "仕事が遅く終わったので、1 人で夕食を食べた。"
+   }
+  },
+  {
+   "id": "s2-i-met",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　会った",
+   "en": "I met",
+   "kana": "アイ メット",
+   "ex": {
+    "en": "I met my friend after a long time.",
+    "ja": "久しぶりに友だちに会った。"
+   }
+  },
+  {
+   "id": "s2-i-made",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　作った（してしまった）",
+   "en": "I made",
+   "kana": "アイ メイド",
+   "ex": {
+    "en": "I made a mistake with my lesson time.",
+    "ja": "レッスンの時間を間違えた。"
+   }
+  },
+  {
+   "id": "s2-i-forgot",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　忘れた",
+   "en": "I forgot",
+   "kana": "アイ フォガット",
+   "ex": {
+    "en": "I forgot to put on my glasses.",
+    "ja": "めがねをかけ忘れた。"
+   }
+  },
+  {
+   "id": "s2-i-told",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　伝えた",
+   "en": "I told",
+   "kana": "アイ トウルド",
+   "ex": {
+    "en": "I told my wife and son not to watch the trailer.",
+    "ja": "妻と息子に予告編を見ないように言った。"
+   }
+  },
+  {
+   "id": "s2-i-talked",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　話した",
+   "en": "I talked",
+   "kana": "アイ トークト",
+   "ex": {
+    "en": "I talked to a woman from California.",
+    "ja": "カリフォルニアから来た女性と話した。"
+   }
+  },
+  {
+   "id": "s2-i-started",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　始めた",
+   "en": "I started",
+   "kana": "アイ スターティッド",
+   "ex": {
+    "en": "I started fasting a month ago.",
+    "ja": "1 か月前に断食を始めた。"
+   }
+  },
+  {
+   "id": "s2-i-spent",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　（時間・お金を）使った",
+   "en": "I spent",
+   "kana": "アイ スペント",
+   "ex": {
+    "en": "I spent quality time with my family in the New Year.",
+    "ja": "正月は家族とゆっくり過ごした。"
+   }
+  },
+  {
+   "id": "s2-i-slept",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　眠った",
+   "en": "I slept",
+   "kana": "アイ スレプト",
+   "ex": {
+    "en": "I slept well last night.",
+    "ja": "昨夜はよく眠れた。"
+   }
+  },
+  {
+   "id": "s2-i-walked",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　歩いた",
+   "en": "I walked",
+   "kana": "アイ ウォークト",
+   "ex": {
+    "en": "I walked around Naoshima.",
+    "ja": "直島を歩いて回った。"
+   }
+  },
+  {
+   "id": "s2-i-rented",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　（お金を払って）借りた",
+   "en": "I rented",
+   "kana": "アイ レンティッド",
+   "ex": {
+    "en": "I rented a car for 1 day.",
+    "ja": "車を 1 日借りた。"
+   }
+  },
+  {
+   "id": "s2-i-was",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　〜だった",
+   "en": "I was",
+   "kana": "アイ ワズ",
+   "ex": {
+    "en": "I was very surprised.",
+    "ja": "とても驚いた。"
+   }
+  },
+  {
+   "id": "s2-i-used-to",
+   "step": 2,
+   "s": "I",
+   "t": "past",
+   "j": "私　昔は　〜していた",
+   "en": "I used to",
+   "kana": "アイ ユースト トゥ",
+   "ex": {
+    "en": "I used to live in Setagaya ward.",
+    "ja": "昔は世田谷区に住んでいた。"
+   },
+   "tag": "昔は（今はちがう）",
+   "note": "used to は「ユーズド」ではなく「ユースト」。"
+  },
+  {
+   "id": "s3-i-think",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　思う",
+   "en": "I think",
+   "kana": "アイ スィンク",
+   "ex": {
+    "en": "I think so too.",
+    "ja": "私もそう思う。"
+   }
+  },
+  {
+   "id": "s3-i-like",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　好きだ",
+   "en": "I like",
+   "kana": "アイ ライク",
+   "ex": {
+    "en": "I like spending time by myself.",
+    "ja": "1 人で過ごすのが好き。"
+   }
+  },
+  {
+   "id": "s3-i-love",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　大好きだ",
+   "en": "I love",
+   "kana": "アイ ラヴ",
+   "ex": {
+    "en": "I love the fresh air.",
+    "ja": "きれいな空気が大好き。"
+   }
+  },
+  {
+   "id": "s3-i-have",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　〜がある（持っている）",
+   "en": "I have",
+   "kana": "アイ ハヴ",
+   "ex": {
+    "en": "I have some good news.",
+    "ja": "いい知らせがあります。"
+   }
+  },
+  {
+   "id": "s3-i-feel",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　感じる",
+   "en": "I feel",
+   "kana": "アイ フィール",
+   "ex": {
+    "en": "I still feel young.",
+    "ja": "まだ若い気がする。"
+   }
+  },
+  {
+   "id": "s3-i-need",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　必要だ",
+   "en": "I need",
+   "kana": "アイ ニード",
+   "ex": {
+    "en": "I need them as soon as possible.",
+    "ja": "できるだけ早く必要です。"
+   }
+  },
+  {
+   "id": "s3-i-know",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　知っている",
+   "en": "I know",
+   "kana": "アイ ノウ",
+   "ex": {
+    "en": "I know a good izakaya in Ueno.",
+    "ja": "上野にいい居酒屋を知っている。"
+   }
+  },
+  {
+   "id": "s3-i-want",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　欲しい",
+   "en": "I want",
+   "kana": "アイ ウォント",
+   "ex": {
+    "en": "I want a 2 burner stove.",
+    "ja": "2 口のコンロが欲しい。"
+   }
+  },
+  {
+   "id": "s3-i-hope",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　願う",
+   "en": "I hope",
+   "kana": "アイ ホウプ",
+   "ex": {
+    "en": "I hope it goes well.",
+    "ja": "うまくいくといいですね。"
+   }
+  },
+  {
+   "id": "s3-i-prefer",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　〜のほうが好き",
+   "en": "I prefer",
+   "kana": "アイ プリファー",
+   "ex": {
+    "en": "I prefer Maverick to Final Reckoning.",
+    "ja": "ファイナル・レコニングよりマーヴェリックのほうが好き。"
+   }
+  },
+  {
+   "id": "s3-i-hate",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　大嫌いだ",
+   "en": "I hate",
+   "kana": "アイ ヘイト",
+   "ex": {
+    "en": "I hate the cold.",
+    "ja": "寒いのは大嫌い。"
+   }
+  },
+  {
+   "id": "s3-i-recommend",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　すすめる",
+   "en": "I recommend",
+   "kana": "アイ レコメンド",
+   "ex": {
+    "en": "I recommend climbing Mt Fuji.",
+    "ja": "富士山に登るのをおすすめします。"
+   }
+  },
+  {
+   "id": "s3-i-agree",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　賛成だ",
+   "en": "I agree",
+   "kana": "アイ アグリー",
+   "ex": {
+    "en": "I agree with you.",
+    "ja": "あなたに賛成です。"
+   }
+  },
+  {
+   "id": "s3-i-work",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　働いている",
+   "en": "I work",
+   "kana": "アイ ワーク",
+   "ex": {
+    "en": "I work for a design company.",
+    "ja": "デザイン会社で働いている。"
+   }
+  },
+  {
+   "id": "s3-i-live",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　住んでいる",
+   "en": "I live",
+   "kana": "アイ リヴ",
+   "ex": {
+    "en": "I live on the 29th floor.",
+    "ja": "29 階に住んでいる。"
+   }
+  },
+  {
+   "id": "s3-i-usually-take",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　いつも　受ける（取る）",
+   "en": "I usually take",
+   "kana": "アイ ユージュアリー テイク",
+   "ex": {
+    "en": "I usually take 2 Gaba lessons a week.",
+    "ja": "ふだん週に 2 回 Gaba のレッスンを受ける。"
+   },
+   "tag": "いつも"
+  },
+  {
+   "id": "s3-i-wake-up",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　起きる",
+   "en": "I wake up",
+   "kana": "アイ ウェイク アップ",
+   "ex": {
+    "en": "I wake up at 5:30 on weekdays.",
+    "ja": "平日は 5 時半に起きる。"
+   },
+   "tag": "いつも"
+  },
+  {
+   "id": "s3-i-go",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　行く",
+   "en": "I go",
+   "kana": "アイ ゴウ",
+   "ex": {
+    "en": "I go to work at 8:30.",
+    "ja": "8 時半に仕事に行く。"
+   },
+   "tag": "いつも"
+  },
+  {
+   "id": "s3-i-never-wear",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　決して　着けない",
+   "en": "I never wear",
+   "kana": "アイ ネヴァー ウェア",
+   "ex": {
+    "en": "I never wear a tie.",
+    "ja": "ネクタイは決してしない。"
+   },
+   "neg": true,
+   "tag": "いつも",
+   "note": "never は don't を使わずに打ち消す。"
+  },
+  {
+   "id": "s3-i-enjoy",
+   "step": 3,
+   "s": "I",
+   "t": "now",
+   "j": "私　楽しんでいる",
+   "en": "I enjoy",
+   "kana": "アイ エンジョイ",
+   "ex": {
+    "en": "I enjoy my job because I like creating things.",
+    "ja": "ものを作るのが好きなので、仕事が楽しい。"
+   }
+  },
+  {
+   "id": "s4-i-m-not-good-at",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　〜が苦手",
+   "en": "I'm not good at",
+   "kana": "アイム ノット グッド アット",
+   "ex": {
+    "en": "I'm not good at speaking on the phone even in Japanese.",
+    "ja": "日本語でも電話で話すのは苦手。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s4-i-m-on-it",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　やります（任せて）",
+   "en": "I'm on it",
+   "kana": "アイム オン イット",
+   "ex": {
+    "en": "I'm on it. Leave it to me.",
+    "ja": "やります。任せてください。"
+   }
+  },
+  {
+   "id": "s4-i-m-really-into",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　〜にはまっている",
+   "en": "I'm really into",
+   "kana": "アイム リアリー イントゥ",
+   "ex": {
+    "en": "I'm really into museums.",
+    "ja": "美術館にはまっている。"
+   }
+  },
+  {
+   "id": "s4-i-m-jealous",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　うらやましい",
+   "en": "I'm jealous",
+   "kana": "アイム ジェラス",
+   "ex": {
+    "en": "I'm jealous of him.",
+    "ja": "彼がうらやましい。"
+   }
+  },
+  {
+   "id": "s4-i-m-addicted",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　やめられない",
+   "en": "I'm addicted",
+   "kana": "アイム アディクティッド",
+   "ex": {
+    "en": "I'm addicted to this TV series.",
+    "ja": "このドラマがやめられない。"
+   }
+  },
+  {
+   "id": "s4-i-m-responsible",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　担当している",
+   "en": "I'm responsible",
+   "kana": "アイム リスポンスィブル",
+   "ex": {
+    "en": "I'm responsible for planning and designing ads.",
+    "ja": "広告の企画とデザインを担当している。"
+   }
+  },
+  {
+   "id": "s4-i-m-trying-to",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　〜しようとしている",
+   "en": "I'm trying to",
+   "kana": "アイム トライング トゥ",
+   "ex": {
+    "en": "I'm trying to cut down on drinking.",
+    "ja": "お酒を減らそうとしている。"
+   }
+  },
+  {
+   "id": "s4-i-m-getting",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　〜になってきている",
+   "en": "I'm getting",
+   "kana": "アイム ゲティング",
+   "ex": {
+    "en": "I'm getting older so I cannot eat or drink as much.",
+    "ja": "年を取ってきたので、前ほど食べたり飲んだりできない。"
+   }
+  },
+  {
+   "id": "s4-i-m-visiting",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　訪れている",
+   "en": "I'm visiting",
+   "kana": "アイム ヴィズィティング",
+   "ex": {
+    "en": "I'm visiting from Japan, but I need to see a doctor.",
+    "ja": "日本から来ているのですが、医者に診てもらいたい。"
+   }
+  },
+  {
+   "id": "s4-i-m-from",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　〜の出身",
+   "en": "I'm from",
+   "kana": "アイム フロム",
+   "ex": {
+    "en": "I'm from Ome, but now I live in Odaiba.",
+    "ja": "青梅の出身ですが、今はお台場に住んでいます。"
+   }
+  },
+  {
+   "id": "s4-i-m-here",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　ここに来ている",
+   "en": "I'm here",
+   "kana": "アイム ヒア",
+   "ex": {
+    "en": "I'm here on business.",
+    "ja": "仕事で来ています。"
+   }
+  },
+  {
+   "id": "s4-i-m-sorry",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　ごめんなさい",
+   "en": "I'm sorry",
+   "kana": "アイム ソーリー",
+   "ex": {
+    "en": "I'm sorry, I completely forgot.",
+    "ja": "ごめんなさい、すっかり忘れていました。"
+   }
+  },
+  {
+   "id": "s4-i-m-not-sure",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　よく分からない",
+   "en": "I'm not sure",
+   "kana": "アイム ノット シュア",
+   "ex": {
+    "en": "I'm not sure I understand.",
+    "ja": "よく分かっていないかもしれません。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s4-i-m-dying-to",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　〜したくてたまらない",
+   "en": "I'm dying to",
+   "kana": "アイム ダイイング トゥ",
+   "ex": {
+    "en": "I'm dying to see \"The Odyssey\".",
+    "ja": "「オデュッセイア」が見たくてたまらない。"
+   }
+  },
+  {
+   "id": "s4-i-m-against",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　反対だ",
+   "en": "I'm against",
+   "kana": "アイム アゲンスト",
+   "ex": {
+    "en": "I'm against the death penalty.",
+    "ja": "死刑には反対だ。"
+   }
+  },
+  {
+   "id": "s4-i-m-a-little",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　少し　〜だ",
+   "en": "I'm a little",
+   "kana": "アイム ア リトゥル",
+   "ex": {
+    "en": "I'm a little anxious.",
+    "ja": "少し不安です。"
+   }
+  },
+  {
+   "id": "s4-i-m-taking",
+   "step": 4,
+   "s": "I",
+   "t": "now",
+   "j": "私　いま　（薬を）飲んでいる",
+   "en": "I'm taking",
+   "kana": "アイム テイキング",
+   "ex": {
+    "en": "I'm taking some medicine.",
+    "ja": "薬を飲んでいます。"
+   },
+   "tag": "いま続けている"
+  },
+  {
+   "id": "s5-i-ve-been",
+   "step": 5,
+   "s": "I",
+   "t": "perf",
+   "j": "私　ずっと　〜だ",
+   "en": "I've been",
+   "kana": "アイヴ ビン",
+   "ex": {
+    "en": "I've been a little busy at work recently.",
+    "ja": "最近、仕事が少し忙しい。"
+   }
+  },
+  {
+   "id": "s5-i-ve-never-been",
+   "step": 5,
+   "s": "I",
+   "t": "perf",
+   "j": "私　一度も　行ったことがない",
+   "en": "I've never been",
+   "kana": "アイヴ ネヴァー ビン",
+   "ex": {
+    "en": "I've never been there.",
+    "ja": "そこには一度も行ったことがない。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s5-i-haven-t-been",
+   "step": 5,
+   "s": "I",
+   "t": "perf",
+   "j": "私　ずっと　行っていない",
+   "en": "I haven't been",
+   "kana": "アイ ハヴント ビン",
+   "ex": {
+    "en": "I haven't been to Shizuoka recently.",
+    "ja": "最近、静岡に行っていない。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s5-i-haven-t-seen",
+   "step": 5,
+   "s": "I",
+   "t": "perf",
+   "j": "私　まだ　見ていない",
+   "en": "I haven't seen",
+   "kana": "アイ ハヴント スィーン",
+   "ex": {
+    "en": "I haven't seen any movies recently.",
+    "ja": "最近、映画を見ていない。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s5-i-ve-seen",
+   "step": 5,
+   "s": "I",
+   "t": "perf",
+   "j": "私　もう　見た",
+   "en": "I've seen",
+   "kana": "アイヴ スィーン",
+   "ex": {
+    "en": "I've seen the movie but I haven't read the novel.",
+    "ja": "映画は見たけれど、小説は読んでいない。"
+   }
+  },
+  {
+   "id": "s5-i-ve-already-done",
+   "step": 5,
+   "s": "I",
+   "t": "perf",
+   "j": "私　もう　した",
+   "en": "I've already done",
+   "kana": "アイヴ オールレディ ダン",
+   "ex": {
+    "en": "I've already done the biggest tasks.",
+    "ja": "いちばん大きな仕事はもう済ませた。"
+   }
+  },
+  {
+   "id": "s5-i-ve-lived",
+   "step": 5,
+   "s": "I",
+   "t": "perf",
+   "j": "私　ずっと　住んでいる",
+   "en": "I've lived",
+   "kana": "アイヴ リヴド",
+   "ex": {
+    "en": "I've lived in Tokyo all my life.",
+    "ja": "生まれてからずっと東京に住んでいる。"
+   }
+  },
+  {
+   "id": "s5-i-ve-just-remembered",
+   "step": 5,
+   "s": "I",
+   "t": "perf",
+   "j": "私　ちょうど　思い出した",
+   "en": "I've just remembered",
+   "kana": "アイヴ ジャスト リメンバード",
+   "ex": {
+    "en": "I've just remembered.",
+    "ja": "いま思い出した。"
+   }
+  },
+  {
+   "id": "s5-i-ve-finished",
+   "step": 5,
+   "s": "I",
+   "t": "perf",
+   "j": "私　もう　終えた",
+   "en": "I've finished",
+   "kana": "アイヴ フィニッシュト",
+   "ex": {
+    "en": "I've finished my big tasks.",
+    "ja": "大きな仕事は終わった。"
+   }
+  },
+  {
+   "id": "s5-i-ve-lost",
+   "step": 5,
+   "s": "I",
+   "t": "perf",
+   "j": "私　なくしてしまった",
+   "en": "I've lost",
+   "kana": "アイヴ ロスト",
+   "ex": {
+    "en": "I've lost my stapler.",
+    "ja": "ホチキスをなくしてしまった。"
+   },
+   "note": "なくして、今も無い。だから過去から今までの形。"
+  },
+  {
+   "id": "s5-i-ve-heard-of",
+   "step": 5,
+   "s": "I",
+   "t": "perf",
+   "j": "私　聞いたことがある",
+   "en": "I've heard of",
+   "kana": "アイヴ ハード オヴ",
+   "ex": {
+    "en": "I've heard of \"Hellboy\".",
+    "ja": "「ヘルボーイ」は聞いたことがある。"
+   }
+  },
+  {
+   "id": "s5-i-ve-had-enough",
+   "step": 5,
+   "s": "I",
+   "t": "perf",
+   "j": "私　もう　うんざり",
+   "en": "I've had enough",
+   "kana": "アイヴ ハッド イナフ",
+   "ex": {
+    "en": "I've had enough of the Mission Impossible movies.",
+    "ja": "ミッション・インポッシブルはもう十分。"
+   }
+  },
+  {
+   "id": "s5-i-ve-never-tried",
+   "step": 5,
+   "s": "I",
+   "t": "perf",
+   "j": "私　一度も　試したことがない",
+   "en": "I've never tried",
+   "kana": "アイヴ ネヴァー トライド",
+   "ex": {
+    "en": "I've never tried Sapporo Akaboshi.",
+    "ja": "サッポロ赤星は一度も飲んだことがない。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s6-i-ll-get",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　〜してもらう",
+   "en": "I'll get",
+   "kana": "アイル ゲット",
+   "ex": {
+    "en": "I'll get it fixed.",
+    "ja": "直してもらいます。"
+   }
+  },
+  {
+   "id": "s6-i-ll-try",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　やってみる",
+   "en": "I'll try",
+   "kana": "アイル トライ",
+   "ex": {
+    "en": "I'll try to remember that word.",
+    "ja": "その単語を覚えるようにします。"
+   }
+  },
+  {
+   "id": "s6-i-ll-take",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　持っていく",
+   "en": "I'll take",
+   "kana": "アイル テイク",
+   "ex": {
+    "en": "I'll take it to a repair shop.",
+    "ja": "修理の店に持っていきます。"
+   }
+  },
+  {
+   "id": "s6-i-ll-do",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　する",
+   "en": "I'll do",
+   "kana": "アイル ドゥー",
+   "ex": {
+    "en": "I'll do it. Leave it to me.",
+    "ja": "私がやります。任せてください。"
+   }
+  },
+  {
+   "id": "s6-i-ll-pay",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　払う",
+   "en": "I'll pay",
+   "kana": "アイル ペイ",
+   "ex": {
+    "en": "I'll pay for the repairs.",
+    "ja": "修理代は私が払います。"
+   }
+  },
+  {
+   "id": "s6-i-ll-make-it-up",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　埋め合わせする",
+   "en": "I'll make it up",
+   "kana": "アイル メイク イット アップ",
+   "ex": {
+    "en": "I'll make it up to you.",
+    "ja": "埋め合わせをします。"
+   }
+  },
+  {
+   "id": "s6-i-ll-buy",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　買う",
+   "en": "I'll buy",
+   "kana": "アイル バイ",
+   "ex": {
+    "en": "I'll buy you a new one.",
+    "ja": "新しいのを買って返します。"
+   }
+  },
+  {
+   "id": "s6-i-ll-leave",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　任せる",
+   "en": "I'll leave",
+   "kana": "アイル リーヴ",
+   "ex": {
+    "en": "I'll leave it to you.",
+    "ja": "あなたに任せます。"
+   }
+  },
+  {
+   "id": "s6-i-will-stay",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　滞在する",
+   "en": "I will stay",
+   "kana": "アイ ウィル ステイ",
+   "ex": {
+    "en": "I will stay there for about a week.",
+    "ja": "そこに 1 週間ほど滞在します。"
+   }
+  },
+  {
+   "id": "s6-i-will-go",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　行く",
+   "en": "I will go",
+   "kana": "アイ ウィル ゴウ",
+   "ex": {
+    "en": "I will go for a drink with my friend tomorrow.",
+    "ja": "明日、友だちと飲みに行きます。"
+   }
+  },
+  {
+   "id": "s6-i-will-have",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　〜がある",
+   "en": "I will have",
+   "kana": "アイ ウィル ハヴ",
+   "ex": {
+    "en": "I will have 9 consecutive days off.",
+    "ja": "9 連休になります。"
+   }
+  },
+  {
+   "id": "s6-i-m-going-to",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　〜するつもり",
+   "en": "I'm going to",
+   "kana": "アイム ゴウイング トゥ",
+   "ex": {
+    "en": "I'm going to check out Uniqlo.",
+    "ja": "ユニクロを見に行くつもり。"
+   },
+   "tag": "決めた予定"
+  },
+  {
+   "id": "s6-i-m-going-back",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　戻る",
+   "en": "I'm going back",
+   "kana": "アイム ゴウイング バック",
+   "ex": {
+    "en": "I'm going back to Takamatsu in 2 months.",
+    "ja": "2 か月後に高松に戻ります。"
+   },
+   "tag": "決まった予定",
+   "note": "日取りが決まっている予定は、いまの形（I'm 〜ing）で言う。"
+  },
+  {
+   "id": "s6-i-m-taking",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　連れていく",
+   "en": "I'm taking",
+   "kana": "アイム テイキング",
+   "ex": {
+    "en": "I'm taking my son to see live sumo tomorrow.",
+    "ja": "明日、息子を相撲に連れていきます。"
+   },
+   "tag": "決まった予定",
+   "note": "日取りが決まっている予定は、いまの形（I'm 〜ing）で言う。"
+  },
+  {
+   "id": "s6-i-m-planning-to",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　〜する予定",
+   "en": "I'm planning to",
+   "kana": "アイム プランニング トゥ",
+   "ex": {
+    "en": "I'm planning to have a party at home.",
+    "ja": "家でパーティーをする予定です。"
+   },
+   "tag": "予定"
+  },
+  {
+   "id": "s6-i-might",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　〜するかも",
+   "en": "I might",
+   "kana": "アイ マイト",
+   "ex": {
+    "en": "I might go on a picnic.",
+    "ja": "ピクニックに行くかもしれない。"
+   },
+   "tag": "かもしれない"
+  },
+  {
+   "id": "s6-i-won-t",
+   "step": 6,
+   "s": "I",
+   "t": "fut",
+   "j": "私　これから　〜しない",
+   "en": "I won't",
+   "kana": "アイ ウォウント",
+   "ex": {
+    "en": "I won't spoil the movie for you.",
+    "ja": "映画のネタバレはしません。"
+   },
+   "neg": true,
+   "note": "won't ＝ will not。音は「ウォント（want）」ではなく「ウォウント」。"
+  },
+  {
+   "id": "s7-i-don-t-like",
+   "step": 7,
+   "s": "I",
+   "t": "now",
+   "j": "私　好きじゃない",
+   "en": "I don't like",
+   "kana": "アイ ドウント ライク",
+   "ex": {
+    "en": "I don't like cramped places.",
+    "ja": "狭苦しい場所は好きじゃない。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s7-i-don-t-have",
+   "step": 7,
+   "s": "I",
+   "t": "now",
+   "j": "私　〜がない（持っていない）",
+   "en": "I don't have",
+   "kana": "アイ ドウント ハヴ",
+   "ex": {
+    "en": "I don't have any special plans.",
+    "ja": "特に予定はありません。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s7-i-don-t-know",
+   "step": 7,
+   "s": "I",
+   "t": "now",
+   "j": "私　知らない",
+   "en": "I don't know",
+   "kana": "アイ ドウント ノウ",
+   "ex": {
+    "en": "I don't know the rules of backgammon.",
+    "ja": "バックギャモンのルールは知らない。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s7-i-don-t-think",
+   "step": 7,
+   "s": "I",
+   "t": "now",
+   "j": "私　思わない",
+   "en": "I don't think",
+   "kana": "アイ ドウント スィンク",
+   "ex": {
+    "en": "I don't think the food is good value.",
+    "ja": "料理が値段に見合っているとは思わない。"
+   },
+   "neg": true,
+   "note": "英語は「〜ではないと思う」より「〜だとは思わない」と先に打ち消す。"
+  },
+  {
+   "id": "s7-i-don-t-believe",
+   "step": 7,
+   "s": "I",
+   "t": "now",
+   "j": "私　信じない",
+   "en": "I don't believe",
+   "kana": "アイ ドウント ビリーヴ",
+   "ex": {
+    "en": "I don't believe in ghosts.",
+    "ja": "幽霊は信じない。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s7-i-don-t-watch",
+   "step": 7,
+   "s": "I",
+   "t": "now",
+   "j": "私　（テレビを）見ない",
+   "en": "I don't watch",
+   "kana": "アイ ドウント ウォッチ",
+   "ex": {
+    "en": "I don't watch TV very often.",
+    "ja": "テレビはあまり見ない。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s7-i-don-t-recommend",
+   "step": 7,
+   "s": "I",
+   "t": "now",
+   "j": "私　すすめない",
+   "en": "I don't recommend",
+   "kana": "アイ ドウント レコメンド",
+   "ex": {
+    "en": "I don't recommend watching it at the theater.",
+    "ja": "映画館で見るのはおすすめしない。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s7-i-m-not-interested",
+   "step": 7,
+   "s": "I",
+   "t": "now",
+   "j": "私　興味がない",
+   "en": "I'm not interested",
+   "kana": "アイム ノット インタレスティッド",
+   "ex": {
+    "en": "I'm not interested in golf.",
+    "ja": "ゴルフには興味がない。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s7-i-can-t",
+   "step": 7,
+   "s": "I",
+   "t": "now",
+   "j": "私　できない",
+   "en": "I can't",
+   "kana": "アイ キャント",
+   "ex": {
+    "en": "I can't meet you for lunch today.",
+    "ja": "今日はお昼をご一緒できません。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s7-i-didn-t-like",
+   "step": 7,
+   "s": "I",
+   "t": "past",
+   "j": "私　好きじゃなかった",
+   "en": "I didn't like",
+   "kana": "アイ ディドゥント ライク",
+   "ex": {
+    "en": "I didn't like the sequel so much.",
+    "ja": "続編はあまり好きじゃなかった。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s7-i-didn-t-have",
+   "step": 7,
+   "s": "I",
+   "t": "past",
+   "j": "私　〜がなかった",
+   "en": "I didn't have",
+   "kana": "アイ ディドゥント ハヴ",
+   "ex": {
+    "en": "I didn't have any days off in Takamatsu.",
+    "ja": "高松では休みが 1 日もなかった。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s7-i-didn-t-drink",
+   "step": 7,
+   "s": "I",
+   "t": "past",
+   "j": "私　飲まなかった",
+   "en": "I didn't drink",
+   "kana": "アイ ディドゥント ドリンク",
+   "ex": {
+    "en": "I didn't drink last night.",
+    "ja": "昨夜は飲まなかった。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s7-i-couldn-t-finish",
+   "step": 7,
+   "s": "I",
+   "t": "past",
+   "j": "私　終えられなかった",
+   "en": "I couldn't finish",
+   "kana": "アイ クドゥント フィニッシュ",
+   "ex": {
+    "en": "I couldn't finish all of my tasks by the weekend.",
+    "ja": "週末までに仕事を全部は終えられなかった。"
+   },
+   "neg": true,
+   "tag": "できなかった"
+  },
+  {
+   "id": "s7-i-couldn-t-find",
+   "step": 7,
+   "s": "I",
+   "t": "past",
+   "j": "私　見つけられなかった",
+   "en": "I couldn't find",
+   "kana": "アイ クドゥント ファインド",
+   "ex": {
+    "en": "I couldn't find Onibaba on Amazon Prime.",
+    "ja": "Amazon プライムで「鬼婆」が見つからなかった。"
+   },
+   "neg": true,
+   "tag": "できなかった"
+  },
+  {
+   "id": "s7-i-couldn-t-say",
+   "step": 7,
+   "s": "I",
+   "t": "past",
+   "j": "私　言えなかった",
+   "en": "I couldn't say",
+   "kana": "アイ クドゥント セイ",
+   "ex": {
+    "en": "I couldn't say what I wanted to say.",
+    "ja": "言いたいことが言えなかった。"
+   },
+   "neg": true,
+   "tag": "できなかった"
+  },
+  {
+   "id": "s7-i-wasn-t",
+   "step": 7,
+   "s": "I",
+   "t": "past",
+   "j": "私　〜ではなかった",
+   "en": "I wasn't",
+   "kana": "アイ ワズント",
+   "ex": {
+    "en": "I wasn't brave enough to talk to them.",
+    "ja": "彼らに話しかける勇気がなかった。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s8-i-want-to",
+   "step": 8,
+   "s": "I",
+   "t": "now",
+   "j": "私　〜したい",
+   "en": "I want to",
+   "kana": "アイ ウォント トゥ",
+   "ex": {
+    "en": "I want to improve my listening skills.",
+    "ja": "聞き取る力を伸ばしたい。"
+   },
+   "tag": "気持ち"
+  },
+  {
+   "id": "s8-i-need-to",
+   "step": 8,
+   "s": "I",
+   "t": "now",
+   "j": "私　〜する必要がある",
+   "en": "I need to",
+   "kana": "アイ ニード トゥ",
+   "ex": {
+    "en": "I need to get some rest.",
+    "ja": "少し休まないと。"
+   },
+   "tag": "必要"
+  },
+  {
+   "id": "s8-i-have-to",
+   "step": 8,
+   "s": "I",
+   "t": "now",
+   "j": "私　〜しなければ",
+   "en": "I have to",
+   "kana": "アイ ハフ トゥ",
+   "ex": {
+    "en": "I have to do some chores this weekend.",
+    "ja": "今週末は家の用事をしなければ。"
+   },
+   "tag": "義務",
+   "note": "have to は「ハヴ」ではなく「ハフ トゥ」。"
+  },
+  {
+   "id": "s8-i-had-to",
+   "step": 8,
+   "s": "I",
+   "t": "past",
+   "j": "私　〜しなければならなかった",
+   "en": "I had to",
+   "kana": "アイ ハッド トゥ",
+   "ex": {
+    "en": "I had to change the tire.",
+    "ja": "タイヤを交換しなければならなかった。"
+   },
+   "tag": "義務"
+  },
+  {
+   "id": "s8-i-wanted-to",
+   "step": 8,
+   "s": "I",
+   "t": "past",
+   "j": "私　〜したかった",
+   "en": "I wanted to",
+   "kana": "アイ ウォンティッド トゥ",
+   "ex": {
+    "en": "I wanted to take a lesson before but I had too many things to do.",
+    "ja": "前にレッスンを受けたかったけれど、やることが多すぎた。"
+   },
+   "tag": "気持ち"
+  },
+  {
+   "id": "s8-i-can",
+   "step": 8,
+   "s": "I",
+   "t": "now",
+   "j": "私　〜できる",
+   "en": "I can",
+   "kana": "アイ キャン",
+   "ex": {
+    "en": "I can meet anytime after 6.",
+    "ja": "6 時以降ならいつでも会えます。"
+   },
+   "tag": "できる"
+  },
+  {
+   "id": "s8-i-d-like",
+   "step": 8,
+   "s": "I",
+   "t": "fut",
+   "j": "私　〜をください（ていねい）",
+   "en": "I'd like",
+   "kana": "アイド ライク",
+   "ex": {
+    "en": "I'd like some orange juice if you have any.",
+    "ja": "もしあれば、オレンジジュースをお願いします。"
+   },
+   "tag": "ていねいな希望",
+   "note": "I'd ＝ I would。I want よりていねい。"
+  },
+  {
+   "id": "s8-i-d-love-to",
+   "step": 8,
+   "s": "I",
+   "t": "fut",
+   "j": "私　ぜひ　そうしたい",
+   "en": "I'd love to",
+   "kana": "アイド ラヴ トゥ",
+   "ex": {
+    "en": "Sure, sounds good. I'd love to.",
+    "ja": "いいですね。ぜひ。"
+   },
+   "tag": "誘いへの返事"
+  },
+  {
+   "id": "s8-i-d-be-glad-to",
+   "step": 8,
+   "s": "I",
+   "t": "fut",
+   "j": "私　喜んで　する",
+   "en": "I'd be glad to",
+   "kana": "アイド ビー グラッド トゥ",
+   "ex": {
+    "en": "I'd be glad to.",
+    "ja": "喜んで。"
+   },
+   "tag": "申し出"
+  },
+  {
+   "id": "s8-i-should",
+   "step": 8,
+   "s": "I",
+   "t": "fut",
+   "j": "私　〜したほうがいい",
+   "en": "I should",
+   "kana": "アイ シュッド",
+   "ex": {
+    "en": "I should reduce the amount I drink.",
+    "ja": "飲む量を減らしたほうがいい。"
+   },
+   "tag": "したほうがいい"
+  },
+  {
+   "id": "s8-i-shouldn-t-have",
+   "step": 8,
+   "s": "I",
+   "t": "past",
+   "j": "私　〜しなければよかった",
+   "en": "I shouldn't have",
+   "kana": "アイ シュドゥント ハヴ",
+   "ex": {
+    "en": "I shouldn't have met him for a drink last night.",
+    "ja": "昨夜、彼と飲みに行かなければよかった。"
+   },
+   "neg": true,
+   "tag": "後悔",
+   "note": "したことを悔やむ。済んだ話なので過去。"
+  },
+  {
+   "id": "s8-i-would-call",
+   "step": 8,
+   "s": "I",
+   "t": "if",
+   "j": "私　（もしそうなら）通報する",
+   "en": "I would call",
+   "kana": "アイ ウッド コール",
+   "ex": {
+    "en": "I would call the police if I saw a crime.",
+    "ja": "もし犯罪を見たら、警察に通報する。"
+   },
+   "tag": "空想",
+   "note": "本当には起きていない話。だから印はどれも光らない。"
+  },
+  {
+   "id": "s8-i-would-feel",
+   "step": 8,
+   "s": "I",
+   "t": "if",
+   "j": "私　（もしそうなら）恥ずかしい",
+   "en": "I would feel",
+   "kana": "アイ ウッド フィール",
+   "ex": {
+    "en": "I would feel embarrassed doing yoga in a park.",
+    "ja": "公園でヨガをするのは恥ずかしいだろう。"
+   },
+   "tag": "空想",
+   "note": "本当にはしていない話。だから印はどれも光らない。"
+  },
+  {
+   "id": "s8-i-d-say",
+   "step": 8,
+   "s": "I",
+   "t": "if",
+   "j": "私　（選ぶなら）〜と言う",
+   "en": "I'd say",
+   "kana": "アイド セイ",
+   "ex": {
+    "en": "If I had to choose, I'd say Takamatsu.",
+    "ja": "どうしても選ぶなら、高松かな。"
+   },
+   "tag": "空想",
+   "note": "「もし選ぶなら」の中の話。印はどれも光らない。"
+  },
+  {
+   "id": "s8-you-can",
+   "step": 8,
+   "s": "You",
+   "t": "now",
+   "j": "あなた　〜できる",
+   "en": "You can",
+   "kana": "ユー キャン",
+   "ex": {
+    "en": "You can go to Fukuoka on a day trip.",
+    "ja": "福岡は日帰りで行けますよ。"
+   },
+   "tag": "できる",
+   "note": "人におすすめするときの決まった出だし。"
+  },
+  {
+   "id": "s8-you-should",
+   "step": 8,
+   "s": "You",
+   "t": "fut",
+   "j": "あなた　〜したほうがいい",
+   "en": "You should",
+   "kana": "ユー シュッド",
+   "ex": {
+    "en": "You should definitely go to Okinawa.",
+    "ja": "沖縄にはぜひ行ったほうがいい。"
+   },
+   "tag": "すすめる"
+  },
+  {
+   "id": "s8-you-shouldn-t",
+   "step": 8,
+   "s": "You",
+   "t": "fut",
+   "j": "あなた　〜しないほうがいい",
+   "en": "You shouldn't",
+   "kana": "ユー シュドゥント",
+   "ex": {
+    "en": "You shouldn't make eye contact when you bow.",
+    "ja": "おじぎをするときは目を合わせないほうがいい。"
+   },
+   "neg": true,
+   "tag": "すすめる"
+  },
+  {
+   "id": "s9-it-s-a",
+   "step": 9,
+   "s": "It",
+   "t": "now",
+   "j": "それ　〜です",
+   "en": "It's a",
+   "kana": "イッツ ア",
+   "ex": {
+    "en": "It's a metaphor.",
+    "ja": "それはたとえ話です。"
+   }
+  },
+  {
+   "id": "s9-it-was-a",
+   "step": 9,
+   "s": "It",
+   "t": "past",
+   "j": "それ　〜だった",
+   "en": "It was a",
+   "kana": "イット ワズ ア",
+   "ex": {
+    "en": "It was a mistake.",
+    "ja": "それは間違いだった。"
+   }
+  },
+  {
+   "id": "s9-it-s-about",
+   "step": 9,
+   "s": "It",
+   "t": "now",
+   "j": "それ　〜についての話",
+   "en": "It's about",
+   "kana": "イッツ アバウト",
+   "ex": {
+    "en": "It's about the friendship and rivalry of 2 boys.",
+    "ja": "2 人の少年の友情と競い合いの話です。"
+   }
+  },
+  {
+   "id": "s9-it-s-set-in",
+   "step": 9,
+   "s": "It",
+   "t": "now",
+   "j": "それ　舞台は〜",
+   "en": "It's set in",
+   "kana": "イッツ セット イン",
+   "ex": {
+    "en": "It's set in the future.",
+    "ja": "舞台は未来です。"
+   }
+  },
+  {
+   "id": "s9-it-s-made-of",
+   "step": 9,
+   "s": "It",
+   "t": "now",
+   "j": "それ　〜で作られている",
+   "en": "It's made of",
+   "kana": "イッツ メイド オヴ",
+   "ex": {
+    "en": "It's made of wood.",
+    "ja": "木でできています。"
+   }
+  },
+  {
+   "id": "s9-it-has",
+   "step": 9,
+   "s": "It",
+   "t": "now",
+   "j": "それ　〜がある",
+   "en": "It has",
+   "kana": "イット ハズ",
+   "ex": {
+    "en": "It has a lively atmosphere.",
+    "ja": "にぎやかな雰囲気がある。"
+   }
+  },
+  {
+   "id": "s9-it-s-the-best",
+   "step": 9,
+   "s": "It",
+   "t": "now",
+   "j": "それ　いちばん〜",
+   "en": "It's the best",
+   "kana": "イッツ ザ ベスト",
+   "ex": {
+    "en": "It's the best movie I've seen recently.",
+    "ja": "最近見た中でいちばんいい映画です。"
+   }
+  },
+  {
+   "id": "s9-it-sounds",
+   "step": 9,
+   "s": "It",
+   "t": "now",
+   "j": "それ　〜そう（聞いた感じ）",
+   "en": "It sounds",
+   "kana": "イット サウンズ",
+   "ex": {
+    "en": "It sounds tasty.",
+    "ja": "おいしそう。"
+   }
+  },
+  {
+   "id": "s9-it-lasts",
+   "step": 9,
+   "s": "It",
+   "t": "now",
+   "j": "それ　（電池が）もつ",
+   "en": "It lasts",
+   "kana": "イット ラスツ",
+   "ex": {
+    "en": "It lasts for 48 hours.",
+    "ja": "48 時間もちます。"
+   }
+  },
+  {
+   "id": "s9-it-s-become",
+   "step": 9,
+   "s": "It",
+   "t": "perf",
+   "j": "それ　〜になった",
+   "en": "It's become",
+   "kana": "イッツ ビカム",
+   "ex": {
+    "en": "It's become a habit.",
+    "ja": "習慣になった。"
+   },
+   "note": "この It's は It has。なって、今もそう。"
+  },
+  {
+   "id": "s9-it-wasn-t-very",
+   "step": 9,
+   "s": "It",
+   "t": "past",
+   "j": "それ　あまり　〜ではなかった",
+   "en": "It wasn't very",
+   "kana": "イット ワズント ヴェリー",
+   "ex": {
+    "en": "It wasn't very interesting.",
+    "ja": "あまり面白くなかった。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s9-it-made-me",
+   "step": 9,
+   "s": "It",
+   "t": "past",
+   "j": "それ　私に〜させた",
+   "en": "It made me",
+   "kana": "イット メイド ミー",
+   "ex": {
+    "en": "It made me think about my future.",
+    "ja": "自分の将来について考えさせられた。"
+   }
+  },
+  {
+   "id": "s9-it-will-take",
+   "step": 9,
+   "s": "It",
+   "t": "fut",
+   "j": "それ　これから　かかる",
+   "en": "It will take",
+   "kana": "イット ウィル テイク",
+   "ex": {
+    "en": "It will take about one and a half hours by bus.",
+    "ja": "バスで 1 時間半くらいかかります。"
+   }
+  },
+  {
+   "id": "s9-it-will-rain",
+   "step": 9,
+   "s": "It",
+   "t": "fut",
+   "j": "（天気）　これから　雨が降る",
+   "en": "It will rain",
+   "kana": "イット ウィル レイン",
+   "ex": {
+    "en": "It will rain this afternoon.",
+    "ja": "午後は雨が降ります。"
+   }
+  },
+  {
+   "id": "s9-it-might-be",
+   "step": 9,
+   "s": "It",
+   "t": "fut",
+   "j": "それ　〜かもしれない",
+   "en": "It might be",
+   "kana": "イット マイト ビー",
+   "ex": {
+    "en": "It might be boring for you.",
+    "ja": "あなたには退屈かもしれない。"
+   },
+   "tag": "かもしれない"
+  },
+  {
+   "id": "s9-that-s-all",
+   "step": 9,
+   "s": "It",
+   "t": "now",
+   "j": "それ　で全部",
+   "en": "That's all",
+   "kana": "ザッツ オール",
+   "ex": {
+    "en": "That's all.",
+    "ja": "以上です。"
+   },
+   "note": "That も物ごとの側。"
+  },
+  {
+   "id": "s9-there-was",
+   "step": 9,
+   "s": "There",
+   "t": "past",
+   "j": "（そこに）　〜があった",
+   "en": "There was",
+   "kana": "ゼア ワズ",
+   "ex": {
+    "en": "There was a lottery.",
+    "ja": "くじ引きがあった。"
+   }
+  },
+  {
+   "id": "s9-there-were",
+   "step": 9,
+   "s": "There",
+   "t": "past",
+   "j": "（そこに）　〜が何人もいた",
+   "en": "There were",
+   "kana": "ゼア ワー",
+   "ex": {
+    "en": "There were 40 people at the party.",
+    "ja": "パーティーには 40 人いた。"
+   }
+  },
+  {
+   "id": "s9-there-are-too-many",
+   "step": 9,
+   "s": "There",
+   "t": "now",
+   "j": "（そこに）　〜が多すぎる",
+   "en": "There are too many",
+   "kana": "ゼア アー トゥー メニー",
+   "ex": {
+    "en": "There are too many episodes.",
+    "ja": "話数が多すぎる。"
+   }
+  },
+  {
+   "id": "s9-there-will-be",
+   "step": 9,
+   "s": "There",
+   "t": "fut",
+   "j": "（そこに）　これから　〜がある",
+   "en": "There will be",
+   "kana": "ゼア ウィル ビー",
+   "ex": {
+    "en": "There will be a typhoon today.",
+    "ja": "今日は台風が来ます。"
+   }
+  },
+  {
+   "id": "s10-she-looks",
+   "step": 10,
+   "s": "She",
+   "t": "now",
+   "j": "彼女　〜に見える",
+   "en": "She looks",
+   "kana": "シー ルックス",
+   "ex": {
+    "en": "She looks a bit stressed.",
+    "ja": "彼女は少し疲れているように見える。"
+   }
+  },
+  {
+   "id": "s10-he-looks",
+   "step": 10,
+   "s": "He",
+   "t": "now",
+   "j": "彼　〜に見える",
+   "en": "He looks",
+   "kana": "ヒー ルックス",
+   "ex": {
+    "en": "He looks concerned about something.",
+    "ja": "彼は何か心配しているように見える。"
+   }
+  },
+  {
+   "id": "s10-he-wants-to",
+   "step": 10,
+   "s": "He",
+   "t": "now",
+   "j": "彼　〜したがっている",
+   "en": "He wants to",
+   "kana": "ヒー ウォンツ トゥ",
+   "ex": {
+    "en": "He wants to go for a drink tonight.",
+    "ja": "彼は今夜飲みに行きたがっている。"
+   }
+  },
+  {
+   "id": "s10-she-wants-to",
+   "step": 10,
+   "s": "She",
+   "t": "now",
+   "j": "彼女　〜したがっている",
+   "en": "She wants to",
+   "kana": "シー ウォンツ トゥ",
+   "ex": {
+    "en": "She wants to rewatch the 1st movie.",
+    "ja": "彼女は 1 作目をもう一度見たがっている。"
+   }
+  },
+  {
+   "id": "s10-he-lives",
+   "step": 10,
+   "s": "He",
+   "t": "now",
+   "j": "彼　住んでいる",
+   "en": "He lives",
+   "kana": "ヒー リヴズ",
+   "ex": {
+    "en": "He lives in the suburbs.",
+    "ja": "彼は郊外に住んでいる。"
+   }
+  },
+  {
+   "id": "s10-she-works",
+   "step": 10,
+   "s": "She",
+   "t": "now",
+   "j": "彼女　働いている",
+   "en": "She works",
+   "kana": "シー ワークス",
+   "ex": {
+    "en": "She works at a top university.",
+    "ja": "彼女は一流大学で働いている。"
+   }
+  },
+  {
+   "id": "s10-he-seems",
+   "step": 10,
+   "s": "He",
+   "t": "now",
+   "j": "彼　〜のようだ",
+   "en": "He seems",
+   "kana": "ヒー スィームズ",
+   "ex": {
+    "en": "He seems to be in a good mood.",
+    "ja": "彼は機嫌がよさそうだ。"
+   }
+  },
+  {
+   "id": "s10-he-s-a",
+   "step": 10,
+   "s": "He",
+   "t": "now",
+   "j": "彼　〜です",
+   "en": "He's a",
+   "kana": "ヒーズ ア",
+   "ex": {
+    "en": "He's a hard worker.",
+    "ja": "彼は働き者です。"
+   }
+  },
+  {
+   "id": "s10-she-is-a",
+   "step": 10,
+   "s": "She",
+   "t": "now",
+   "j": "彼女　〜です",
+   "en": "She is a",
+   "kana": "シー イズ ア",
+   "ex": {
+    "en": "She is a better English speaker than me.",
+    "ja": "彼女は私より英語が上手です。"
+   }
+  },
+  {
+   "id": "s10-she-has",
+   "step": 10,
+   "s": "She",
+   "t": "now",
+   "j": "彼女　持っている",
+   "en": "She has",
+   "kana": "シー ハズ",
+   "ex": {
+    "en": "She has my number.",
+    "ja": "彼女は私の番号を知っています。"
+   },
+   "note": "He・She・It のときは have ではなく has。"
+  },
+  {
+   "id": "s10-he-has-just-started",
+   "step": 10,
+   "s": "He",
+   "t": "perf",
+   "j": "彼　ちょうど　始めた",
+   "en": "He has just started",
+   "kana": "ヒー ハズ ジャスト スターティッド",
+   "ex": {
+    "en": "He has just started gardening.",
+    "ja": "彼は庭いじりを始めたところだ。"
+   }
+  },
+  {
+   "id": "s10-he-didn-t",
+   "step": 10,
+   "s": "He",
+   "t": "past",
+   "j": "彼　〜しなかった",
+   "en": "He didn't",
+   "kana": "ヒー ディドゥント",
+   "ex": {
+    "en": "He didn't reveal his true identity for a long time.",
+    "ja": "彼は長いあいだ正体を明かさなかった。"
+   },
+   "neg": true
+  },
+  {
+   "id": "s10-she-doesn-t-know",
+   "step": 10,
+   "s": "She",
+   "t": "now",
+   "j": "彼女　知らない",
+   "en": "She doesn't know",
+   "kana": "シー ダズント ノウ",
+   "ex": {
+    "en": "She doesn't know who to trust.",
+    "ja": "彼女はだれを信じればいいか分からない。"
+   },
+   "neg": true,
+   "note": "He・She・It の打ち消しは don't ではなく doesn't。"
+  },
+  {
+   "id": "s10-he-is-telling",
+   "step": 10,
+   "s": "He",
+   "t": "now",
+   "j": "彼　いま　教えている",
+   "en": "He is telling",
+   "kana": "ヒー イズ テリング",
+   "ex": {
+    "en": "He is telling her where the station is.",
+    "ja": "彼は彼女に駅の場所を教えている。"
+   },
+   "tag": "いま"
+  },
+  {
+   "id": "s10-we-live",
+   "step": 10,
+   "s": "We",
+   "t": "now",
+   "j": "私たち　住んでいる",
+   "en": "We live",
+   "kana": "ウィー リヴ",
+   "ex": {
+    "en": "We live in an apartment in Odaiba.",
+    "ja": "私たちはお台場のマンションに住んでいる。"
+   }
+  },
+  {
+   "id": "s10-we-had",
+   "step": 10,
+   "s": "We",
+   "t": "past",
+   "j": "私たち　〜があった",
+   "en": "We had",
+   "kana": "ウィー ハッド",
+   "ex": {
+    "en": "We had a lot to talk about.",
+    "ja": "話すことがたくさんあった。"
+   }
+  },
+  {
+   "id": "s10-we-saw",
+   "step": 10,
+   "s": "We",
+   "t": "past",
+   "j": "私たち　会った",
+   "en": "We saw",
+   "kana": "ウィー ソー",
+   "ex": {
+    "en": "We saw each other 4 days ago.",
+    "ja": "4 日前に会いましたね。"
+   }
+  },
+  {
+   "id": "s10-we-went",
+   "step": 10,
+   "s": "We",
+   "t": "past",
+   "j": "私たち　行った",
+   "en": "We went",
+   "kana": "ウィー ウェント",
+   "ex": {
+    "en": "We went to a department store in Odaiba.",
+    "ja": "お台場のデパートに行った。"
+   }
+  },
+  {
+   "id": "s10-we-have-known",
+   "step": 10,
+   "s": "We",
+   "t": "perf",
+   "j": "私たち　ずっと　知り合い",
+   "en": "We have known",
+   "kana": "ウィー ハヴ ノウン",
+   "ex": {
+    "en": "We have known each other for about 40 years.",
+    "ja": "私たちは 40 年ほどの付き合いです。"
+   }
+  },
+  {
+   "id": "s10-they-look",
+   "step": 10,
+   "s": "They",
+   "t": "now",
+   "j": "彼ら　〜に見える",
+   "en": "They look",
+   "kana": "ゼイ ルック",
+   "ex": {
+    "en": "They look relaxed.",
+    "ja": "彼らはくつろいでいるように見える。"
+   }
+  },
+  {
+   "id": "s10-they-are-my",
+   "step": 10,
+   "s": "They",
+   "t": "now",
+   "j": "彼ら　私の〜です",
+   "en": "They are my",
+   "kana": "ゼイ アー マイ",
+   "ex": {
+    "en": "They are my coworkers.",
+    "ja": "彼らは私の同僚です。"
+   }
+  },
+  {
+   "id": "s10-they-have",
+   "step": 10,
+   "s": "They",
+   "t": "now",
+   "j": "（その店）　〜がある",
+   "en": "They have",
+   "kana": "ゼイ ハヴ",
+   "ex": {
+    "en": "They have 9 craft beers on tap.",
+    "ja": "その店には生のクラフトビールが 9 種類ある。"
+   },
+   "note": "店や会社の話は They で言える。"
+  },
+  {
+   "id": "s10-they-are-preparing",
+   "step": 10,
+   "s": "They",
+   "t": "now",
+   "j": "彼ら　いま　準備している",
+   "en": "They are preparing",
+   "kana": "ゼイ アー プリペアリング",
+   "ex": {
+    "en": "They are preparing for a birthday party.",
+    "ja": "彼らは誕生日パーティーの準備をしている。"
+   },
+   "tag": "いま"
+  }
+ ]
+}

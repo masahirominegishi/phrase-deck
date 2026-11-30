@@ -600,13 +600,38 @@ body.in-modal #modeSwitch { display: none; }
 .vt-seg { flex: 1; height: 3px; background: var(--panel2); }
 .vt-labs { display: flex; justify-content: space-between; margin-top: 2px; font-size: 12px; color: var(--panel2); }
 .vt-labs span { width: 48px; text-align: center; }
-.vtime.t-past .d0, .vtime.t-perf .d0 { transform: scale(1.6); background: var(--past); border-color: var(--past); box-shadow: 0 0 0 3px rgba(96, 165, 250, .22); }
-.vtime.t-now .d1, .vtime.t-perf .d1 { transform: scale(1.6); background: var(--now); border-color: var(--now); box-shadow: 0 0 0 3px rgba(52, 211, 153, .22); }
-.vtime.t-fut .d2 { transform: scale(1.6); background: var(--fut); border-color: var(--fut); box-shadow: 0 0 0 3px rgba(251, 146, 60, .22); }
-.vtime.t-perf .s0 { height: 8px; background: linear-gradient(90deg, var(--past), var(--now)); }
-.vtime.t-past .l0, .vtime.t-perf .l0 { color: var(--past); font-weight: 800; font-size: 14px; }
-.vtime.t-now .l1, .vtime.t-perf .l1 { color: var(--now); font-weight: 800; font-size: 14px; }
-.vtime.t-fut .l2 { color: var(--fut); font-weight: 800; font-size: 14px; }
+.vt-dot.d0, .vt-labs .l0 { --c: var(--past); }
+.vt-dot.d1, .vt-labs .l1 { --c: var(--now); }
+.vt-dot.d2, .vt-labs .l2 { --c: var(--fut); }
+.vt-dot.on { transform: scale(1.6); background: var(--c); border-color: var(--c); box-shadow: 0 0 0 3px color-mix(in srgb, var(--c) 24%, transparent); }
+.vt-seg.on { height: 8px; background: linear-gradient(90deg, var(--past), var(--now)); }
+.vt-labs .on { color: var(--c); font-weight: 800; font-size: 14px; }
+/* 打ち消し: 光る丸を斜線にする */
+.vtime.neg .vt-dot.on { background: linear-gradient(135deg, var(--bg) 0 38%, var(--c) 38% 62%, var(--bg) 62%); }
+/* 空想: どれも光らせず、線を点線にする（現実の時間の上に無い話） */
+.vtime.vt-if .vt-seg { height: 0; background: none; border-top: 2px dashed var(--panel2); }
+.vt-tags { text-align: center; margin-top: 8px; }
+.vt-tags span { display: inline-block; margin: 0 3px; padding: 2px 12px; border-radius: 999px; background: var(--panel); color: var(--text); font-size: 12px; font-weight: 700; }
+.vt-tags span.ng { color: var(--again); }
+/* だれの話かの印（出だしの反射）。人の側は白、物ごとの側は黄で光る */
+.vsubj { display: flex; justify-content: center; gap: 16px; margin: 0 0 16px; }
+.vs-g { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 4px 3px; }
+.vs-g i { flex: 0 0 100%; text-align: center; font-style: normal; font-size: 10px; line-height: 1; color: var(--muted); opacity: .7; }
+.vs-g b { min-width: 26px; padding: 4px 4px; border-radius: 7px; border: 1px solid var(--panel2); color: var(--panel2); font-size: 12px; font-weight: 700; line-height: 1.2; text-align: center; }
+.vs-g.people b.on { background: var(--text); border-color: var(--text); color: #0b1220; transform: scale(1.18); }
+.vs-g.things b.on { background: var(--hard); border-color: var(--hard); color: #0b1220; transform: scale(1.18); }
+@media (max-width: 360px) {
+  .vsubj { gap: 8px; }
+  .vs-g { gap: 4px 2px; }
+  .vs-g b { min-width: 20px; padding: 3px 2px; font-size: 11px; }
+}
+.vprompt.nosubj span:first-child { color: var(--text); }
+.sask { text-align: center; color: var(--muted); font-size: 14px; margin-top: 14px; }
+.salt-or { text-align: center; color: var(--hard); font-size: 13px; font-weight: 700; margin-top: 22px; }
+.scard .vans { font-size: 38px; }
+.scard .salt-or + .vans { margin-top: 6px; }
+.scard .vprompt { font-size: 30px; }
+.start-box #startDrillBtn.secondary { background: var(--bg); border: 1px solid var(--panel2); }
 .vcard .vprompt { margin-top: 9vh; }
 .vans { font-size: 44px; font-weight: 800; text-align: center; margin-top: 28px; line-height: 1.2; overflow-wrap: anywhere; }
 .vans .hit { color: var(--good); }

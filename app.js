@@ -547,7 +547,7 @@ function renderMuteBtn() {
 function showView(id) {
   document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
   document.getElementById(id).classList.add('active');
-  document.body.classList.toggle('in-modal', id === 'modalView' || id === 'modalMapView' || id === 'tbView' || id === 'verbView' || id === 'replyView');
+  document.body.classList.toggle('in-modal', id === 'modalView' || id === 'modalMapView' || id === 'tbView' || id === 'verbView' || id === 'startView' || id === 'replyView');
 }
 function refreshTop() {
   // 徹底モード中は「このセッションの残り枚数」を出す（言えなければ増える）。
@@ -972,6 +972,7 @@ function renderHome() {
   renderReviewHome({ graduated: graduatedIds().length });
   renderModalHome();
   renderVerbHome();
+  renderStartHome();
   renderReplyHome();
 
   const themes = {};
@@ -1579,7 +1580,7 @@ function startReview() {
   if (!queue.length) { renderDone(); return; }
   nextCard();
 }
-function goHome() { drillMode = false; drillPackNo = 0; clearTimeout(mAutoTimer); mcur = null; vcur = null; tbRun = null; tbChain = []; rRun = null; rChain = []; ycur = null; showView('homeView'); renderHome(); }
+function goHome() { drillMode = false; drillPackNo = 0; clearTimeout(mAutoTimer); mcur = null; vcur = null; scur = null; tbRun = null; tbChain = []; rRun = null; rChain = []; ycur = null; showView('homeView'); renderHome(); }
 function goRegister() {
   showView('registerView');
   pendingItems = null;
@@ -1611,6 +1612,7 @@ function buildBackup() {
     drill: drill,
     modal: mstat,
     verb: vstat,
+    start: sstat,
     reply: rstat,
     textbook: TB,
     tbstat: tbstat,
@@ -1654,6 +1656,7 @@ function applyBackup(obj) {
   if (obj.tbstat && typeof obj.tbstat === 'object') { tbstat = normTbStat(obj.tbstat); saveTbStat(); }
   if (obj.modal && typeof obj.modal === 'object') { mstat = obj.modal; if (!mstat.items) mstat.items = {}; if (!Array.isArray(mstat.sessions)) mstat.sessions = []; saveModalStat(); }
   if (obj.verb && typeof obj.verb === 'object') { vstat = obj.verb; if (!vstat.items) vstat.items = {}; if (!Array.isArray(vstat.sessions)) vstat.sessions = []; if (!vstat.days) vstat.days = {}; saveVerbStat(); }
+  if (obj.start && typeof obj.start === 'object') { sstat = obj.start; if (!sstat.items) sstat.items = {}; if (!Array.isArray(sstat.sessions)) sstat.sessions = []; if (!sstat.days) sstat.days = {}; saveStartStat(); }
   if (obj.reply && typeof obj.reply === 'object') { rstat = obj.reply; if (!rstat.talks) rstat.talks = {}; if (!rstat.day) rstat.day = {}; if (!rstat.cards) rstat.cards = {}; if (!rstat.cdays) rstat.cdays = {}; saveReplyStat(); }
   if (obj.settings) {
     if (obj.settings.voice) localStorage.setItem(VOICE_KEY, obj.settings.voice);
@@ -1761,14 +1764,19 @@ function verbExHtml(ans, en) {
   if (!m) return esc(en);
   return esc(en.slice(0, m.index)) + `<span class="hit">${esc(m[0])}</span>` + esc(en.slice(m.index + m[0].length));
 }
-// 過去 ─ 今 ─ 未来 の印。完了（もう・ずっと）は 過去から今までを 1 本につなぐ。
-function verbTimeHtml(i) {
-  const t = VERB_TENSE[i] || 'now';
-  return `<div class="vtime t-${t}">
-    <div class="vt-track"><span class="vt-dot d0"></span><span class="vt-seg s0"></span><span class="vt-dot d1"></span><span class="vt-seg s1"></span><span class="vt-dot d2"></span></div>
-    <div class="vt-labs"><span class="l0">過去</span><span class="l1">今</span><span class="l2">未来</span></div>
+// 過去 ─ 今 ─ 未来 の印。t = past 過去／now 今／perf 過去から今まで（1 本につなぐ）／fut 未来／if 空想（どれも光らせない）。
+// neg = 打ち消し（光る丸に斜線）。tag = 印の下の一言（かもしれない・決めた予定・空想 など）。
+function timeHtml(t, neg, tag) {
+  const on = ({ past: [1, 0, 0], now: [0, 1, 0], perf: [1, 1, 0], fut: [0, 0, 1], if: [0, 0, 0] })[t] || [0, 1, 0];
+  const c = i => (on[i] ? ' on' : '');
+  const tags = [neg ? '〜ない' : '', tag || ''].filter(Boolean);
+  return `<div class="vtime${neg ? ' neg' : ''}${t === 'if' ? ' vt-if' : ''}">
+    <div class="vt-track"><span class="vt-dot d0${c(0)}"></span><span class="vt-seg s0${t === 'perf' ? ' on' : ''}"></span><span class="vt-dot d1${c(1)}"></span><span class="vt-seg s1"></span><span class="vt-dot d2${c(2)}"></span></div>
+    <div class="vt-labs"><span class="l0${c(0)}">過去</span><span class="l1${c(1)}">今</span><span class="l2${c(2)}">未来</span></div>
+    ${tags.length ? `<div class="vt-tags">${tags.map((x, k) => `<span class="${neg && k === 0 ? 'ng' : ''}">${esc(x)}</span>`).join('')}</div>` : ''}
   </div>`;
 }
+function verbTimeHtml(i) { return timeHtml(VERB_TENSE[i] || 'now'); }
 function vcardWeight(id, i) {
   const s = vcardStat(id, i);
   if (!s || !s.n) return 3;                 // まだ出ていない
@@ -1981,6 +1989,280 @@ function renderVerbHome() {
       <div class="bar"><span style="width:${all ? Math.round(done / all * 100) : 0}%"></span></div>
     </button>`; }).join('');
   document.querySelectorAll('#verbSteps .vstep').forEach(b => { b.onclick = () => openVerbStep(Number(b.dataset.no)); });
+}
+
+/* ---------- 出だしの反射（主語（助動詞）動詞 の出だしを反射で言う） ----------
+   GABA のレッスン記録に実際に出た出だし。data/starts.json・1 つの出だし = 1 枚。
+   カードの上に 2 つの印: だれの話か（I You He She We They ／ It There）と、いつの話か（timeHtml）。
+   1 段目「主語えらび」は問題の面で主語を出さない（hide）。人の話か物ごとの話かを自分で決める練習。
+   進み方は動詞と同じ（続けて 2 回で覚えた・段の 8 割で次の段・言えなかった 1 枚は 3 枚あと）。成績は端末内 (START_KEY)。 */
+const START_URL = 'data/starts.json';
+const START_KEY = 'phrasedeck.start.v1';
+const START_DAILY = 30;
+const SUBJ_PEOPLE = ['I', 'You', 'He', 'She', 'We', 'They'];
+const SUBJ_THINGS = ['It', 'There'];
+
+let SSTEPS = [];
+let STARTS = [];
+let SBY_ID = {};
+let sstat = { items: {}, sessions: [], days: {} };   // items['s2-i-went'] = {n, ok, streak, last}
+let squeue = [];
+let scur = null;
+let sStepNo = 0;
+let sRound = { n: 0, ok: 0, log: [] };
+let sShownAt = 0;
+
+function loadStartStat() {
+  try { sstat = Object.assign({ items: {}, sessions: [], days: {} }, JSON.parse(localStorage.getItem(START_KEY)) || {}); }
+  catch { sstat = { items: {}, sessions: [], days: {} }; }
+  if (!sstat.items) sstat.items = {};
+  if (!Array.isArray(sstat.sessions)) sstat.sessions = [];
+  if (!sstat.days || typeof sstat.days !== 'object') sstat.days = {};
+}
+function saveStartStat() { localStorage.setItem(START_KEY, JSON.stringify(sstat)); }
+
+async function loadStarts() {
+  let j = { steps: [], items: [] };
+  try {
+    const res = await fetch(START_URL + '?_=' + Date.now());
+    j = await res.json();
+  } catch { /* オフラインで取れなければ箱を出さない */ }
+  SSTEPS = j.steps || [];
+  STARTS = (j.items || []).filter(x => x.id && x.en && x.j);
+  SBY_ID = {};
+  for (const x of STARTS) SBY_ID[x.id] = x;
+}
+
+function startsOfStep(no) { return STARTS.filter(x => x.step === no); }
+function startDone(x) { const s = sstat.items[x.id]; return !!s && s.streak >= VERB_DONE_STREAK; }
+function startStepDone(no) { return startsOfStep(no).filter(startDone).length; }
+function startCurrentStep() {
+  for (const st of SSTEPS) {
+    const all = startsOfStep(st.no).length;
+    if (all && startStepDone(st.no) / all < VERB_OPEN_RATE) return st.no;
+  }
+  return SSTEPS.length ? SSTEPS[SSTEPS.length - 1].no : 0;
+}
+function startToday() { return sstat.days[todayISO()] || 0; }
+function speakStart(x) { if (x.alt) speakList([x.en, x.alt.en]); else speak(x.en); }
+
+// だれの話かの印。人の側（I You He She We They）と物ごとの側（It There）を分けて並べ、当てはまるものだけ光らせる。
+function subjHtml(lit) {
+  const chip = k => `<b class="${lit.includes(k) ? 'on' : ''}">${k}</b>`;
+  return `<div class="vsubj">
+    <span class="vs-g people"><i>人</i>${SUBJ_PEOPLE.map(chip).join('')}</span>
+    <span class="vs-g things"><i>物ごと</i>${SUBJ_THINGS.map(chip).join('')}</span>
+  </div>`;
+}
+// 例文の頭が出だしと同じなら、そこに色をつける
+function startExHtml(en, ex) {
+  return ex.startsWith(en) ? `<span class="hit">${esc(en)}</span>${esc(ex.slice(en.length))}` : esc(ex);
+}
+function startAnsHtml(en) {
+  const sp = en.indexOf(' ');
+  return sp < 0 ? `<span class="hit">${esc(en)}</span>` : `${esc(en.slice(0, sp))} <span class="hit">${esc(en.slice(sp + 1))}</span>`;
+}
+function startWeight(id) {
+  const s = sstat.items[id];
+  if (!s || !s.n) return 3;
+  if (s.streak === 0) return 6;
+  if (s.streak < VERB_DONE_STREAK) return 3;
+  return 1;
+}
+function buildStartQueue(no, n) {
+  const cur = startCurrentStep();
+  const all = (no ? startsOfStep(no) : STARTS.filter(x => x.step <= cur)).map(x => x.id);
+  const out = [];
+  let bag = [];
+  let guard = 0;
+  while (out.length < n && all.length && guard++ < n * 20) {
+    if (!bag.length) bag = all.map(id => ({ id, w: startWeight(id) }));
+    let r = Math.random() * bag.reduce((a, x) => a + x.w, 0);
+    let k = 0;
+    for (; k < bag.length - 1; k++) { r -= bag[k].w; if (r <= 0) break; }
+    const c = bag[k];
+    const last = out[out.length - 1];
+    if (last && last.id === c.id && all.length > 1) { if (bag.length === 1) bag = []; continue; }
+    bag.splice(k, 1);
+    out.push({ id: c.id, re: false });
+  }
+  return out;
+}
+
+function startStart(no) {
+  sStepNo = no;
+  sRound = { n: 0, ok: 0, log: [] };
+  const done = startToday();
+  const n = (!no && done < START_DAILY) ? START_DAILY - done : START_DAILY;
+  squeue = buildStartQueue(no, n);
+  showView('startView');
+  nextStart();
+}
+function nextStart() {
+  const c = squeue.shift();
+  if (!c) { finishStartRound(false); return; }
+  if (!SBY_ID[c.id]) { nextStart(); return; }
+  scur = c;
+  sShownAt = Date.now();
+  renderStartCard(false);
+  window.scrollTo(0, 0);
+}
+
+function renderStartCard(revealed) {
+  const c = scur;
+  const x = SBY_ID[c.id];
+  const area = document.getElementById('startArea');
+  document.getElementById('dueCount').textContent = squeue.length + 1;
+  const st = SSTEPS.find(s => s.no === x.step);
+  const lit = (x.hide && !revealed) ? [] : [x.s].concat(x.alt ? [x.alt.s] : []);
+  const top = `<div class="mtop"><span>${sRound.n + 1} / ${sRound.n + 1 + squeue.length}</span><span>${c.re ? 'もう一度' : esc(st ? st.name : '')}</span></div>${subjHtml(lit)}${timeHtml(x.t, x.neg, x.tag)}`;
+  const prompt = x.hide
+    ? `<div class="vprompt nosubj"><span>${esc(x.j)}</span></div>${revealed ? '' : '<div class="sask">人の話？　物ごとの話？</div>'}`
+    : `<div class="vprompt">${x.j.split('　').map(w => `<span>${esc(w)}</span>`).join('')}</div>`;
+  if (!revealed) {
+    area.innerHTML = `
+      <div class="mcard vcard scard">
+        ${top}
+        ${prompt}
+        <button class="big-btn vshow" id="sShowBtn">答えを見る</button>
+        <button class="link-btn mquit" id="sQuitBtn">やめる（ここまでを記録）</button>
+      </div>`;
+    document.getElementById('sShowBtn').onclick = () => { renderStartCard(true); speakStart(x); };
+    document.getElementById('sQuitBtn').onclick = () => { scur = null; if (sRound.n) finishStartRound(true); else goHome(); };
+    return;
+  }
+  const one = (o, k) => `
+      <div class="vans" data-say="${esc(o.en)}">${startAnsHtml(o.en)}</div>
+      <div class="vans-kana">${esc(o.kana)}</div>
+      <div class="vex1" data-say="${esc(o.ex.en)}">
+        <div class="vex1-en"><span class="spk">🔊</span>${startExHtml(o.en, o.ex.en)}</div>
+        <div class="vex1-ja">${esc(o.ex.ja)}</div>
+      </div>`;
+  area.innerHTML = `
+    <div class="mcard vcard scard">
+      ${top}
+      ${prompt}
+      ${one(x)}
+      ${x.alt ? `<div class="salt-or">物ごとの側から言うと</div>${one(x.alt)}` : ''}
+      ${x.note ? `<div class="vnote">${esc(x.note)}</div>` : ''}
+      <div class="vgrade">
+        <button class="vg-ng" id="sNgBtn">言えなかった</button>
+        <button class="vg-ok" id="sOkBtn">言えた</button>
+      </div>
+    </div>`;
+  area.querySelectorAll('[data-say]').forEach(el => { el.onclick = () => speak(el.dataset.say); });
+  document.getElementById('sOkBtn').onclick = () => answerStart(true);
+  document.getElementById('sNgBtn').onclick = () => answerStart(false);
+}
+
+function answerStart(ok) {
+  const c = scur;
+  if (!c) return;
+  const s = sstat.items[c.id] || { n: 0, ok: 0, streak: 0, last: '' };
+  s.n += 1;
+  if (ok) { s.ok += 1; s.streak += 1; } else s.streak = 0;
+  s.last = todayISO();
+  sstat.items[c.id] = s;
+  if (!c.re) sstat.days[todayISO()] = startToday() + 1;
+  saveStartStat();
+  recordStudy(Math.min(Date.now() - sShownAt, CARD_TIME_CAP));
+  sRound.n += 1;
+  if (ok) sRound.ok += 1;
+  sRound.log.push({ id: c.id, ok });
+  if (!ok) squeue.splice(Math.min(VERB_REQUEUE_GAP, squeue.length), 0, { id: c.id, re: true });
+  nextStart();
+}
+
+function startRowHtml(x, check) {
+  return `<div class="mrow vqrow" data-id="${esc(x.id)}">
+    <div class="en">${check && startDone(x) ? '<span class="vcheck">✓</span>' : ''}${esc(x.en)}${x.alt ? ' ／ ' + esc(x.alt.en) : ''}<span class="vqrow-kana">${esc(x.kana)}</span></div>
+    <div class="meta">${esc(x.j.replace(/　/g, ' '))}　─　${esc(x.ex.en)}</div>
+  </div>`;
+}
+function bindStartRows(area) {
+  area.querySelectorAll('.vqrow').forEach(el => { el.onclick = () => { const x = SBY_ID[el.dataset.id]; if (x) speak(x.ex.en); }; });
+}
+
+function finishStartRound(quit) {
+  scur = null;
+  const r = sRound;
+  if (r.n) {
+    sstat.sessions.push({ day: todayISO(), step: sStepNo, n: r.n, ok: r.ok });
+    if (sstat.sessions.length > 60) sstat.sessions = sstat.sessions.slice(-60);
+    const keep = Object.keys(sstat.days).sort().slice(-60);
+    sstat.days = Object.fromEntries(keep.map(d => [d, sstat.days[d]]));
+    saveStartStat();
+  }
+  const seen = new Set();
+  const miss = r.log.filter(l => !l.ok && !seen.has(l.id) && seen.add(l.id));
+  const today = startToday();
+  const area = document.getElementById('startArea');
+  area.innerHTML = `
+    <div class="mresult">
+      <div class="empty" style="padding:30px 20px 10px">
+        <div class="big">${quit ? '🏁' : (miss.length ? '🎉' : '⚡')}</div>
+        <div>${quit ? 'ここまでを記録しました' : (today >= START_DAILY ? `今日の ${START_DAILY} 問、おわり` : 'おわり')}</div>
+      </div>
+      <div class="stats-summary">
+        <div class="ss-item"><div class="ss-num">${r.ok}</div><div class="ss-lab">言えた</div></div>
+        <div class="ss-item"><div class="ss-num">${miss.length}</div><div class="ss-lab">言えなかった</div></div>
+        <div class="ss-item"><div class="ss-num">${today}</div><div class="ss-lab">今日こなした枚数</div></div>
+      </div>
+      ${miss.length ? `<h3>言えなかった ${miss.length} 枚（タップで例文を聞く）</h3>` + miss.map(l => startRowHtml(SBY_ID[l.id], false)).join('') : ''}
+      <button class="big-btn" style="margin-top:24px" id="sAgainBtn">${today < START_DAILY && !sStepNo ? `続きをやる（残り ${START_DAILY - today} 問）` : `もう ${START_DAILY} 問`}</button>
+      <button class="big-btn secondary" id="sHomeBtn">ホームへ</button>
+    </div>`;
+  bindStartRows(area);
+  document.getElementById('sAgainBtn').onclick = () => startStart(sStepNo);
+  document.getElementById('sHomeBtn').onclick = goHome;
+  document.getElementById('dueCount').textContent = '–';
+  window.scrollTo(0, 0);
+}
+
+// 段の中身（一覧）。眺めて聞くための場所。
+function openStartStep(no) {
+  const st = SSTEPS.find(x => x.no === no);
+  if (!st) return;
+  scur = null;
+  showView('startView');
+  const xs = startsOfStep(no);
+  const area = document.getElementById('startArea');
+  area.innerHTML = `
+    <div class="mresult">
+      <h1>ステップ ${st.no}　${esc(st.name)}</h1>
+      <p class="sub">${esc(st.sub)}（覚えた ${startStepDone(no)} / ${xs.length}）</p>
+      <h3>この ${xs.length} 個（タップで例文を聞く）</h3>
+      ${xs.map(x => startRowHtml(x, true)).join('')}
+      <button class="big-btn secondary" style="margin-top:20px" id="sStartBtn">このステップだけで ${START_DAILY} 問</button>
+      <button class="big-btn secondary" id="sHomeBtn">ホームへ</button>
+    </div>`;
+  bindStartRows(area);
+  document.getElementById('sStartBtn').onclick = () => startStart(no);
+  document.getElementById('sHomeBtn').onclick = goHome;
+  document.getElementById('dueCount').textContent = '–';
+  window.scrollTo(0, 0);
+}
+
+function renderStartHome() {
+  const box = document.getElementById('startBox');
+  if (!box) return;
+  box.hidden = !STARTS.length;
+  if (!STARTS.length) return;
+  const today = startToday();
+  document.getElementById('startCount').textContent = today >= START_DAILY ? `今日 ${today} 問 ✓` : `今日 ${today} / ${START_DAILY}`;
+  const btn = document.getElementById('startDrillBtn');
+  btn.textContent = today >= START_DAILY ? `もう ${START_DAILY} 問やる` : (today ? `続きをやる（残り ${START_DAILY - today} 問）` : `今日の ${START_DAILY} 問をやる`);
+  btn.classList.toggle('secondary', today >= START_DAILY);
+  const cur = startCurrentStep();
+  document.getElementById('startSteps').innerHTML = SSTEPS.map(st => {
+    const all = startsOfStep(st.no).length;
+    const done = startStepDone(st.no);
+    const cls = st.no === cur ? ' cur' : (st.no > cur ? ' later' : '');
+    return `<button class="vstep${cls}" data-no="${st.no}">
+      <div class="vstep-head"><span class="vstep-name">${st.no}　${esc(st.name)}${st.no === cur ? '<span class="vstep-now">いまここ</span>' : ''}</span><span class="vstep-cnt">${done} / ${all}</span></div>
+      <div class="bar"><span style="width:${all ? Math.round(done / all * 100) : 0}%"></span></div>
+    </button>`; }).join('');
+  document.querySelectorAll('#startSteps .vstep').forEach(b => { b.onclick = () => openStartStep(Number(b.dataset.no)); });
 }
 
 /* ---------- 聞き返しで会話を続ける（相手の一言 → 返しを選ぶ → 相手が答える → …） ----------
@@ -3209,11 +3491,13 @@ async function init() {
   loadDrill();
   loadModalStat();
   loadVerbStat();
+  loadStartStat();
   loadReplyStat();
   loadTextbook();
   await loadData();
   await loadModals();
   await loadVerbs();
+  await loadStarts();
   await loadReplies();
 
   document.querySelectorAll('#modeSwitch button').forEach(b => {
@@ -3240,6 +3524,7 @@ async function init() {
   document.getElementById('startModalBtn').onclick = startModal;
   document.getElementById('goModalMapBtn').onclick = goModalMap;
   document.getElementById('verbTodayBtn').onclick = () => startVerb(0);
+  document.getElementById('startDrillBtn').onclick = () => startStart(0);
   document.getElementById('replyTodayBtn').onclick = startReplyToday;
   document.getElementById('replyListBtn').onclick = openReplyList;
   document.getElementById('yakuTodayBtn').onclick = startYaku;
