@@ -1688,8 +1688,10 @@ function handleRestoreFile(file) {
 
 /* ---------- 初期化 ---------- */
 /* ---------- 動詞の 3 つの形（I ＋ 動詞を反射で言う） ----------
-   「私　見た」→ I saw、「私　もう　見た」→ I've seen。主語と動詞だけ・英語の語順・例文なし。
-   毎日ランダムに VERB_DAILY 問。出るのは「いまここ」のステップまでの動詞（1 つの動詞に 現在・過去・完了 の 3 枚）。
+   「私　見た」→ I saw、「私　もう　見た」→ I've seen、「私　これから　見る」→ I'll see。主語と動詞だけ・英語の語順・例文なし。
+   毎日ランダムに VERB_DAILY 問。出るのは「いまここ」のステップまでの動詞（1 つの動詞に 現在・過去・完了・未来 の 4 枚）。
+   カードの上に 過去 ─ 今 ─ 未来 の印（verbTimeHtml）。いつの話かを、文字を読む前に目で分かるようにする。
+   ステップは会話でよく使う順（規則動詞も入る）。
    データは data/verbs.json。進捗は端末内 (VERB_KEY)。SRS や一覧には混ぜない。 */
 const VERB_URL = 'data/verbs.json';
 const VERB_KEY = 'phrasedeck.verb.v1';
@@ -1697,6 +1699,8 @@ const VERB_DAILY = 50;           // 1 日にこなす枚数
 const VERB_DONE_STREAK = 2;      // 続けてこの回数「言えた」で、その 1 枚は覚えた
 const VERB_OPEN_RATE = 0.8;      // ステップの動詞のこの割合を覚えたら、次のステップも出はじめる
 const VERB_REQUEUE_GAP = 3;      // 言えなかった 1 枚が再登場するまでの枚数
+const VERB_CARDS = 4;            // 1 つの動詞の枚数（0 現在・1 過去・2 完了・3 未来。番号は成績の鍵なので変えない）
+const VERB_TENSE = ['now', 'past', 'perf', 'fut'];
 
 let VSTEPS = [];
 let VPATS = {};
@@ -1726,7 +1730,7 @@ async function loadVerbs() {
   } catch { /* オフラインで取れなければ箱を出さない */ }
   VSTEPS = j.steps || [];
   VPATS = j.patterns || {};
-  VERBS = (j.verbs || []).filter(v => Array.isArray(v.q) && v.q.length === 3);
+  VERBS = (j.verbs || []).filter(v => Array.isArray(v.q) && v.q.length >= VERB_CARDS);
   VBY_ID = {};
   for (const v of VERBS) VBY_ID[v.id] = v;
 }
@@ -1734,8 +1738,8 @@ async function loadVerbs() {
 function verbsOfStep(no) { return VERBS.filter(v => v.step === no); }
 function vkey(id, i) { return id + '#' + i; }
 function vcardStat(id, i) { return vstat.items[vkey(id, i)]; }
-// 動詞を覚えた = 3 枚（現在・過去・完了）とも覚えた
-function verbDone(v) { return [0, 1, 2].every(i => { const s = vcardStat(v.id, i); return !!s && s.streak >= VERB_DONE_STREAK; }); }
+// 動詞を覚えた = 4 枚（現在・過去・完了・未来）とも覚えた
+function verbDone(v) { return [0, 1, 2, 3].every(i => { const s = vcardStat(v.id, i); return !!s && s.streak >= VERB_DONE_STREAK; }); }
 function verbStepDone(no) { return verbsOfStep(no).filter(verbDone).length; }
 // いまここ = まだ 8 割覚えていない最初のステップ
 function verbCurrentStep() {
@@ -1757,6 +1761,14 @@ function verbExHtml(ans, en) {
   if (!m) return esc(en);
   return esc(en.slice(0, m.index)) + `<span class="hit">${esc(m[0])}</span>` + esc(en.slice(m.index + m[0].length));
 }
+// 過去 ─ 今 ─ 未来 の印。完了（もう・ずっと）は 過去から今までを 1 本につなぐ。
+function verbTimeHtml(i) {
+  const t = VERB_TENSE[i] || 'now';
+  return `<div class="vtime t-${t}">
+    <div class="vt-track"><span class="vt-dot d0"></span><span class="vt-seg s0"></span><span class="vt-dot d1"></span><span class="vt-seg s1"></span><span class="vt-dot d2"></span></div>
+    <div class="vt-labs"><span class="l0">過去</span><span class="l1">今</span><span class="l2">未来</span></div>
+  </div>`;
+}
 function vcardWeight(id, i) {
   const s = vcardStat(id, i);
   if (!s || !s.n) return 3;                 // まだ出ていない
@@ -1769,7 +1781,7 @@ function buildVerbQueue(no, n) {
   const cur = verbCurrentStep();
   const vs = no ? verbsOfStep(no) : VERBS.filter(v => v.step <= cur);
   const all = [];
-  for (const v of vs) for (let i = 0; i < 3; i++) all.push({ id: v.id, i });
+  for (const v of vs) for (let i = 0; i < VERB_CARDS; i++) all.push({ id: v.id, i });
   const out = [];
   let bag = [];
   let guard = 0;
@@ -1780,7 +1792,7 @@ function buildVerbQueue(no, n) {
     for (; k < bag.length - 1; k++) { r -= bag[k].w; if (r <= 0) break; }
     const c = bag[k];
     const last = out[out.length - 1];
-    if (last && last.id === c.id && all.length > 3) { if (bag.length === 1) bag = []; continue; }   // 同じ動詞は続けない
+    if (last && last.id === c.id && all.length > VERB_CARDS) { if (bag.length === 1) bag = []; continue; }   // 同じ動詞は続けない
     bag.splice(k, 1);
     out.push({ id: c.id, i: c.i, re: false });
   }
@@ -1813,7 +1825,7 @@ function renderVerbCard(revealed) {
   const q = v.q[c.i];
   const area = document.getElementById('verbArea');
   document.getElementById('dueCount').textContent = vqueue.length + 1;
-  const top = `<div class="mtop"><span>${vRound.n + 1} / ${vRound.n + 1 + vqueue.length}</span><span>${c.re ? 'もう一度' : ''}</span></div>`;
+  const top = `<div class="mtop"><span>${vRound.n + 1} / ${vRound.n + 1 + vqueue.length}</span><span>${c.re ? 'もう一度' : ''}</span></div>${verbTimeHtml(c.i)}`;
   const prompt = `<div class="vprompt">${q.j.split('　').map(w => `<span>${esc(w)}</span>`).join('')}</div>`;
   if (!revealed) {
     area.innerHTML = `
@@ -1835,12 +1847,13 @@ function renderVerbCard(revealed) {
       ${prompt}
       <div class="vans" id="vAns">${esc(q.en.slice(0, sp))} <span class="hit">${esc(q.en.slice(sp + 1))}</span></div>
       <div class="vans-kana">${esc(q.kana)}</div>
-      <div class="vline">${v.f.map((f, i) => `<span class="${i === c.i ? 'on' : ''}">${esc(f)}</span>`).join(' · ')}</div>
+      <div class="vline">${v.f.map((f, i) => `<span class="${i === (c.i === 3 ? 0 : c.i) ? 'on' : ''}">${esc(f)}</span>`).join(' · ')}</div>
       ${ex ? `<div class="vex1" id="vEx">
           <div class="vex1-en"><span class="spk">🔊</span>${verbExHtml(q.en, ex.en)}</div>
           <div class="vex1-ja">${esc(ex.ja)}</div>
         </div>` : ''}
       ${c.i === 2 ? `<div class="vperf">have ＋ 過去分詞 ＝ もう〜した ／ 〜したことがある（何回）／ ずっと〜している。どれになるかは文で決まる。</div>` : ''}
+      ${c.i === 3 ? `<div class="vperf">I'll ＝ I will。あとは原形のまま（形を変えない）。前から決めていた予定なら I'm going to 〜 でもよい。</div>` : ''}
       ${v.note ? `<div class="vnote">${esc(v.note)}</div>` : ''}
       <div class="vgrade">
         <button class="vg-ng" id="vNgBtn">言えなかった</button>

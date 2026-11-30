@@ -1,36 +1,51 @@
 {
- "version": 4,
- "note": "動詞の3つの形（原形→過去形→過去分詞）。q は 現在・過去・完了 の 3 問（j=英語の語順の日本語・en=答え）。ex は答えの面に出す例文（q と同じ順・答えの形で始まる）。会話用＝音で覚える。kana はおおよその読み。say は読み上げ用（綴りが同じで音が変わるもの）。",
+ "version": 5,
+ "note": "動詞の形（原形→過去形→過去分詞）と、いつの話か。q は 現在・過去・完了・未来 の 4 問（j=英語の語順の日本語・en=答え。番号は成績の鍵なので順番を変えない）。ex は答えの面に出す例文（q と同じ順・答えの形で始まる）。段は会話でよく使う順（規則動詞も入る。たまにしか使わないものは最後の 2 段）。会話用＝音で覚える。kana はおおよその読み。say は読み上げ用（綴りが同じで音が変わるもの）。",
  "steps": [
   {
    "no": 1,
-   "name": "超基本 1",
-   "sub": "毎日の会話で必ず出る 15 個"
+   "name": "超頻出 1",
+   "sub": "会話のほとんどがこの 15 個で回る"
   },
   {
    "no": 2,
-   "name": "超基本 2",
-   "sub": "食べる・買う・会う。暮らしの 15 個"
+   "name": "超頻出 2",
+   "sub": "聞く・頼む・手伝う。人とのやりとりの 15 個"
   },
   {
    "no": 3,
-   "name": "基本 1",
-   "sub": "catch・bring・teach など、仕事でも使う 15 個"
+   "name": "毎日の動き",
+   "sub": "食べる・買う・会う・待つ。暮らしの 15 個"
   },
   {
    "no": 4,
-   "name": "基本 2",
-   "sub": "話が広がる 15 個"
+   "name": "よく使う",
+   "sub": "泊まる・歩く・変える・払う。出先でも使う 15 個"
   },
   {
    "no": 5,
-   "name": "応用 1",
-   "sub": "形が変わらない仲間と、3 つ目が「ン」の仲間"
+   "name": "仕事と予定",
+   "sub": "終える・決める・確かめる。段取りの 15 個"
   },
   {
    "no": 6,
-   "name": "応用 2",
+   "name": "話が広がる 1",
+   "sub": "休みの日や出来事を話す 15 個"
+  },
+  {
+   "no": 7,
+   "name": "話が広がる 2",
    "sub": "ここまで言えたら会話で困らない 15 個"
+  },
+  {
+   "no": 8,
+   "name": "たまに使う 1",
+   "sub": "頻出を覚えきってから出てくる 15 個"
+  },
+  {
+   "no": 9,
+   "name": "たまに使う 2",
+   "sub": "会話ではめったに出ない 15 個"
   }
  ],
  "patterns": {
@@ -65,6 +80,18 @@
   "abb": {
    "name": "2 つ目＝3 つ目",
    "tip": "2 つ目と 3 つ目が同じ"
+  },
+  "ed-t": {
+   "name": "-ed が「ト」",
+   "tip": "規則動詞。k・p・sh・ch・s の音のあとの -ed は息だけの「ト」"
+  },
+  "ed-d": {
+   "name": "-ed が「ド」",
+   "tip": "規則動詞。声の出る音のあとの -ed は軽い「ド」"
+  },
+  "ed-id": {
+   "name": "-ed が「イッド」",
+   "tip": "規則動詞。t・d で終わると -ed は「イッド」と 1 拍ふえる"
   }
  },
  "verbs": [
@@ -95,6 +122,10 @@
     {
      "en": "I've been to Okinawa twice.",
      "ja": "沖縄には 2 回行ったことがある。"
+    },
+    {
+     "en": "I'll be busy tomorrow.",
+     "ja": "明日は忙しい。"
     }
    ],
    "q": [
@@ -112,6 +143,11 @@
      "j": "私　ずっと　〜です",
      "en": "I've been",
      "kana": "アイヴ ビン"
+    },
+    {
+     "j": "私　これから　〜です",
+     "en": "I'll be",
+     "kana": "アイル ビー"
     }
    ],
    "note": "I・he・she・it は was、you・we・they は were。been は「ビーン」より短く「ビン」。",
@@ -148,6 +184,10 @@
     {
      "en": "I've had enough, thank you.",
      "ja": "もう十分いただきました。"
+    },
+    {
+     "en": "I'll have the same.",
+     "ja": "私も同じものにします。"
     }
    ],
    "q": [
@@ -165,6 +205,11 @@
      "j": "私　ずっと　持っている",
      "en": "I've had",
      "kana": "アイヴ ハッド"
+    },
+    {
+     "j": "私　これから　持つ",
+     "en": "I'll have",
+     "kana": "アイル ハヴ"
     }
    ]
   },
@@ -195,6 +240,10 @@
     {
      "en": "I've already done it.",
      "ja": "それはもうやりました。"
+    },
+    {
+     "en": "I'll do it tomorrow.",
+     "ja": "明日やります。"
     }
    ],
    "q": [
@@ -212,6 +261,11 @@
      "j": "私　もう　した",
      "en": "I've done",
      "kana": "アイヴ ダン"
+    },
+    {
+     "j": "私　これから　する",
+     "en": "I'll do",
+     "kana": "アイル ドゥー"
     }
    ],
    "note": "done は「ドーン」ではなく「ダン」。"
@@ -243,6 +297,10 @@
     {
      "en": "I've gone too far.",
      "ja": "やりすぎてしまった。"
+    },
+    {
+     "en": "I'll go with you.",
+     "ja": "一緒に行きます。"
     }
    ],
    "q": [
@@ -260,6 +318,11 @@
      "j": "私　もう　行った",
      "en": "I've gone",
      "kana": "アイヴ ゴーン"
+    },
+    {
+     "j": "私　これから　行く",
+     "en": "I'll go",
+     "kana": "アイル ゴウ"
     }
    ],
    "note": "「行ったことがある」は have been to。have gone は「行ってしまって、今いない」。"
@@ -291,6 +354,10 @@
     {
      "en": "I've gotten used to it.",
      "ja": "もう慣れた。"
+    },
+    {
+     "en": "I'll get a coffee.",
+     "ja": "コーヒーを買ってきます。"
     }
    ],
    "q": [
@@ -308,6 +375,11 @@
      "j": "私　もう　手に入れた",
      "en": "I've gotten",
      "kana": "アイヴ ガットゥン"
+    },
+    {
+     "j": "私　これから　手に入れる",
+     "en": "I'll get",
+     "kana": "アイル ゲット"
     }
    ],
    "note": "アメリカは gotten、イギリスは got。どちらでも通じる。"
@@ -339,6 +411,10 @@
     {
      "en": "I've made a mistake.",
      "ja": "間違えてしまった。"
+    },
+    {
+     "en": "I'll make dinner tonight.",
+     "ja": "今夜は私が夕食を作ります。"
     }
    ],
    "q": [
@@ -356,6 +432,11 @@
      "j": "私　もう　作った",
      "en": "I've made",
      "kana": "アイヴ メイド"
+    },
+    {
+     "j": "私　これから　作る",
+     "en": "I'll make",
+     "kana": "アイル メイク"
     }
    ]
   },
@@ -386,6 +467,10 @@
     {
      "en": "I've said that many times.",
      "ja": "それは何度も言ってきた。"
+    },
+    {
+     "en": "I'll say hello to him.",
+     "ja": "彼によろしく言っておきます。"
     }
    ],
    "q": [
@@ -403,6 +488,11 @@
      "j": "私　もう　言った",
      "en": "I've said",
      "kana": "アイヴ セッド"
+    },
+    {
+     "j": "私　これから　言う",
+     "en": "I'll say",
+     "kana": "アイル セイ"
     }
    ],
    "note": "「セイド」ではなく「セッド」。"
@@ -434,6 +524,10 @@
     {
      "en": "I've seen that movie.",
      "ja": "その映画は見たことがある。"
+    },
+    {
+     "en": "I'll see you tomorrow.",
+     "ja": "また明日。"
     }
    ],
    "q": [
@@ -451,6 +545,11 @@
      "j": "私　もう　見た",
      "en": "I've seen",
      "kana": "アイヴ スィーン"
+    },
+    {
+     "j": "私　これから　見る",
+     "en": "I'll see",
+     "kana": "アイル スィー"
     }
    ]
   },
@@ -481,6 +580,10 @@
     {
      "en": "I've come to help.",
      "ja": "手伝いに来たよ。"
+    },
+    {
+     "en": "I'll come back later.",
+     "ja": "あとでまた来ます。"
     }
    ],
    "q": [
@@ -498,6 +601,11 @@
      "j": "私　もう　来た",
      "en": "I've come",
      "kana": "アイヴ カム"
+    },
+    {
+     "j": "私　これから　来る",
+     "en": "I'll come",
+     "kana": "アイル カム"
     }
    ]
   },
@@ -528,6 +636,10 @@
     {
      "en": "I've taken the medicine.",
      "ja": "薬はもう飲んだ。"
+    },
+    {
+     "en": "I'll take this one.",
+     "ja": "これにします。"
     }
    ],
    "q": [
@@ -545,6 +657,11 @@
      "j": "私　もう　取った",
      "en": "I've taken",
      "kana": "アイヴ テイクン"
+    },
+    {
+     "j": "私　これから　取る",
+     "en": "I'll take",
+     "kana": "アイル テイク"
     }
    ]
   },
@@ -575,6 +692,10 @@
     {
      "en": "I've known him for ten years.",
      "ja": "彼とは 10 年来の知り合いだ。"
+    },
+    {
+     "en": "I'll know tomorrow.",
+     "ja": "明日わかります。"
     }
    ],
    "q": [
@@ -592,6 +713,11 @@
      "j": "私　ずっと　知っている",
      "en": "I've known",
      "kana": "アイヴ ノウン"
+    },
+    {
+     "j": "私　これから　知る",
+     "en": "I'll know",
+     "kana": "アイル ノウ"
     }
    ],
    "note": "knew は new と同じ音。"
@@ -623,6 +749,10 @@
     {
      "en": "I've thought about it a lot.",
      "ja": "それについてはよく考えてきた。"
+    },
+    {
+     "en": "I'll think about it.",
+     "ja": "考えておきます。"
     }
    ],
    "q": [
@@ -640,12 +770,188 @@
      "j": "私　もう　思った",
      "en": "I've thought",
      "kana": "アイヴ ソート"
+    },
+    {
+     "j": "私　これから　思う",
+     "en": "I'll think",
+     "kana": "アイル スィンク"
     }
    ]
   },
   {
-   "id": "v-give",
+   "id": "v-want",
    "step": 1,
+   "f": [
+    "want",
+    "wanted",
+    "wanted"
+   ],
+   "kana": [
+    "ウォント",
+    "ウォンティッド",
+    "ウォンティッド"
+   ],
+   "ja": "欲しい",
+   "pat": "ed-id",
+   "ex": [
+    {
+     "en": "I want some coffee.",
+     "ja": "コーヒーが欲しい。"
+    },
+    {
+     "en": "I wanted to go.",
+     "ja": "行きたかった。"
+    },
+    {
+     "en": "I've wanted this for years.",
+     "ja": "何年もこれが欲しかった。"
+    },
+    {
+     "en": "I'll want a break later.",
+     "ja": "あとで休憩が欲しくなる。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　欲しい",
+     "en": "I want",
+     "kana": "アイ ウォント"
+    },
+    {
+     "j": "私　欲しかった",
+     "en": "I wanted",
+     "kana": "アイ ウォンティッド"
+    },
+    {
+     "j": "私　ずっと　欲しい",
+     "en": "I've wanted",
+     "kana": "アイヴ ウォンティッド"
+    },
+    {
+     "j": "私　これから　欲しくなる",
+     "en": "I'll want",
+     "kana": "アイル ウォント"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。t・d で終わる動詞は -ed が「イッド」と 1 拍ふえる。"
+  },
+  {
+   "id": "v-need",
+   "step": 1,
+   "f": [
+    "need",
+    "needed",
+    "needed"
+   ],
+   "kana": [
+    "ニード",
+    "ニーディッド",
+    "ニーディッド"
+   ],
+   "ja": "必要だ",
+   "pat": "ed-id",
+   "ex": [
+    {
+     "en": "I need your help.",
+     "ja": "手伝ってほしい。"
+    },
+    {
+     "en": "I needed more time.",
+     "ja": "もっと時間が必要だった。"
+    },
+    {
+     "en": "I've needed a break for weeks.",
+     "ja": "何週間も休みが必要だった。"
+    },
+    {
+     "en": "I'll need your help tomorrow.",
+     "ja": "明日、手伝いが必要になります。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　必要だ",
+     "en": "I need",
+     "kana": "アイ ニード"
+    },
+    {
+     "j": "私　必要だった",
+     "en": "I needed",
+     "kana": "アイ ニーディッド"
+    },
+    {
+     "j": "私　ずっと　必要だ",
+     "en": "I've needed",
+     "kana": "アイヴ ニーディッド"
+    },
+    {
+     "j": "私　これから　必要になる",
+     "en": "I'll need",
+     "kana": "アイル ニード"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。t・d で終わる動詞は -ed が「イッド」と 1 拍ふえる。"
+  },
+  {
+   "id": "v-like",
+   "step": 1,
+   "f": [
+    "like",
+    "liked",
+    "liked"
+   ],
+   "kana": [
+    "ライク",
+    "ライクト",
+    "ライクト"
+   ],
+   "ja": "好きだ",
+   "pat": "ed-t",
+   "ex": [
+    {
+     "en": "I like spicy food.",
+     "ja": "辛いものが好き。"
+    },
+    {
+     "en": "I liked the movie.",
+     "ja": "その映画は気に入った。"
+    },
+    {
+     "en": "I've liked her music since school.",
+     "ja": "学生のころからずっと彼女の音楽が好き。"
+    },
+    {
+     "en": "I'll like it, I'm sure.",
+     "ja": "きっと気に入ると思う。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　好きだ",
+     "en": "I like",
+     "kana": "アイ ライク"
+    },
+    {
+     "j": "私　好きだった",
+     "en": "I liked",
+     "kana": "アイ ライクト"
+    },
+    {
+     "j": "私　ずっと　好きだ",
+     "en": "I've liked",
+     "kana": "アイヴ ライクト"
+    },
+    {
+     "j": "私　これから　好きになる",
+     "en": "I'll like",
+     "kana": "アイル ライク"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は息だけの「ト」。"
+  },
+  {
+   "id": "v-give",
+   "step": 2,
    "f": [
     "give",
     "gave",
@@ -670,6 +976,10 @@
     {
      "en": "I've given up.",
      "ja": "もうあきらめた。"
+    },
+    {
+     "en": "I'll give you a call.",
+     "ja": "電話します。"
     }
    ],
    "q": [
@@ -687,12 +997,17 @@
      "j": "私　もう　あげた",
      "en": "I've given",
      "kana": "アイヴ ギヴン"
+    },
+    {
+     "j": "私　これから　あげる",
+     "en": "I'll give",
+     "kana": "アイル ギヴ"
     }
    ]
   },
   {
    "id": "v-tell",
-   "step": 1,
+   "step": 2,
    "f": [
     "tell",
     "told",
@@ -717,6 +1032,10 @@
     {
      "en": "I've told him already.",
      "ja": "彼にはもう伝えた。"
+    },
+    {
+     "en": "I'll tell him later.",
+     "ja": "あとで彼に伝えます。"
     }
    ],
    "q": [
@@ -734,12 +1053,17 @@
      "j": "私　もう　伝えた",
      "en": "I've told",
      "kana": "アイヴ トウルド"
+    },
+    {
+     "j": "私　これから　伝える",
+     "en": "I'll tell",
+     "kana": "アイル テル"
     }
    ]
   },
   {
    "id": "v-find",
-   "step": 1,
+   "step": 2,
    "f": [
     "find",
     "found",
@@ -764,6 +1088,10 @@
     {
      "en": "I've found a good restaurant.",
      "ja": "いい店を見つけたよ。"
+    },
+    {
+     "en": "I'll find a way.",
+     "ja": "なんとか方法を見つけます。"
     }
    ],
    "q": [
@@ -781,443 +1109,412 @@
      "j": "私　もう　見つけた",
      "en": "I've found",
      "kana": "アイヴ ファウンド"
+    },
+    {
+     "j": "私　これから　見つける",
+     "en": "I'll find",
+     "kana": "アイル ファインド"
     }
    ]
   },
   {
-   "id": "v-eat",
+   "id": "v-look",
    "step": 2,
    "f": [
-    "eat",
-    "ate",
-    "eaten"
+    "look",
+    "looked",
+    "looked"
    ],
    "kana": [
-    "イート",
-    "エイト",
-    "イートゥン"
+    "ルック",
+    "ルックト",
+    "ルックト"
    ],
-   "ja": "食べる",
-   "pat": "en",
+   "ja": "目を向ける（look at で見る）",
+   "pat": "ed-t",
    "ex": [
     {
-     "en": "I eat breakfast at seven.",
-     "ja": "7 時に朝食を食べる。"
+     "en": "I look at my phone too much.",
+     "ja": "スマホを見すぎる。"
     },
     {
-     "en": "I ate too much.",
-     "ja": "食べすぎた。"
+     "en": "I looked everywhere.",
+     "ja": "あちこち探した。"
     },
     {
-     "en": "I've already eaten.",
-     "ja": "もう食べました。"
+     "en": "I've looked at it already.",
+     "ja": "それはもう見ました。"
+    },
+    {
+     "en": "I'll look into it.",
+     "ja": "調べておきます。"
     }
    ],
    "q": [
     {
-     "j": "私　食べる",
-     "en": "I eat",
-     "kana": "アイ イート"
+     "j": "私　目を向ける",
+     "en": "I look",
+     "kana": "アイ ルック"
     },
     {
-     "j": "私　食べた",
-     "en": "I ate",
-     "kana": "アイ エイト"
+     "j": "私　目を向けた",
+     "en": "I looked",
+     "kana": "アイ ルックト"
     },
     {
-     "j": "私　もう　食べた",
-     "en": "I've eaten",
-     "kana": "アイヴ イートゥン"
+     "j": "私　もう　目を向けた",
+     "en": "I've looked",
+     "kana": "アイヴ ルックト"
+    },
+    {
+     "j": "私　これから　目を向ける",
+     "en": "I'll look",
+     "kana": "アイル ルック"
     }
    ],
-   "note": "ate は数字の eight と同じ音。"
+   "note": "規則動詞（-ed を付けるだけ）。-ed は息だけの「ト」。look だけでは「見る」にならない。look at 〜 で「〜を見る」。"
   },
   {
-   "id": "v-drink",
+   "id": "v-use",
    "step": 2,
    "f": [
-    "drink",
-    "drank",
-    "drunk"
+    "use",
+    "used",
+    "used"
    ],
    "kana": [
-    "ドリンク",
-    "ドレァンク",
-    "ドランク"
+    "ユーズ",
+    "ユーズド",
+    "ユーズド"
    ],
-   "ja": "飲む",
-   "pat": "iau",
+   "ja": "使う",
+   "pat": "ed-d",
    "ex": [
     {
-     "en": "I drink coffee every morning.",
-     "ja": "毎朝コーヒーを飲む。"
+     "en": "I use this app every day.",
+     "ja": "このアプリを毎日使う。"
     },
     {
-     "en": "I drank too much last night.",
-     "ja": "昨日の夜は飲みすぎた。"
+     "en": "I used your pen.",
+     "ja": "あなたのペンを使った。"
     },
     {
-     "en": "I've never drunk sake.",
-     "ja": "日本酒は飲んだことがない。"
+     "en": "I've used it before.",
+     "ja": "前に使ったことがある。"
+    },
+    {
+     "en": "I'll use the stairs.",
+     "ja": "階段を使います。"
     }
    ],
    "q": [
     {
-     "j": "私　飲む",
-     "en": "I drink",
-     "kana": "アイ ドリンク"
+     "j": "私　使う",
+     "en": "I use",
+     "kana": "アイ ユーズ"
     },
     {
-     "j": "私　飲んだ",
-     "en": "I drank",
-     "kana": "アイ ドレァンク"
+     "j": "私　使った",
+     "en": "I used",
+     "kana": "アイ ユーズド"
     },
     {
-     "j": "私　もう　飲んだ",
-     "en": "I've drunk",
-     "kana": "アイヴ ドランク"
+     "j": "私　もう　使った",
+     "en": "I've used",
+     "kana": "アイヴ ユーズド"
+    },
+    {
+     "j": "私　これから　使う",
+     "en": "I'll use",
+     "kana": "アイル ユーズ"
     }
-   ]
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
   },
   {
-   "id": "v-buy",
+   "id": "v-work",
    "step": 2,
    "f": [
-    "buy",
-    "bought",
-    "bought"
+    "work",
+    "worked",
+    "worked"
    ],
    "kana": [
-    "バイ",
-    "ボート",
-    "ボート"
+    "ワーク",
+    "ワークト",
+    "ワークト"
    ],
-   "ja": "買う",
-   "pat": "ought",
+   "ja": "働く",
+   "pat": "ed-t",
    "ex": [
     {
-     "en": "I buy lunch at the convenience store.",
-     "ja": "昼はコンビニで買う。"
+     "en": "I work from home.",
+     "ja": "在宅で働いている。"
     },
     {
-     "en": "I bought a new bag.",
-     "ja": "新しいかばんを買った。"
+     "en": "I worked late last night.",
+     "ja": "昨夜は遅くまで働いた。"
     },
     {
-     "en": "I've bought the tickets.",
-     "ja": "チケットはもう買ってある。"
+     "en": "I've worked here for ten years.",
+     "ja": "ここで 10 年働いている。"
+    },
+    {
+     "en": "I'll work on it tomorrow.",
+     "ja": "明日それに取りかかります。"
     }
    ],
    "q": [
     {
-     "j": "私　買う",
-     "en": "I buy",
-     "kana": "アイ バイ"
+     "j": "私　働く",
+     "en": "I work",
+     "kana": "アイ ワーク"
     },
     {
-     "j": "私　買った",
-     "en": "I bought",
-     "kana": "アイ ボート"
+     "j": "私　働いた",
+     "en": "I worked",
+     "kana": "アイ ワークト"
     },
     {
-     "j": "私　もう　買った",
-     "en": "I've bought",
-     "kana": "アイヴ ボート"
+     "j": "私　ずっと　働いている",
+     "en": "I've worked",
+     "kana": "アイヴ ワークト"
+    },
+    {
+     "j": "私　これから　働く",
+     "en": "I'll work",
+     "kana": "アイル ワーク"
     }
-   ]
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は息だけの「ト」。"
   },
   {
-   "id": "v-meet",
+   "id": "v-call",
    "step": 2,
    "f": [
-    "meet",
-    "met",
-    "met"
+    "call",
+    "called",
+    "called"
    ],
    "kana": [
-    "ミート",
-    "メット",
-    "メット"
+    "コール",
+    "コールド",
+    "コールド"
    ],
-   "ja": "会う",
-   "pat": "short",
+   "ja": "電話する・呼ぶ",
+   "pat": "ed-d",
    "ex": [
     {
-     "en": "I meet my friends on weekends.",
-     "ja": "週末は友だちと会う。"
+     "en": "I call my mother every week.",
+     "ja": "毎週、母に電話する。"
     },
     {
-     "en": "I met her in Takamatsu.",
-     "ja": "彼女とは高松で会った。"
+     "en": "I called you last night.",
+     "ja": "昨夜電話したよ。"
     },
     {
-     "en": "I've met him before.",
-     "ja": "彼には前に会ったことがある。"
+     "en": "I've called a taxi.",
+     "ja": "タクシーはもう呼びました。"
+    },
+    {
+     "en": "I'll call you later.",
+     "ja": "あとで電話します。"
     }
    ],
    "q": [
     {
-     "j": "私　会う",
-     "en": "I meet",
-     "kana": "アイ ミート"
+     "j": "私　電話する",
+     "en": "I call",
+     "kana": "アイ コール"
     },
     {
-     "j": "私　会った",
-     "en": "I met",
-     "kana": "アイ メット"
+     "j": "私　電話した",
+     "en": "I called",
+     "kana": "アイ コールド"
     },
     {
-     "j": "私　もう　会った",
-     "en": "I've met",
-     "kana": "アイヴ メット"
+     "j": "私　もう　電話した",
+     "en": "I've called",
+     "kana": "アイヴ コールド"
+    },
+    {
+     "j": "私　これから　電話する",
+     "en": "I'll call",
+     "kana": "アイル コール"
     }
-   ]
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
   },
   {
-   "id": "v-speak",
+   "id": "v-try",
    "step": 2,
    "f": [
-    "speak",
-    "spoke",
-    "spoken"
+    "try",
+    "tried",
+    "tried"
    ],
    "kana": [
-    "スピーク",
-    "スポウク",
-    "スポウクン"
+    "トライ",
+    "トライド",
+    "トライド"
+   ],
+   "ja": "試す",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I try to walk every day.",
+     "ja": "毎日歩くようにしている。"
+    },
+    {
+     "en": "I tried my best.",
+     "ja": "ベストを尽くした。"
+    },
+    {
+     "en": "I've tried that already.",
+     "ja": "それはもう試した。"
+    },
+    {
+     "en": "I'll try again.",
+     "ja": "もう一度やってみます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　試す",
+     "en": "I try",
+     "kana": "アイ トライ"
+    },
+    {
+     "j": "私　試した",
+     "en": "I tried",
+     "kana": "アイ トライド"
+    },
+    {
+     "j": "私　もう　試した",
+     "en": "I've tried",
+     "kana": "アイヴ トライド"
+    },
+    {
+     "j": "私　これから　試す",
+     "en": "I'll try",
+     "kana": "アイル トライ"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-ask",
+   "step": 2,
+   "f": [
+    "ask",
+    "asked",
+    "asked"
+   ],
+   "kana": [
+    "アスク",
+    "アスクト",
+    "アスクト"
+   ],
+   "ja": "たずねる・頼む",
+   "pat": "ed-t",
+   "ex": [
+    {
+     "en": "I ask a lot of questions.",
+     "ja": "質問をたくさんする。"
+    },
+    {
+     "en": "I asked him the way.",
+     "ja": "彼に道を聞いた。"
+    },
+    {
+     "en": "I've asked her already.",
+     "ja": "彼女にはもう聞いた。"
+    },
+    {
+     "en": "I'll ask my boss.",
+     "ja": "上司に聞いてみます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　たずねる",
+     "en": "I ask",
+     "kana": "アイ アスク"
+    },
+    {
+     "j": "私　たずねた",
+     "en": "I asked",
+     "kana": "アイ アスクト"
+    },
+    {
+     "j": "私　もう　たずねた",
+     "en": "I've asked",
+     "kana": "アイヴ アスクト"
+    },
+    {
+     "j": "私　これから　たずねる",
+     "en": "I'll ask",
+     "kana": "アイル アスク"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は息だけの「ト」。"
+  },
+  {
+   "id": "v-talk",
+   "step": 2,
+   "f": [
+    "talk",
+    "talked",
+    "talked"
+   ],
+   "kana": [
+    "トーク",
+    "トークト",
+    "トークト"
    ],
    "ja": "話す",
-   "pat": "en",
+   "pat": "ed-t",
    "ex": [
     {
-     "en": "I speak a little English.",
-     "ja": "英語を少し話す。"
+     "en": "I talk to my parents every week.",
+     "ja": "毎週、両親と話す。"
     },
     {
-     "en": "I spoke to the manager.",
-     "ja": "店長と話した。"
+     "en": "I talked to her yesterday.",
+     "ja": "昨日、彼女と話した。"
     },
     {
-     "en": "I've spoken to her about it.",
-     "ja": "その件は彼女に話してある。"
+     "en": "I've talked to him about it.",
+     "ja": "その件は彼に話してある。"
+    },
+    {
+     "en": "I'll talk to you later.",
+     "ja": "またあとで話そう。"
     }
    ],
    "q": [
     {
      "j": "私　話す",
-     "en": "I speak",
-     "kana": "アイ スピーク"
+     "en": "I talk",
+     "kana": "アイ トーク"
     },
     {
      "j": "私　話した",
-     "en": "I spoke",
-     "kana": "アイ スポウク"
+     "en": "I talked",
+     "kana": "アイ トークト"
     },
     {
      "j": "私　もう　話した",
-     "en": "I've spoken",
-     "kana": "アイヴ スポウクン"
-    }
-   ]
-  },
-  {
-   "id": "v-write",
-   "step": 2,
-   "f": [
-    "write",
-    "wrote",
-    "written"
-   ],
-   "kana": [
-    "ライト",
-    "ロウト",
-    "リトゥン"
-   ],
-   "ja": "書く",
-   "pat": "en",
-   "ex": [
-    {
-     "en": "I write a lot of emails.",
-     "ja": "メールをたくさん書く。"
+     "en": "I've talked",
+     "kana": "アイヴ トークト"
     },
     {
-     "en": "I wrote an email.",
-     "ja": "メールを書いた。"
-    },
-    {
-     "en": "I've written three reports this week.",
-     "ja": "今週は報告書を 3 本書いた。"
+     "j": "私　これから　話す",
+     "en": "I'll talk",
+     "kana": "アイル トーク"
     }
    ],
-   "q": [
-    {
-     "j": "私　書く",
-     "en": "I write",
-     "kana": "アイ ライト"
-    },
-    {
-     "j": "私　書いた",
-     "en": "I wrote",
-     "kana": "アイ ロウト"
-    },
-    {
-     "j": "私　もう　書いた",
-     "en": "I've written",
-     "kana": "アイヴ リトゥン"
-    }
-   ]
-  },
-  {
-   "id": "v-read",
-   "step": 2,
-   "f": [
-    "read",
-    "read",
-    "read"
-   ],
-   "kana": [
-    "リード",
-    "レッド",
-    "レッド"
-   ],
-   "ja": "読む",
-   "pat": "short",
-   "ex": [
-    {
-     "en": "I read the news every morning.",
-     "ja": "毎朝ニュースを読む。"
-    },
-    {
-     "en": "I read it yesterday.",
-     "ja": "昨日それを読んだ。",
-     "say": "I red it yesterday."
-    },
-    {
-     "en": "I've read this book twice.",
-     "ja": "この本は 2 回読んだことがある。",
-     "say": "I've red this book twice."
-    }
-   ],
-   "q": [
-    {
-     "j": "私　読む",
-     "en": "I read",
-     "kana": "アイ リード"
-    },
-    {
-     "j": "私　読んだ",
-     "en": "I read",
-     "kana": "アイ レッド",
-     "say": "I red"
-    },
-    {
-     "j": "私　もう　読んだ",
-     "en": "I've read",
-     "kana": "アイヴ レッド",
-     "say": "I've red"
-    }
-   ],
-   "note": "綴りは 3 つとも同じ。音だけ「リード → レッド → レッド」（色の red と同じ音）。",
-   "say": [
-    "read",
-    "red",
-    "red"
-   ]
-  },
-  {
-   "id": "v-hear",
-   "step": 2,
-   "f": [
-    "hear",
-    "heard",
-    "heard"
-   ],
-   "kana": [
-    "ヒア",
-    "ハード",
-    "ハード"
-   ],
-   "ja": "聞こえる・耳にする",
-   "pat": "abb",
-   "ex": [
-    {
-     "en": "I hear that a lot.",
-     "ja": "それはよく聞く。"
-    },
-    {
-     "en": "I heard the news.",
-     "ja": "そのニュースを聞いた。"
-    },
-    {
-     "en": "I've never heard of it.",
-     "ja": "それは聞いたことがない。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　聞く（耳に入る）",
-     "en": "I hear",
-     "kana": "アイ ヒア"
-    },
-    {
-     "j": "私　聞いた（耳に入った）",
-     "en": "I heard",
-     "kana": "アイ ハード"
-    },
-    {
-     "j": "私　もう　聞いた（耳に入った）",
-     "en": "I've heard",
-     "kana": "アイヴ ハード"
-    }
-   ],
-   "note": "「ヒアード」ではなく「ハード」。"
-  },
-  {
-   "id": "v-leave",
-   "step": 2,
-   "f": [
-    "leave",
-    "left",
-    "left"
-   ],
-   "kana": [
-    "リーヴ",
-    "レフト",
-    "レフト"
-   ],
-   "ja": "出発する・置いていく",
-   "pat": "short",
-   "ex": [
-    {
-     "en": "I leave home at seven every day.",
-     "ja": "毎日 7 時に家を出る。"
-    },
-    {
-     "en": "I left home at seven.",
-     "ja": "7 時に家を出た。"
-    },
-    {
-     "en": "I've left my umbrella on the train.",
-     "ja": "電車に傘を忘れてきた。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　出発する",
-     "en": "I leave",
-     "kana": "アイ リーヴ"
-    },
-    {
-     "j": "私　出発した",
-     "en": "I left",
-     "kana": "アイ レフト"
-    },
-    {
-     "j": "私　もう　出発した",
-     "en": "I've left",
-     "kana": "アイヴ レフト"
-    }
-   ]
+   "note": "規則動詞（-ed を付けるだけ）。-ed は息だけの「ト」。"
   },
   {
    "id": "v-feel",
@@ -1246,6 +1543,10 @@
     {
      "en": "I've never felt better.",
      "ja": "最高の気分だ。"
+    },
+    {
+     "en": "I'll feel better tomorrow.",
+     "ja": "明日には良くなっています。"
     }
    ],
    "q": [
@@ -1263,6 +1564,67 @@
      "j": "私　もう　感じた",
      "en": "I've felt",
      "kana": "アイヴ フェルト"
+    },
+    {
+     "j": "私　これから　感じる",
+     "en": "I'll feel",
+     "kana": "アイル フィール"
+    }
+   ]
+  },
+  {
+   "id": "v-leave",
+   "step": 2,
+   "f": [
+    "leave",
+    "left",
+    "left"
+   ],
+   "kana": [
+    "リーヴ",
+    "レフト",
+    "レフト"
+   ],
+   "ja": "出発する・置いていく",
+   "pat": "short",
+   "ex": [
+    {
+     "en": "I leave home at seven every day.",
+     "ja": "毎日 7 時に家を出る。"
+    },
+    {
+     "en": "I left home at seven.",
+     "ja": "7 時に家を出た。"
+    },
+    {
+     "en": "I've left my umbrella on the train.",
+     "ja": "電車に傘を忘れてきた。"
+    },
+    {
+     "en": "I'll leave at six.",
+     "ja": "6 時に出ます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　出発する",
+     "en": "I leave",
+     "kana": "アイ リーヴ"
+    },
+    {
+     "j": "私　出発した",
+     "en": "I left",
+     "kana": "アイ レフト"
+    },
+    {
+     "j": "私　もう　出発した",
+     "en": "I've left",
+     "kana": "アイヴ レフト"
+    },
+    {
+     "j": "私　これから　出発する",
+     "en": "I'll leave",
+     "kana": "アイル リーヴ"
     }
    ]
   },
@@ -1293,6 +1655,10 @@
     {
      "en": "I've put on weight.",
      "ja": "体重が増えた。"
+    },
+    {
+     "en": "I'll put it on the table.",
+     "ja": "テーブルに置いておきます。"
     }
    ],
    "q": [
@@ -1310,107 +1676,535 @@
      "j": "私　もう　置いた",
      "en": "I've put",
      "kana": "アイヴ プット"
+    },
+    {
+     "j": "私　これから　置く",
+     "en": "I'll put",
+     "kana": "アイル プット"
     }
    ]
   },
   {
-   "id": "v-run",
+   "id": "v-help",
    "step": 2,
    "f": [
-    "run",
-    "ran",
-    "run"
+    "help",
+    "helped",
+    "helped"
    ],
    "kana": [
-    "ラン",
-    "レァン",
-    "ラン"
+    "ヘルプ",
+    "ヘルプト",
+    "ヘルプト"
    ],
-   "ja": "走る",
-   "pat": "aba",
+   "ja": "手伝う",
+   "pat": "ed-t",
    "ex": [
     {
-     "en": "I run every morning.",
-     "ja": "毎朝走る。"
+     "en": "I help my wife with dinner.",
+     "ja": "妻の夕食づくりを手伝う。"
     },
     {
-     "en": "I ran to the station.",
-     "ja": "駅まで走った。"
+     "en": "I helped him move.",
+     "ja": "彼の引っ越しを手伝った。"
     },
     {
-     "en": "I've run out of time.",
-     "ja": "時間がなくなった。"
+     "en": "I've helped her many times.",
+     "ja": "何度も彼女を手伝ってきた。"
+    },
+    {
+     "en": "I'll help you with that.",
+     "ja": "それ、手伝います。"
     }
    ],
    "q": [
     {
-     "j": "私　走る",
-     "en": "I run",
-     "kana": "アイ ラン"
+     "j": "私　手伝う",
+     "en": "I help",
+     "kana": "アイ ヘルプ"
     },
     {
-     "j": "私　走った",
-     "en": "I ran",
-     "kana": "アイ レァン"
+     "j": "私　手伝った",
+     "en": "I helped",
+     "kana": "アイ ヘルプト"
     },
     {
-     "j": "私　もう　走った",
-     "en": "I've run",
-     "kana": "アイヴ ラン"
+     "j": "私　もう　手伝った",
+     "en": "I've helped",
+     "kana": "アイヴ ヘルプト"
+    },
+    {
+     "j": "私　これから　手伝う",
+     "en": "I'll help",
+     "kana": "アイル ヘルプ"
     }
    ],
-   "note": "ran は口を横に開いた「レァン」。"
+   "note": "規則動詞（-ed を付けるだけ）。-ed は息だけの「ト」。"
   },
   {
-   "id": "v-sit",
+   "id": "v-start",
    "step": 2,
    "f": [
-    "sit",
-    "sat",
-    "sat"
+    "start",
+    "started",
+    "started"
    ],
    "kana": [
-    "スィット",
-    "サット",
-    "サット"
+    "スタート",
+    "スターティッド",
+    "スターティッド"
    ],
-   "ja": "座る",
+   "ja": "始める",
+   "pat": "ed-id",
+   "ex": [
+    {
+     "en": "I start work at nine.",
+     "ja": "9 時に仕事を始める。"
+    },
+    {
+     "en": "I started a new job.",
+     "ja": "新しい仕事を始めた。"
+    },
+    {
+     "en": "I've started a diet.",
+     "ja": "ダイエットを始めた。"
+    },
+    {
+     "en": "I'll start tomorrow.",
+     "ja": "明日から始めます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　始める",
+     "en": "I start",
+     "kana": "アイ スタート"
+    },
+    {
+     "j": "私　始めた",
+     "en": "I started",
+     "kana": "アイ スターティッド"
+    },
+    {
+     "j": "私　もう　始めた",
+     "en": "I've started",
+     "kana": "アイヴ スターティッド"
+    },
+    {
+     "j": "私　これから　始める",
+     "en": "I'll start",
+     "kana": "アイル スタート"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。t・d で終わる動詞は -ed が「イッド」と 1 拍ふえる。"
+  },
+  {
+   "id": "v-eat",
+   "step": 3,
+   "f": [
+    "eat",
+    "ate",
+    "eaten"
+   ],
+   "kana": [
+    "イート",
+    "エイト",
+    "イートゥン"
+   ],
+   "ja": "食べる",
+   "pat": "en",
+   "ex": [
+    {
+     "en": "I eat breakfast at seven.",
+     "ja": "7 時に朝食を食べる。"
+    },
+    {
+     "en": "I ate too much.",
+     "ja": "食べすぎた。"
+    },
+    {
+     "en": "I've already eaten.",
+     "ja": "もう食べました。"
+    },
+    {
+     "en": "I'll eat later.",
+     "ja": "あとで食べます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　食べる",
+     "en": "I eat",
+     "kana": "アイ イート"
+    },
+    {
+     "j": "私　食べた",
+     "en": "I ate",
+     "kana": "アイ エイト"
+    },
+    {
+     "j": "私　もう　食べた",
+     "en": "I've eaten",
+     "kana": "アイヴ イートゥン"
+    },
+    {
+     "j": "私　これから　食べる",
+     "en": "I'll eat",
+     "kana": "アイル イート"
+    }
+   ],
+   "note": "ate は数字の eight と同じ音。"
+  },
+  {
+   "id": "v-drink",
+   "step": 3,
+   "f": [
+    "drink",
+    "drank",
+    "drunk"
+   ],
+   "kana": [
+    "ドリンク",
+    "ドレァンク",
+    "ドランク"
+   ],
+   "ja": "飲む",
+   "pat": "iau",
+   "ex": [
+    {
+     "en": "I drink coffee every morning.",
+     "ja": "毎朝コーヒーを飲む。"
+    },
+    {
+     "en": "I drank too much last night.",
+     "ja": "昨日の夜は飲みすぎた。"
+    },
+    {
+     "en": "I've never drunk sake.",
+     "ja": "日本酒は飲んだことがない。"
+    },
+    {
+     "en": "I'll drink water tonight.",
+     "ja": "今夜は水にします。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　飲む",
+     "en": "I drink",
+     "kana": "アイ ドリンク"
+    },
+    {
+     "j": "私　飲んだ",
+     "en": "I drank",
+     "kana": "アイ ドレァンク"
+    },
+    {
+     "j": "私　もう　飲んだ",
+     "en": "I've drunk",
+     "kana": "アイヴ ドランク"
+    },
+    {
+     "j": "私　これから　飲む",
+     "en": "I'll drink",
+     "kana": "アイル ドリンク"
+    }
+   ]
+  },
+  {
+   "id": "v-buy",
+   "step": 3,
+   "f": [
+    "buy",
+    "bought",
+    "bought"
+   ],
+   "kana": [
+    "バイ",
+    "ボート",
+    "ボート"
+   ],
+   "ja": "買う",
+   "pat": "ought",
+   "ex": [
+    {
+     "en": "I buy lunch at the convenience store.",
+     "ja": "昼はコンビニで買う。"
+    },
+    {
+     "en": "I bought a new bag.",
+     "ja": "新しいかばんを買った。"
+    },
+    {
+     "en": "I've bought the tickets.",
+     "ja": "チケットはもう買ってある。"
+    },
+    {
+     "en": "I'll buy the tickets.",
+     "ja": "チケットは私が買います。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　買う",
+     "en": "I buy",
+     "kana": "アイ バイ"
+    },
+    {
+     "j": "私　買った",
+     "en": "I bought",
+     "kana": "アイ ボート"
+    },
+    {
+     "j": "私　もう　買った",
+     "en": "I've bought",
+     "kana": "アイヴ ボート"
+    },
+    {
+     "j": "私　これから　買う",
+     "en": "I'll buy",
+     "kana": "アイル バイ"
+    }
+   ]
+  },
+  {
+   "id": "v-meet",
+   "step": 3,
+   "f": [
+    "meet",
+    "met",
+    "met"
+   ],
+   "kana": [
+    "ミート",
+    "メット",
+    "メット"
+   ],
+   "ja": "会う",
+   "pat": "short",
+   "ex": [
+    {
+     "en": "I meet my friends on weekends.",
+     "ja": "週末は友だちと会う。"
+    },
+    {
+     "en": "I met her in Takamatsu.",
+     "ja": "彼女とは高松で会った。"
+    },
+    {
+     "en": "I've met him before.",
+     "ja": "彼には前に会ったことがある。"
+    },
+    {
+     "en": "I'll meet you at the station.",
+     "ja": "駅で会いましょう。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　会う",
+     "en": "I meet",
+     "kana": "アイ ミート"
+    },
+    {
+     "j": "私　会った",
+     "en": "I met",
+     "kana": "アイ メット"
+    },
+    {
+     "j": "私　もう　会った",
+     "en": "I've met",
+     "kana": "アイヴ メット"
+    },
+    {
+     "j": "私　これから　会う",
+     "en": "I'll meet",
+     "kana": "アイル ミート"
+    }
+   ]
+  },
+  {
+   "id": "v-read",
+   "step": 3,
+   "f": [
+    "read",
+    "read",
+    "read"
+   ],
+   "kana": [
+    "リード",
+    "レッド",
+    "レッド"
+   ],
+   "ja": "読む",
+   "pat": "short",
+   "ex": [
+    {
+     "en": "I read the news every morning.",
+     "ja": "毎朝ニュースを読む。"
+    },
+    {
+     "en": "I read it yesterday.",
+     "ja": "昨日それを読んだ。",
+     "say": "I red it yesterday."
+    },
+    {
+     "en": "I've read this book twice.",
+     "ja": "この本は 2 回読んだことがある。",
+     "say": "I've red this book twice."
+    },
+    {
+     "en": "I'll read it tonight.",
+     "ja": "今夜読みます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　読む",
+     "en": "I read",
+     "kana": "アイ リード"
+    },
+    {
+     "j": "私　読んだ",
+     "en": "I read",
+     "kana": "アイ レッド",
+     "say": "I red"
+    },
+    {
+     "j": "私　もう　読んだ",
+     "en": "I've read",
+     "kana": "アイヴ レッド",
+     "say": "I've red"
+    },
+    {
+     "j": "私　これから　読む",
+     "en": "I'll read",
+     "kana": "アイル リード"
+    }
+   ],
+   "note": "綴りは 3 つとも同じ。音だけ「リード → レッド → レッド」（色の red と同じ音）。",
+   "say": [
+    "read",
+    "red",
+    "red"
+   ]
+  },
+  {
+   "id": "v-write",
+   "step": 3,
+   "f": [
+    "write",
+    "wrote",
+    "written"
+   ],
+   "kana": [
+    "ライト",
+    "ロウト",
+    "リトゥン"
+   ],
+   "ja": "書く",
+   "pat": "en",
+   "ex": [
+    {
+     "en": "I write a lot of emails.",
+     "ja": "メールをたくさん書く。"
+    },
+    {
+     "en": "I wrote an email.",
+     "ja": "メールを書いた。"
+    },
+    {
+     "en": "I've written three reports this week.",
+     "ja": "今週は報告書を 3 本書いた。"
+    },
+    {
+     "en": "I'll write it down.",
+     "ja": "書き留めておきます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　書く",
+     "en": "I write",
+     "kana": "アイ ライト"
+    },
+    {
+     "j": "私　書いた",
+     "en": "I wrote",
+     "kana": "アイ ロウト"
+    },
+    {
+     "j": "私　もう　書いた",
+     "en": "I've written",
+     "kana": "アイヴ リトゥン"
+    },
+    {
+     "j": "私　これから　書く",
+     "en": "I'll write",
+     "kana": "アイル ライト"
+    }
+   ]
+  },
+  {
+   "id": "v-hear",
+   "step": 3,
+   "f": [
+    "hear",
+    "heard",
+    "heard"
+   ],
+   "kana": [
+    "ヒア",
+    "ハード",
+    "ハード"
+   ],
+   "ja": "聞こえる・耳にする",
    "pat": "abb",
    "ex": [
     {
-     "en": "I always sit here.",
-     "ja": "いつもここに座る。"
+     "en": "I hear that a lot.",
+     "ja": "それはよく聞く。"
     },
     {
-     "en": "I sat by the window.",
-     "ja": "窓ぎわに座った。"
+     "en": "I heard the news.",
+     "ja": "そのニュースを聞いた。"
     },
     {
-     "en": "I've sat here all day.",
-     "ja": "一日中ここに座っている。"
+     "en": "I've never heard of it.",
+     "ja": "それは聞いたことがない。"
+    },
+    {
+     "en": "I'll hear from them tomorrow.",
+     "ja": "明日、向こうから連絡が来ます。"
     }
    ],
    "q": [
     {
-     "j": "私　座る",
-     "en": "I sit",
-     "kana": "アイ スィット"
+     "j": "私　聞く（耳に入る）",
+     "en": "I hear",
+     "kana": "アイ ヒア"
     },
     {
-     "j": "私　座った",
-     "en": "I sat",
-     "kana": "アイ サット"
+     "j": "私　聞いた（耳に入った）",
+     "en": "I heard",
+     "kana": "アイ ハード"
     },
     {
-     "j": "私　もう　座った",
-     "en": "I've sat",
-     "kana": "アイヴ サット"
+     "j": "私　もう　聞いた（耳に入った）",
+     "en": "I've heard",
+     "kana": "アイヴ ハード"
+    },
+    {
+     "j": "私　これから　聞く（耳に入る）",
+     "en": "I'll hear",
+     "kana": "アイル ヒア"
     }
-   ]
+   ],
+   "note": "「ヒアード」ではなく「ハード」。"
   },
   {
    "id": "v-sleep",
-   "step": 2,
+   "step": 3,
    "f": [
     "sleep",
     "slept",
@@ -1435,6 +2229,10 @@
     {
      "en": "I've slept enough.",
      "ja": "もう十分寝た。"
+    },
+    {
+     "en": "I'll sleep early tonight.",
+     "ja": "今夜は早く寝ます。"
     }
    ],
    "q": [
@@ -1452,12 +2250,130 @@
      "j": "私　もう　眠った",
      "en": "I've slept",
      "kana": "アイヴ スレプト"
+    },
+    {
+     "j": "私　これから　眠る",
+     "en": "I'll sleep",
+     "kana": "アイル スリープ"
     }
    ]
   },
   {
+   "id": "v-sit",
+   "step": 3,
+   "f": [
+    "sit",
+    "sat",
+    "sat"
+   ],
+   "kana": [
+    "スィット",
+    "サット",
+    "サット"
+   ],
+   "ja": "座る",
+   "pat": "abb",
+   "ex": [
+    {
+     "en": "I always sit here.",
+     "ja": "いつもここに座る。"
+    },
+    {
+     "en": "I sat by the window.",
+     "ja": "窓ぎわに座った。"
+    },
+    {
+     "en": "I've sat here all day.",
+     "ja": "一日中ここに座っている。"
+    },
+    {
+     "en": "I'll sit here.",
+     "ja": "ここに座ります。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　座る",
+     "en": "I sit",
+     "kana": "アイ スィット"
+    },
+    {
+     "j": "私　座った",
+     "en": "I sat",
+     "kana": "アイ サット"
+    },
+    {
+     "j": "私　もう　座った",
+     "en": "I've sat",
+     "kana": "アイヴ サット"
+    },
+    {
+     "j": "私　これから　座る",
+     "en": "I'll sit",
+     "kana": "アイル スィット"
+    }
+   ]
+  },
+  {
+   "id": "v-run",
+   "step": 3,
+   "f": [
+    "run",
+    "ran",
+    "run"
+   ],
+   "kana": [
+    "ラン",
+    "レァン",
+    "ラン"
+   ],
+   "ja": "走る",
+   "pat": "aba",
+   "ex": [
+    {
+     "en": "I run every morning.",
+     "ja": "毎朝走る。"
+    },
+    {
+     "en": "I ran to the station.",
+     "ja": "駅まで走った。"
+    },
+    {
+     "en": "I've run out of time.",
+     "ja": "時間がなくなった。"
+    },
+    {
+     "en": "I'll run to the store.",
+     "ja": "店までひとっ走りします。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　走る",
+     "en": "I run",
+     "kana": "アイ ラン"
+    },
+    {
+     "j": "私　走った",
+     "en": "I ran",
+     "kana": "アイ レァン"
+    },
+    {
+     "j": "私　もう　走った",
+     "en": "I've run",
+     "kana": "アイヴ ラン"
+    },
+    {
+     "j": "私　これから　走る",
+     "en": "I'll run",
+     "kana": "アイル ラン"
+    }
+   ],
+   "note": "ran は口を横に開いた「レァン」。"
+  },
+  {
    "id": "v-forget",
-   "step": 2,
+   "step": 3,
    "f": [
     "forget",
     "forgot",
@@ -1482,6 +2398,10 @@
     {
      "en": "I've forgotten my password.",
      "ja": "パスワードを忘れてしまった。"
+    },
+    {
+     "en": "I'll forget it by tomorrow.",
+     "ja": "明日には忘れています。"
     }
    ],
    "q": [
@@ -1499,12 +2419,815 @@
      "j": "私　もう　忘れた",
      "en": "I've forgotten",
      "kana": "アイヴ フォガットゥン"
+    },
+    {
+     "j": "私　これから　忘れる",
+     "en": "I'll forget",
+     "kana": "アイル フォゲット"
     }
    ]
   },
   {
-   "id": "v-bring",
+   "id": "v-play",
    "step": 3,
+   "f": [
+    "play",
+    "played",
+    "played"
+   ],
+   "kana": [
+    "プレイ",
+    "プレイド",
+    "プレイド"
+   ],
+   "ja": "（スポーツを）する・遊ぶ",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I play tennis on weekends.",
+     "ja": "週末にテニスをする。"
+    },
+    {
+     "en": "I played golf yesterday.",
+     "ja": "昨日ゴルフをした。"
+    },
+    {
+     "en": "I've played this game before.",
+     "ja": "このゲームは前にやったことがある。"
+    },
+    {
+     "en": "I'll play with the kids.",
+     "ja": "子どもたちと遊びます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　（スポーツを）する",
+     "en": "I play",
+     "kana": "アイ プレイ"
+    },
+    {
+     "j": "私　（スポーツを）した",
+     "en": "I played",
+     "kana": "アイ プレイド"
+    },
+    {
+     "j": "私　もう　（スポーツを）した",
+     "en": "I've played",
+     "kana": "アイヴ プレイド"
+    },
+    {
+     "j": "私　これから　（スポーツを）する",
+     "en": "I'll play",
+     "kana": "アイル プレイ"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-live",
+   "step": 3,
+   "f": [
+    "live",
+    "lived",
+    "lived"
+   ],
+   "kana": [
+    "リヴ",
+    "リヴド",
+    "リヴド"
+   ],
+   "ja": "住む",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I live in Takamatsu.",
+     "ja": "高松に住んでいる。"
+    },
+    {
+     "en": "I lived in Osaka before.",
+     "ja": "前は大阪に住んでいた。"
+    },
+    {
+     "en": "I've lived here for ten years.",
+     "ja": "ここに 10 年住んでいる。"
+    },
+    {
+     "en": "I'll live with my parents next year.",
+     "ja": "来年は両親と住みます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　住んでいる",
+     "en": "I live",
+     "kana": "アイ リヴ"
+    },
+    {
+     "j": "私　住んでいた",
+     "en": "I lived",
+     "kana": "アイ リヴド"
+    },
+    {
+     "j": "私　ずっと　住んでいる",
+     "en": "I've lived",
+     "kana": "アイヴ リヴド"
+    },
+    {
+     "j": "私　これから　住む",
+     "en": "I'll live",
+     "kana": "アイル リヴ"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-watch",
+   "step": 3,
+   "f": [
+    "watch",
+    "watched",
+    "watched"
+   ],
+   "kana": [
+    "ウォッチ",
+    "ウォッチト",
+    "ウォッチト"
+   ],
+   "ja": "（テレビ・試合を）見る",
+   "pat": "ed-t",
+   "ex": [
+    {
+     "en": "I watch TV after dinner.",
+     "ja": "夕食のあとテレビを見る。"
+    },
+    {
+     "en": "I watched the game last night.",
+     "ja": "昨夜その試合を見た。"
+    },
+    {
+     "en": "I've watched that movie twice.",
+     "ja": "その映画は 2 回見た。"
+    },
+    {
+     "en": "I'll watch it tonight.",
+     "ja": "今夜見ます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　（テレビを）見る",
+     "en": "I watch",
+     "kana": "アイ ウォッチ"
+    },
+    {
+     "j": "私　（テレビを）見た",
+     "en": "I watched",
+     "kana": "アイ ウォッチト"
+    },
+    {
+     "j": "私　もう　（テレビを）見た",
+     "en": "I've watched",
+     "kana": "アイヴ ウォッチト"
+    },
+    {
+     "j": "私　これから　（テレビを）見る",
+     "en": "I'll watch",
+     "kana": "アイル ウォッチ"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は息だけの「ト」。"
+  },
+  {
+   "id": "v-wait",
+   "step": 3,
+   "f": [
+    "wait",
+    "waited",
+    "waited"
+   ],
+   "kana": [
+    "ウェイト",
+    "ウェイティッド",
+    "ウェイティッド"
+   ],
+   "ja": "待つ",
+   "pat": "ed-id",
+   "ex": [
+    {
+     "en": "I wait for the bus here.",
+     "ja": "ここでバスを待つ。"
+    },
+    {
+     "en": "I waited for an hour.",
+     "ja": "1 時間待った。"
+    },
+    {
+     "en": "I've waited long enough.",
+     "ja": "もう十分待った。"
+    },
+    {
+     "en": "I'll wait here.",
+     "ja": "ここで待っています。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　待つ",
+     "en": "I wait",
+     "kana": "アイ ウェイト"
+    },
+    {
+     "j": "私　待った",
+     "en": "I waited",
+     "kana": "アイ ウェイティッド"
+    },
+    {
+     "j": "私　もう　待った",
+     "en": "I've waited",
+     "kana": "アイヴ ウェイティッド"
+    },
+    {
+     "j": "私　これから　待つ",
+     "en": "I'll wait",
+     "kana": "アイル ウェイト"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。t・d で終わる動詞は -ed が「イッド」と 1 拍ふえる。"
+  },
+  {
+   "id": "v-stay",
+   "step": 4,
+   "f": [
+    "stay",
+    "stayed",
+    "stayed"
+   ],
+   "kana": [
+    "ステイ",
+    "ステイド",
+    "ステイド"
+   ],
+   "ja": "泊まる・とどまる",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I stay at this hotel every year.",
+     "ja": "毎年このホテルに泊まる。"
+    },
+    {
+     "en": "I stayed at a friend's house.",
+     "ja": "友だちの家に泊まった。"
+    },
+    {
+     "en": "I've stayed at that hotel before.",
+     "ja": "あのホテルには泊まったことがある。"
+    },
+    {
+     "en": "I'll stay for two nights.",
+     "ja": "2 泊します。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　泊まる",
+     "en": "I stay",
+     "kana": "アイ ステイ"
+    },
+    {
+     "j": "私　泊まった",
+     "en": "I stayed",
+     "kana": "アイ ステイド"
+    },
+    {
+     "j": "私　もう　泊まった",
+     "en": "I've stayed",
+     "kana": "アイヴ ステイド"
+    },
+    {
+     "j": "私　これから　泊まる",
+     "en": "I'll stay",
+     "kana": "アイル ステイ"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-stop",
+   "step": 4,
+   "f": [
+    "stop",
+    "stopped",
+    "stopped"
+   ],
+   "kana": [
+    "ストップ",
+    "ストップト",
+    "ストップト"
+   ],
+   "ja": "止める・止まる",
+   "pat": "ed-t",
+   "ex": [
+    {
+     "en": "I stop work at six.",
+     "ja": "6 時に仕事を切り上げる。"
+    },
+    {
+     "en": "I stopped drinking.",
+     "ja": "お酒をやめた。"
+    },
+    {
+     "en": "I've stopped worrying.",
+     "ja": "もう心配するのはやめた。"
+    },
+    {
+     "en": "I'll stop by later.",
+     "ja": "あとで寄ります。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　止める",
+     "en": "I stop",
+     "kana": "アイ ストップ"
+    },
+    {
+     "j": "私　止めた",
+     "en": "I stopped",
+     "kana": "アイ ストップト"
+    },
+    {
+     "j": "私　もう　止めた",
+     "en": "I've stopped",
+     "kana": "アイヴ ストップト"
+    },
+    {
+     "j": "私　これから　止める",
+     "en": "I'll stop",
+     "kana": "アイル ストップ"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は息だけの「ト」。stop by ＝ 立ち寄る。"
+  },
+  {
+   "id": "v-open",
+   "step": 4,
+   "f": [
+    "open",
+    "opened",
+    "opened"
+   ],
+   "kana": [
+    "オウプン",
+    "オウプンド",
+    "オウプンド"
+   ],
+   "ja": "開ける",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I open the shop at nine.",
+     "ja": "9 時に店を開ける。"
+    },
+    {
+     "en": "I opened the window.",
+     "ja": "窓を開けた。"
+    },
+    {
+     "en": "I've opened the box.",
+     "ja": "箱はもう開けた。"
+    },
+    {
+     "en": "I'll open the door for you.",
+     "ja": "ドアを開けますね。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　開ける",
+     "en": "I open",
+     "kana": "アイ オウプン"
+    },
+    {
+     "j": "私　開けた",
+     "en": "I opened",
+     "kana": "アイ オウプンド"
+    },
+    {
+     "j": "私　もう　開けた",
+     "en": "I've opened",
+     "kana": "アイヴ オウプンド"
+    },
+    {
+     "j": "私　これから　開ける",
+     "en": "I'll open",
+     "kana": "アイル オウプン"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-walk",
+   "step": 4,
+   "f": [
+    "walk",
+    "walked",
+    "walked"
+   ],
+   "kana": [
+    "ウォーク",
+    "ウォークト",
+    "ウォークト"
+   ],
+   "ja": "歩く",
+   "pat": "ed-t",
+   "ex": [
+    {
+     "en": "I walk to work.",
+     "ja": "歩いて仕事に行く。"
+    },
+    {
+     "en": "I walked ten kilometers.",
+     "ja": "10 キロ歩いた。"
+    },
+    {
+     "en": "I've walked this road many times.",
+     "ja": "この道は何度も歩いた。"
+    },
+    {
+     "en": "I'll walk you to the station.",
+     "ja": "駅まで送ります。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　歩く",
+     "en": "I walk",
+     "kana": "アイ ウォーク"
+    },
+    {
+     "j": "私　歩いた",
+     "en": "I walked",
+     "kana": "アイ ウォークト"
+    },
+    {
+     "j": "私　もう　歩いた",
+     "en": "I've walked",
+     "kana": "アイヴ ウォークト"
+    },
+    {
+     "j": "私　これから　歩く",
+     "en": "I'll walk",
+     "kana": "アイル ウォーク"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は息だけの「ト」。"
+  },
+  {
+   "id": "v-learn",
+   "step": 4,
+   "f": [
+    "learn",
+    "learned",
+    "learned"
+   ],
+   "kana": [
+    "ラーン",
+    "ラーンド",
+    "ラーンド"
+   ],
+   "ja": "学ぶ",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I learn English online.",
+     "ja": "オンラインで英語を学んでいる。"
+    },
+    {
+     "en": "I learned a lot.",
+     "ja": "たくさん学んだ。"
+    },
+    {
+     "en": "I've learned my lesson.",
+     "ja": "もう懲りました。"
+    },
+    {
+     "en": "I'll learn from this.",
+     "ja": "これを教訓にします。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　学ぶ",
+     "en": "I learn",
+     "kana": "アイ ラーン"
+    },
+    {
+     "j": "私　学んだ",
+     "en": "I learned",
+     "kana": "アイ ラーンド"
+    },
+    {
+     "j": "私　もう　学んだ",
+     "en": "I've learned",
+     "kana": "アイヴ ラーンド"
+    },
+    {
+     "j": "私　これから　学ぶ",
+     "en": "I'll learn",
+     "kana": "アイル ラーン"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-change",
+   "step": 4,
+   "f": [
+    "change",
+    "changed",
+    "changed"
+   ],
+   "kana": [
+    "チェインジ",
+    "チェインジド",
+    "チェインジド"
+   ],
+   "ja": "変える",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I change trains at Okayama.",
+     "ja": "岡山で乗り換える。"
+    },
+    {
+     "en": "I changed my mind.",
+     "ja": "気が変わった。"
+    },
+    {
+     "en": "I've changed my number.",
+     "ja": "番号を変えました。"
+    },
+    {
+     "en": "I'll change the plan.",
+     "ja": "予定を変えます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　変える",
+     "en": "I change",
+     "kana": "アイ チェインジ"
+    },
+    {
+     "j": "私　変えた",
+     "en": "I changed",
+     "kana": "アイ チェインジド"
+    },
+    {
+     "j": "私　もう　変えた",
+     "en": "I've changed",
+     "kana": "アイヴ チェインジド"
+    },
+    {
+     "j": "私　これから　変える",
+     "en": "I'll change",
+     "kana": "アイル チェインジ"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-remember",
+   "step": 4,
+   "f": [
+    "remember",
+    "remembered",
+    "remembered"
+   ],
+   "kana": [
+    "リメンバー",
+    "リメンバード",
+    "リメンバード"
+   ],
+   "ja": "覚えている・思い出す",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I remember his face.",
+     "ja": "彼の顔を覚えている。"
+    },
+    {
+     "en": "I remembered to lock the door.",
+     "ja": "鍵をかけるのを覚えていた。"
+    },
+    {
+     "en": "I've remembered it all these years.",
+     "ja": "この何年も、ずっと覚えている。"
+    },
+    {
+     "en": "I'll remember that.",
+     "ja": "覚えておきます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　覚えている",
+     "en": "I remember",
+     "kana": "アイ リメンバー"
+    },
+    {
+     "j": "私　覚えていた",
+     "en": "I remembered",
+     "kana": "アイ リメンバード"
+    },
+    {
+     "j": "私　ずっと　覚えている",
+     "en": "I've remembered",
+     "kana": "アイヴ リメンバード"
+    },
+    {
+     "j": "私　これから　覚えておく",
+     "en": "I'll remember",
+     "kana": "アイル リメンバー"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-love",
+   "step": 4,
+   "f": [
+    "love",
+    "loved",
+    "loved"
+   ],
+   "kana": [
+    "ラヴ",
+    "ラヴド",
+    "ラヴド"
+   ],
+   "ja": "大好きだ",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I love this song.",
+     "ja": "この曲が大好き。"
+    },
+    {
+     "en": "I loved that restaurant.",
+     "ja": "あの店は大好きだった。"
+    },
+    {
+     "en": "I've loved cars since I was a kid.",
+     "ja": "子どものころからずっと車が大好き。"
+    },
+    {
+     "en": "I'll love it, I know.",
+     "ja": "きっと大好きになる。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　大好きだ",
+     "en": "I love",
+     "kana": "アイ ラヴ"
+    },
+    {
+     "j": "私　大好きだった",
+     "en": "I loved",
+     "kana": "アイ ラヴド"
+    },
+    {
+     "j": "私　ずっと　大好きだ",
+     "en": "I've loved",
+     "kana": "アイヴ ラヴド"
+    },
+    {
+     "j": "私　これから　大好きになる",
+     "en": "I'll love",
+     "kana": "アイル ラヴ"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-turn",
+   "step": 4,
+   "f": [
+    "turn",
+    "turned",
+    "turned"
+   ],
+   "kana": [
+    "ターン",
+    "ターンド",
+    "ターンド"
+   ],
+   "ja": "曲がる・回す",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I turn left at the bank.",
+     "ja": "銀行のところを左に曲がる。"
+    },
+    {
+     "en": "I turned right at the corner.",
+     "ja": "角を右に曲がった。"
+    },
+    {
+     "en": "I've turned the corner.",
+     "ja": "もう角を曲がった。"
+    },
+    {
+     "en": "I'll turn here.",
+     "ja": "ここで曲がります。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　曲がる",
+     "en": "I turn",
+     "kana": "アイ ターン"
+    },
+    {
+     "j": "私　曲がった",
+     "en": "I turned",
+     "kana": "アイ ターンド"
+    },
+    {
+     "j": "私　もう　曲がった",
+     "en": "I've turned",
+     "kana": "アイヴ ターンド"
+    },
+    {
+     "j": "私　これから　曲がる",
+     "en": "I'll turn",
+     "kana": "アイル ターン"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-move",
+   "step": 4,
+   "f": [
+    "move",
+    "moved",
+    "moved"
+   ],
+   "kana": [
+    "ムーヴ",
+    "ムーヴド",
+    "ムーヴド"
+   ],
+   "ja": "引っ越す・動かす",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I move a lot for work.",
+     "ja": "仕事で引っ越しが多い。"
+    },
+    {
+     "en": "I moved to Tokyo last year.",
+     "ja": "去年、東京に引っ越した。"
+    },
+    {
+     "en": "I've moved three times.",
+     "ja": "3 回引っ越した。"
+    },
+    {
+     "en": "I'll move next month.",
+     "ja": "来月引っ越します。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　引っ越す",
+     "en": "I move",
+     "kana": "アイ ムーヴ"
+    },
+    {
+     "j": "私　引っ越した",
+     "en": "I moved",
+     "kana": "アイ ムーヴド"
+    },
+    {
+     "j": "私　もう　引っ越した",
+     "en": "I've moved",
+     "kana": "アイヴ ムーヴド"
+    },
+    {
+     "j": "私　これから　引っ越す",
+     "en": "I'll move",
+     "kana": "アイル ムーヴ"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-bring",
+   "step": 4,
    "f": [
     "bring",
     "brought",
@@ -1529,6 +3252,10 @@
     {
      "en": "I've brought my laptop.",
      "ja": "ノートパソコンを持ってきてある。"
+    },
+    {
+     "en": "I'll bring some wine.",
+     "ja": "ワインを持っていきます。"
     }
    ],
    "q": [
@@ -1546,155 +3273,17 @@
      "j": "私　もう　持ってきた",
      "en": "I've brought",
      "kana": "アイヴ ブロート"
+    },
+    {
+     "j": "私　これから　持ってくる",
+     "en": "I'll bring",
+     "kana": "アイル ブリング"
     }
    ]
-  },
-  {
-   "id": "v-catch",
-   "step": 3,
-   "f": [
-    "catch",
-    "caught",
-    "caught"
-   ],
-   "kana": [
-    "キャッチ",
-    "コート",
-    "コート"
-   ],
-   "ja": "つかまえる・（電車に）間に合う",
-   "pat": "ought",
-   "ex": [
-    {
-     "en": "I catch the same train every day.",
-     "ja": "毎日同じ電車に乗る。"
-    },
-    {
-     "en": "I caught the last train.",
-     "ja": "終電に間に合った。"
-    },
-    {
-     "en": "I've caught a cold.",
-     "ja": "風邪をひいてしまった。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　つかまえる",
-     "en": "I catch",
-     "kana": "アイ キャッチ"
-    },
-    {
-     "j": "私　つかまえた",
-     "en": "I caught",
-     "kana": "アイ コート"
-    },
-    {
-     "j": "私　もう　つかまえた",
-     "en": "I've caught",
-     "kana": "アイヴ コート"
-    }
-   ],
-   "note": "綴りは caught。gh は読まない。"
-  },
-  {
-   "id": "v-teach",
-   "step": 3,
-   "f": [
-    "teach",
-    "taught",
-    "taught"
-   ],
-   "kana": [
-    "ティーチ",
-    "トート",
-    "トート"
-   ],
-   "ja": "教える",
-   "pat": "ought",
-   "ex": [
-    {
-     "en": "I teach English.",
-     "ja": "英語を教えている。"
-    },
-    {
-     "en": "I taught English for two years.",
-     "ja": "2 年間、英語を教えた。"
-    },
-    {
-     "en": "I've taught for ten years.",
-     "ja": "10 年教えている。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　教える",
-     "en": "I teach",
-     "kana": "アイ ティーチ"
-    },
-    {
-     "j": "私　教えた",
-     "en": "I taught",
-     "kana": "アイ トート"
-    },
-    {
-     "j": "私　もう　教えた",
-     "en": "I've taught",
-     "kana": "アイヴ トート"
-    }
-   ]
-  },
-  {
-   "id": "v-sell",
-   "step": 3,
-   "f": [
-    "sell",
-    "sold",
-    "sold"
-   ],
-   "kana": [
-    "セル",
-    "ソウルド",
-    "ソウルド"
-   ],
-   "ja": "売る",
-   "pat": "abb",
-   "ex": [
-    {
-     "en": "I sell fish at the market.",
-     "ja": "市場で魚を売っている。"
-    },
-    {
-     "en": "I sold it online.",
-     "ja": "ネットで売った。"
-    },
-    {
-     "en": "I've sold my old car.",
-     "ja": "古い車はもう売った。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　売る",
-     "en": "I sell",
-     "kana": "アイ セル"
-    },
-    {
-     "j": "私　売った",
-     "en": "I sold",
-     "kana": "アイ ソウルド"
-    },
-    {
-     "j": "私　もう　売った",
-     "en": "I've sold",
-     "kana": "アイヴ ソウルド"
-    }
-   ],
-   "note": "tell → told と同じ変わり方。"
   },
   {
    "id": "v-pay",
-   "step": 3,
+   "step": 4,
    "f": [
     "pay",
     "paid",
@@ -1719,6 +3308,10 @@
     {
      "en": "I've already paid.",
      "ja": "もう払いました。"
+    },
+    {
+     "en": "I'll pay by card.",
+     "ja": "カードで払います。"
     }
    ],
    "q": [
@@ -1736,12 +3329,17 @@
      "j": "私　もう　払った",
      "en": "I've paid",
      "kana": "アイヴ ペイド"
+    },
+    {
+     "j": "私　これから　払う",
+     "en": "I'll pay",
+     "kana": "アイル ペイ"
     }
    ]
   },
   {
    "id": "v-send",
-   "step": 3,
+   "step": 4,
    "f": [
     "send",
     "sent",
@@ -1766,6 +3364,10 @@
     {
      "en": "I've sent the file.",
      "ja": "ファイルは送ってあります。"
+    },
+    {
+     "en": "I'll send you an email.",
+     "ja": "メールを送ります。"
     }
    ],
    "q": [
@@ -1783,59 +3385,17 @@
      "j": "私　もう　送った",
      "en": "I've sent",
      "kana": "アイヴ セント"
-    }
-   ]
-  },
-  {
-   "id": "v-spend",
-   "step": 3,
-   "f": [
-    "spend",
-    "spent",
-    "spent"
-   ],
-   "kana": [
-    "スペンド",
-    "スペント",
-    "スペント"
-   ],
-   "ja": "（お金・時間を）使う",
-   "pat": "dt",
-   "ex": [
-    {
-     "en": "I spend a lot on books.",
-     "ja": "本にたくさんお金を使う。"
     },
     {
-     "en": "I spent the weekend at home.",
-     "ja": "週末は家で過ごした。"
-    },
-    {
-     "en": "I've spent too much money.",
-     "ja": "お金を使いすぎた。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　（お金・時間を）使う",
-     "en": "I spend",
-     "kana": "アイ スペンド"
-    },
-    {
-     "j": "私　（お金・時間を）使った",
-     "en": "I spent",
-     "kana": "アイ スペント"
-    },
-    {
-     "j": "私　もう　（お金・時間を）使った",
-     "en": "I've spent",
-     "kana": "アイヴ スペント"
+     "j": "私　これから　送る",
+     "en": "I'll send",
+     "kana": "アイル センド"
     }
    ]
   },
   {
    "id": "v-lose",
-   "step": 3,
+   "step": 4,
    "f": [
     "lose",
     "lost",
@@ -1860,6 +3420,10 @@
     {
      "en": "I've lost weight.",
      "ja": "体重が減った。"
+    },
+    {
+     "en": "I'll lose weight by summer.",
+     "ja": "夏までにやせます。"
     }
    ],
    "q": [
@@ -1877,12 +3441,17 @@
      "j": "私　もう　なくした",
      "en": "I've lost",
      "kana": "アイヴ ロスト"
+    },
+    {
+     "j": "私　これから　なくす",
+     "en": "I'll lose",
+     "kana": "アイル ルーズ"
     }
    ]
   },
   {
    "id": "v-keep",
-   "step": 3,
+   "step": 4,
    "f": [
     "keep",
     "kept",
@@ -1907,6 +3476,10 @@
     {
      "en": "I've kept it a secret.",
      "ja": "それは秘密にしてある。"
+    },
+    {
+     "en": "I'll keep it in mind.",
+     "ja": "覚えておきます。"
     }
    ],
    "q": [
@@ -1924,12 +3497,585 @@
      "j": "私　もう　取っておいた",
      "en": "I've kept",
      "kana": "アイヴ ケプト"
+    },
+    {
+     "j": "私　これから　取っておく",
+     "en": "I'll keep",
+     "kana": "アイル キープ"
     }
    ]
   },
   {
+   "id": "v-finish",
+   "step": 5,
+   "f": [
+    "finish",
+    "finished",
+    "finished"
+   ],
+   "kana": [
+    "フィニッシュ",
+    "フィニッシュト",
+    "フィニッシュト"
+   ],
+   "ja": "終える",
+   "pat": "ed-t",
+   "ex": [
+    {
+     "en": "I finish work at six.",
+     "ja": "6 時に仕事を終える。"
+    },
+    {
+     "en": "I finished my homework.",
+     "ja": "宿題を終えた。"
+    },
+    {
+     "en": "I've finished the report.",
+     "ja": "報告書はもう終わった。"
+    },
+    {
+     "en": "I'll finish it by Friday.",
+     "ja": "金曜までに終わらせます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　終える",
+     "en": "I finish",
+     "kana": "アイ フィニッシュ"
+    },
+    {
+     "j": "私　終えた",
+     "en": "I finished",
+     "kana": "アイ フィニッシュト"
+    },
+    {
+     "j": "私　もう　終えた",
+     "en": "I've finished",
+     "kana": "アイヴ フィニッシュト"
+    },
+    {
+     "j": "私　これから　終える",
+     "en": "I'll finish",
+     "kana": "アイル フィニッシュ"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は息だけの「ト」。"
+  },
+  {
+   "id": "v-decide",
+   "step": 5,
+   "f": [
+    "decide",
+    "decided",
+    "decided"
+   ],
+   "kana": [
+    "ディサイド",
+    "ディサイディッド",
+    "ディサイディッド"
+   ],
+   "ja": "決める",
+   "pat": "ed-id",
+   "ex": [
+    {
+     "en": "I decide quickly.",
+     "ja": "決めるのは早いほう。"
+    },
+    {
+     "en": "I decided to go.",
+     "ja": "行くことにした。"
+    },
+    {
+     "en": "I've decided to quit.",
+     "ja": "もう辞めると決めた。"
+    },
+    {
+     "en": "I'll decide tomorrow.",
+     "ja": "明日決めます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　決める",
+     "en": "I decide",
+     "kana": "アイ ディサイド"
+    },
+    {
+     "j": "私　決めた",
+     "en": "I decided",
+     "kana": "アイ ディサイディッド"
+    },
+    {
+     "j": "私　もう　決めた",
+     "en": "I've decided",
+     "kana": "アイヴ ディサイディッド"
+    },
+    {
+     "j": "私　これから　決める",
+     "en": "I'll decide",
+     "kana": "アイル ディサイド"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。t・d で終わる動詞は -ed が「イッド」と 1 拍ふえる。"
+  },
+  {
+   "id": "v-check",
+   "step": 5,
+   "f": [
+    "check",
+    "checked",
+    "checked"
+   ],
+   "kana": [
+    "チェック",
+    "チェックト",
+    "チェックト"
+   ],
+   "ja": "確かめる",
+   "pat": "ed-t",
+   "ex": [
+    {
+     "en": "I check my email every morning.",
+     "ja": "毎朝メールを確かめる。"
+    },
+    {
+     "en": "I checked the schedule.",
+     "ja": "予定を確かめた。"
+    },
+    {
+     "en": "I've checked it twice.",
+     "ja": "2 回確かめた。"
+    },
+    {
+     "en": "I'll check and let you know.",
+     "ja": "確かめてお知らせします。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　確かめる",
+     "en": "I check",
+     "kana": "アイ チェック"
+    },
+    {
+     "j": "私　確かめた",
+     "en": "I checked",
+     "kana": "アイ チェックト"
+    },
+    {
+     "j": "私　もう　確かめた",
+     "en": "I've checked",
+     "kana": "アイヴ チェックト"
+    },
+    {
+     "j": "私　これから　確かめる",
+     "en": "I'll check",
+     "kana": "アイル チェック"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は息だけの「ト」。"
+  },
+  {
+   "id": "v-study",
+   "step": 5,
+   "f": [
+    "study",
+    "studied",
+    "studied"
+   ],
+   "kana": [
+    "スタディ",
+    "スタディド",
+    "スタディド"
+   ],
+   "ja": "勉強する",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I study English every day.",
+     "ja": "毎日英語を勉強する。"
+    },
+    {
+     "en": "I studied all night.",
+     "ja": "一晩中勉強した。"
+    },
+    {
+     "en": "I've studied Spanish before.",
+     "ja": "前にスペイン語を勉強したことがある。"
+    },
+    {
+     "en": "I'll study abroad next year.",
+     "ja": "来年、留学します。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　勉強する",
+     "en": "I study",
+     "kana": "アイ スタディ"
+    },
+    {
+     "j": "私　勉強した",
+     "en": "I studied",
+     "kana": "アイ スタディド"
+    },
+    {
+     "j": "私　もう　勉強した",
+     "en": "I've studied",
+     "kana": "アイヴ スタディド"
+    },
+    {
+     "j": "私　これから　勉強する",
+     "en": "I'll study",
+     "kana": "アイル スタディ"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-plan",
+   "step": 5,
+   "f": [
+    "plan",
+    "planned",
+    "planned"
+   ],
+   "kana": [
+    "プラン",
+    "プランド",
+    "プランド"
+   ],
+   "ja": "計画する",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I plan my week on Sundays.",
+     "ja": "日曜に 1 週間の計画を立てる。"
+    },
+    {
+     "en": "I planned the trip.",
+     "ja": "その旅行を計画した。"
+    },
+    {
+     "en": "I've planned everything.",
+     "ja": "もう全部計画した。"
+    },
+    {
+     "en": "I'll plan the party.",
+     "ja": "パーティーは私が計画します。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　計画する",
+     "en": "I plan",
+     "kana": "アイ プラン"
+    },
+    {
+     "j": "私　計画した",
+     "en": "I planned",
+     "kana": "アイ プランド"
+    },
+    {
+     "j": "私　もう　計画した",
+     "en": "I've planned",
+     "kana": "アイヴ プランド"
+    },
+    {
+     "j": "私　これから　計画する",
+     "en": "I'll plan",
+     "kana": "アイル プラン"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-order",
+   "step": 5,
+   "f": [
+    "order",
+    "ordered",
+    "ordered"
+   ],
+   "kana": [
+    "オーダー",
+    "オーダード",
+    "オーダード"
+   ],
+   "ja": "注文する",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I order lunch online.",
+     "ja": "昼食はネットで注文する。"
+    },
+    {
+     "en": "I ordered a pizza.",
+     "ja": "ピザを注文した。"
+    },
+    {
+     "en": "I've ordered already.",
+     "ja": "もう注文しました。"
+    },
+    {
+     "en": "I'll order for you.",
+     "ja": "あなたの分も注文します。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　注文する",
+     "en": "I order",
+     "kana": "アイ オーダー"
+    },
+    {
+     "j": "私　注文した",
+     "en": "I ordered",
+     "kana": "アイ オーダード"
+    },
+    {
+     "j": "私　もう　注文した",
+     "en": "I've ordered",
+     "kana": "アイヴ オーダード"
+    },
+    {
+     "j": "私　これから　注文する",
+     "en": "I'll order",
+     "kana": "アイル オーダー"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-spend",
+   "step": 5,
+   "f": [
+    "spend",
+    "spent",
+    "spent"
+   ],
+   "kana": [
+    "スペンド",
+    "スペント",
+    "スペント"
+   ],
+   "ja": "（お金・時間を）使う",
+   "pat": "dt",
+   "ex": [
+    {
+     "en": "I spend a lot on books.",
+     "ja": "本にたくさんお金を使う。"
+    },
+    {
+     "en": "I spent the weekend at home.",
+     "ja": "週末は家で過ごした。"
+    },
+    {
+     "en": "I've spent too much money.",
+     "ja": "お金を使いすぎた。"
+    },
+    {
+     "en": "I'll spend the weekend at home.",
+     "ja": "週末は家で過ごします。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　（お金・時間を）使う",
+     "en": "I spend",
+     "kana": "アイ スペンド"
+    },
+    {
+     "j": "私　（お金・時間を）使った",
+     "en": "I spent",
+     "kana": "アイ スペント"
+    },
+    {
+     "j": "私　もう　（お金・時間を）使った",
+     "en": "I've spent",
+     "kana": "アイヴ スペント"
+    },
+    {
+     "j": "私　これから　（お金・時間を）使う",
+     "en": "I'll spend",
+     "kana": "アイル スペンド"
+    }
+   ]
+  },
+  {
+   "id": "v-sell",
+   "step": 5,
+   "f": [
+    "sell",
+    "sold",
+    "sold"
+   ],
+   "kana": [
+    "セル",
+    "ソウルド",
+    "ソウルド"
+   ],
+   "ja": "売る",
+   "pat": "abb",
+   "ex": [
+    {
+     "en": "I sell fish at the market.",
+     "ja": "市場で魚を売っている。"
+    },
+    {
+     "en": "I sold it online.",
+     "ja": "ネットで売った。"
+    },
+    {
+     "en": "I've sold my old car.",
+     "ja": "古い車はもう売った。"
+    },
+    {
+     "en": "I'll sell my old car.",
+     "ja": "古い車を売ります。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　売る",
+     "en": "I sell",
+     "kana": "アイ セル"
+    },
+    {
+     "j": "私　売った",
+     "en": "I sold",
+     "kana": "アイ ソウルド"
+    },
+    {
+     "j": "私　もう　売った",
+     "en": "I've sold",
+     "kana": "アイヴ ソウルド"
+    },
+    {
+     "j": "私　これから　売る",
+     "en": "I'll sell",
+     "kana": "アイル セル"
+    }
+   ],
+   "note": "tell → told と同じ変わり方。"
+  },
+  {
+   "id": "v-teach",
+   "step": 5,
+   "f": [
+    "teach",
+    "taught",
+    "taught"
+   ],
+   "kana": [
+    "ティーチ",
+    "トート",
+    "トート"
+   ],
+   "ja": "教える",
+   "pat": "ought",
+   "ex": [
+    {
+     "en": "I teach English.",
+     "ja": "英語を教えている。"
+    },
+    {
+     "en": "I taught English for two years.",
+     "ja": "2 年間、英語を教えた。"
+    },
+    {
+     "en": "I've taught for ten years.",
+     "ja": "10 年教えている。"
+    },
+    {
+     "en": "I'll teach you how.",
+     "ja": "やり方を教えます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　教える",
+     "en": "I teach",
+     "kana": "アイ ティーチ"
+    },
+    {
+     "j": "私　教えた",
+     "en": "I taught",
+     "kana": "アイ トート"
+    },
+    {
+     "j": "私　もう　教えた",
+     "en": "I've taught",
+     "kana": "アイヴ トート"
+    },
+    {
+     "j": "私　これから　教える",
+     "en": "I'll teach",
+     "kana": "アイル ティーチ"
+    }
+   ]
+  },
+  {
+   "id": "v-catch",
+   "step": 5,
+   "f": [
+    "catch",
+    "caught",
+    "caught"
+   ],
+   "kana": [
+    "キャッチ",
+    "コート",
+    "コート"
+   ],
+   "ja": "つかまえる・（電車に）間に合う",
+   "pat": "ought",
+   "ex": [
+    {
+     "en": "I catch the same train every day.",
+     "ja": "毎日同じ電車に乗る。"
+    },
+    {
+     "en": "I caught the last train.",
+     "ja": "終電に間に合った。"
+    },
+    {
+     "en": "I've caught a cold.",
+     "ja": "風邪をひいてしまった。"
+    },
+    {
+     "en": "I'll catch the next train.",
+     "ja": "次の電車に乗ります。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　つかまえる",
+     "en": "I catch",
+     "kana": "アイ キャッチ"
+    },
+    {
+     "j": "私　つかまえた",
+     "en": "I caught",
+     "kana": "アイ コート"
+    },
+    {
+     "j": "私　もう　つかまえた",
+     "en": "I've caught",
+     "kana": "アイヴ コート"
+    },
+    {
+     "j": "私　これから　つかまえる",
+     "en": "I'll catch",
+     "kana": "アイル キャッチ"
+    }
+   ],
+   "note": "綴りは caught。gh は読まない。"
+  },
+  {
    "id": "v-stand",
-   "step": 3,
+   "step": 5,
    "f": [
     "stand",
     "stood",
@@ -1954,6 +4100,10 @@
     {
      "en": "I've stood all day.",
      "ja": "一日中立ちっぱなしだ。"
+    },
+    {
+     "en": "I'll stand over here.",
+     "ja": "こっちに立っています。"
     }
    ],
    "q": [
@@ -1971,12 +4121,17 @@
      "j": "私　もう　立った",
      "en": "I've stood",
      "kana": "アイヴ ストゥッド"
+    },
+    {
+     "j": "私　これから　立つ",
+     "en": "I'll stand",
+     "kana": "アイル スタンド"
     }
    ]
   },
   {
    "id": "v-understand",
-   "step": 3,
+   "step": 5,
    "f": [
     "understand",
     "understood",
@@ -2001,6 +4156,10 @@
     {
      "en": "I've understood the problem.",
      "ja": "問題は理解できた。"
+    },
+    {
+     "en": "I'll understand it someday.",
+     "ja": "いつかわかるようになります。"
     }
    ],
    "q": [
@@ -2018,60 +4177,18 @@
      "j": "私　もう　理解した",
      "en": "I've understood",
      "kana": "アイヴ アンダストゥッド"
+    },
+    {
+     "j": "私　これから　理解する",
+     "en": "I'll understand",
+     "kana": "アイル アンダスタンド"
     }
    ],
    "note": "stand → stood と同じ。"
   },
   {
-   "id": "v-begin",
-   "step": 3,
-   "f": [
-    "begin",
-    "began",
-    "begun"
-   ],
-   "kana": [
-    "ビギン",
-    "ビギャン",
-    "ビガン"
-   ],
-   "ja": "始める・始まる",
-   "pat": "iau",
-   "ex": [
-    {
-     "en": "I begin work at nine.",
-     "ja": "9 時に仕事を始める。"
-    },
-    {
-     "en": "I began studying English last year.",
-     "ja": "去年、英語の勉強を始めた。"
-    },
-    {
-     "en": "I've begun a new project.",
-     "ja": "新しいプロジェクトを始めたところだ。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　始める",
-     "en": "I begin",
-     "kana": "アイ ビギン"
-    },
-    {
-     "j": "私　始めた",
-     "en": "I began",
-     "kana": "アイ ビギャン"
-    },
-    {
-     "j": "私　もう　始めた",
-     "en": "I've begun",
-     "kana": "アイヴ ビガン"
-    }
-   ]
-  },
-  {
    "id": "v-break",
-   "step": 3,
+   "step": 5,
    "f": [
     "break",
     "broke",
@@ -2096,6 +4213,10 @@
     {
      "en": "I've broken my glasses.",
      "ja": "めがねを壊してしまった。"
+    },
+    {
+     "en": "I'll break it into two.",
+     "ja": "2 つに割ります。"
     }
    ],
    "q": [
@@ -2113,12 +4234,17 @@
      "j": "私　もう　壊した",
      "en": "I've broken",
      "kana": "アイヴ ブロウクン"
+    },
+    {
+     "j": "私　これから　壊す",
+     "en": "I'll break",
+     "kana": "アイル ブレイク"
     }
    ]
   },
   {
    "id": "v-choose",
-   "step": 3,
+   "step": 5,
    "f": [
     "choose",
     "chose",
@@ -2143,6 +4269,10 @@
     {
      "en": "I've chosen a new logo.",
      "ja": "新しいロゴを選んだ。"
+    },
+    {
+     "en": "I'll choose later.",
+     "ja": "あとで選びます。"
     }
    ],
    "q": [
@@ -2160,12 +4290,17 @@
      "j": "私　もう　選んだ",
      "en": "I've chosen",
      "kana": "アイヴ チョウズン"
+    },
+    {
+     "j": "私　これから　選ぶ",
+     "en": "I'll choose",
+     "kana": "アイル チューズ"
     }
    ]
   },
   {
    "id": "v-drive",
-   "step": 3,
+   "step": 5,
    "f": [
     "drive",
     "drove",
@@ -2190,6 +4325,10 @@
     {
      "en": "I've never driven abroad.",
      "ja": "海外で運転したことはない。"
+    },
+    {
+     "en": "I'll drive you home.",
+     "ja": "家まで車で送ります。"
     }
    ],
    "q": [
@@ -2207,12 +4346,17 @@
      "j": "私　もう　運転した",
      "en": "I've driven",
      "kana": "アイヴ ドリヴン"
+    },
+    {
+     "j": "私　これから　運転する",
+     "en": "I'll drive",
+     "kana": "アイル ドライヴ"
     }
    ]
   },
   {
    "id": "v-become",
-   "step": 4,
+   "step": 6,
    "f": [
     "become",
     "became",
@@ -2237,6 +4381,10 @@
     {
      "en": "I've become a fan.",
      "ja": "すっかりファンになった。"
+    },
+    {
+     "en": "I'll become a father next month.",
+     "ja": "来月、父親になります。"
     }
    ],
    "q": [
@@ -2254,60 +4402,18 @@
      "j": "私　もう　〜になった",
      "en": "I've become",
      "kana": "アイヴ ビカム"
+    },
+    {
+     "j": "私　これから　〜になる",
+     "en": "I'll become",
+     "kana": "アイル ビカム"
     }
    ],
    "note": "come → came → come と同じ。"
   },
   {
-   "id": "v-build",
-   "step": 4,
-   "f": [
-    "build",
-    "built",
-    "built"
-   ],
-   "kana": [
-    "ビルド",
-    "ビルト",
-    "ビルト"
-   ],
-   "ja": "建てる・作る",
-   "pat": "dt",
-   "ex": [
-    {
-     "en": "I build websites.",
-     "ja": "ウェブサイトを作っている。"
-    },
-    {
-     "en": "I built a new system.",
-     "ja": "新しいシステムを作った。"
-    },
-    {
-     "en": "I've built three apps this year.",
-     "ja": "今年はアプリを 3 つ作った。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　建てる",
-     "en": "I build",
-     "kana": "アイ ビルド"
-    },
-    {
-     "j": "私　建てた",
-     "en": "I built",
-     "kana": "アイ ビルト"
-    },
-    {
-     "j": "私　もう　建てた",
-     "en": "I've built",
-     "kana": "アイヴ ビルト"
-    }
-   ]
-  },
-  {
    "id": "v-cut",
-   "step": 4,
+   "step": 6,
    "f": [
     "cut",
     "cut",
@@ -2332,6 +4438,10 @@
     {
      "en": "I've cut down on sugar.",
      "ja": "砂糖を減らしている。"
+    },
+    {
+     "en": "I'll cut the cake.",
+     "ja": "ケーキを切ります。"
     }
    ],
    "q": [
@@ -2349,12 +4459,17 @@
      "j": "私　もう　切った",
      "en": "I've cut",
      "kana": "アイヴ カット"
+    },
+    {
+     "j": "私　これから　切る",
+     "en": "I'll cut",
+     "kana": "アイル カット"
     }
    ]
   },
   {
    "id": "v-fall",
-   "step": 4,
+   "step": 6,
    "f": [
     "fall",
     "fell",
@@ -2379,6 +4494,10 @@
     {
      "en": "I've fallen in love with this town.",
      "ja": "この町がすっかり好きになった。"
+    },
+    {
+     "en": "I'll fall asleep soon.",
+     "ja": "すぐ寝てしまいそう。"
     }
    ],
    "q": [
@@ -2396,12 +4515,17 @@
      "j": "私　もう　落ちた",
      "en": "I've fallen",
      "kana": "アイヴ フォールン"
+    },
+    {
+     "j": "私　これから　落ちる",
+     "en": "I'll fall",
+     "kana": "アイル フォール"
     }
    ]
   },
   {
    "id": "v-fly",
-   "step": 4,
+   "step": 6,
    "f": [
     "fly",
     "flew",
@@ -2426,6 +4550,10 @@
     {
      "en": "I've never flown business class.",
      "ja": "ビジネスクラスには乗ったことがない。"
+    },
+    {
+     "en": "I'll fly to Tokyo next week.",
+     "ja": "来週、飛行機で東京へ行きます。"
     }
    ],
    "q": [
@@ -2443,12 +4571,17 @@
      "j": "私　もう　飛んだ",
      "en": "I've flown",
      "kana": "アイヴ フロウン"
+    },
+    {
+     "j": "私　これから　飛ぶ",
+     "en": "I'll fly",
+     "kana": "アイル フライ"
     }
    ]
   },
   {
    "id": "v-grow",
-   "step": 4,
+   "step": 6,
    "f": [
     "grow",
     "grew",
@@ -2473,6 +4606,10 @@
     {
      "en": "I've grown tomatoes for years.",
      "ja": "何年もトマトを育てている。"
+    },
+    {
+     "en": "I'll grow out of it.",
+     "ja": "そのうち卒業します（育って合わなくなる）。"
     }
    ],
    "q": [
@@ -2490,60 +4627,18 @@
      "j": "私　もう　育った",
      "en": "I've grown",
      "kana": "アイヴ グロウン"
+    },
+    {
+     "j": "私　これから　育つ",
+     "en": "I'll grow",
+     "kana": "アイル グロウ"
     }
    ],
    "note": "know → knew → known と同じ変わり方。"
   },
   {
-   "id": "v-hold",
-   "step": 4,
-   "f": [
-    "hold",
-    "held",
-    "held"
-   ],
-   "kana": [
-    "ホウルド",
-    "ヘルド",
-    "ヘルド"
-   ],
-   "ja": "持つ・開催する",
-   "pat": "abb",
-   "ex": [
-    {
-     "en": "I hold a meeting every Monday.",
-     "ja": "毎週月曜に会議を開く。"
-    },
-    {
-     "en": "I held a meeting yesterday.",
-     "ja": "昨日、会議を開いた。"
-    },
-    {
-     "en": "I've held this event three times.",
-     "ja": "このイベントは 3 回開いたことがある。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　開催する",
-     "en": "I hold",
-     "kana": "アイ ホウルド"
-    },
-    {
-     "j": "私　開催した",
-     "en": "I held",
-     "kana": "アイ ヘルド"
-    },
-    {
-     "j": "私　もう　開催した",
-     "en": "I've held",
-     "kana": "アイヴ ヘルド"
-    }
-   ]
-  },
-  {
    "id": "v-let",
-   "step": 4,
+   "step": 6,
    "f": [
     "let",
     "let",
@@ -2568,6 +4663,10 @@
     {
      "en": "I've let him know.",
      "ja": "彼には知らせてある。"
+    },
+    {
+     "en": "I'll let you know.",
+     "ja": "お知らせします。"
     }
    ],
    "q": [
@@ -2585,12 +4684,17 @@
      "j": "私　もう　〜させてあげた",
      "en": "I've let",
      "kana": "アイヴ レット"
+    },
+    {
+     "j": "私　これから　〜させてあげる",
+     "en": "I'll let",
+     "kana": "アイル レット"
     }
    ]
   },
   {
    "id": "v-mean",
-   "step": 4,
+   "step": 6,
    "f": [
     "mean",
     "meant",
@@ -2615,6 +4719,10 @@
     {
      "en": "I've meant to call you.",
      "ja": "ずっと電話しようと思っていた。"
+    },
+    {
+     "en": "I'll mean it this time.",
+     "ja": "今度は本気です。"
     }
    ],
    "q": [
@@ -2632,13 +4740,18 @@
      "j": "私　ずっと　〜のつもりだ",
      "en": "I've meant",
      "kana": "アイヴ メント"
+    },
+    {
+     "j": "私　これから　〜のつもりだ",
+     "en": "I'll mean",
+     "kana": "アイル ミーン"
     }
    ],
    "note": "「ミーント」ではなく「メント」。"
   },
   {
    "id": "v-ride",
-   "step": 4,
+   "step": 6,
    "f": [
     "ride",
     "rode",
@@ -2663,6 +4776,10 @@
     {
      "en": "I've never ridden a horse.",
      "ja": "馬には乗ったことがない。"
+    },
+    {
+     "en": "I'll ride my bike to work.",
+     "ja": "自転車で仕事に行きます。"
     }
    ],
    "q": [
@@ -2680,107 +4797,18 @@
      "j": "私　もう　（自転車に）乗った",
      "en": "I've ridden",
      "kana": "アイヴ リドゥン"
+    },
+    {
+     "j": "私　これから　（自転車に）乗る",
+     "en": "I'll ride",
+     "kana": "アイル ライド"
     }
    ],
    "note": "write → wrote → written と同じ変わり方。"
   },
   {
-   "id": "v-sing",
-   "step": 4,
-   "f": [
-    "sing",
-    "sang",
-    "sung"
-   ],
-   "kana": [
-    "スィング",
-    "セァング",
-    "サング"
-   ],
-   "ja": "歌う",
-   "pat": "iau",
-   "ex": [
-    {
-     "en": "I sing in the car.",
-     "ja": "車の中で歌う。"
-    },
-    {
-     "en": "I sang karaoke last night.",
-     "ja": "昨日の夜、カラオケで歌った。"
-    },
-    {
-     "en": "I've never sung in public.",
-     "ja": "人前で歌ったことはない。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　歌う",
-     "en": "I sing",
-     "kana": "アイ スィング"
-    },
-    {
-     "j": "私　歌った",
-     "en": "I sang",
-     "kana": "アイ セァング"
-    },
-    {
-     "j": "私　もう　歌った",
-     "en": "I've sung",
-     "kana": "アイヴ サング"
-    }
-   ]
-  },
-  {
-   "id": "v-swim",
-   "step": 4,
-   "f": [
-    "swim",
-    "swam",
-    "swum"
-   ],
-   "kana": [
-    "スウィム",
-    "スウェァム",
-    "スワム"
-   ],
-   "ja": "泳ぐ",
-   "pat": "iau",
-   "ex": [
-    {
-     "en": "I swim twice a week.",
-     "ja": "週に 2 回泳ぐ。"
-    },
-    {
-     "en": "I swam in the sea.",
-     "ja": "海で泳いだ。"
-    },
-    {
-     "en": "I've swum in this river.",
-     "ja": "この川で泳いだことがある。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　泳ぐ",
-     "en": "I swim",
-     "kana": "アイ スウィム"
-    },
-    {
-     "j": "私　泳いだ",
-     "en": "I swam",
-     "kana": "アイ スウェァム"
-    },
-    {
-     "j": "私　もう　泳いだ",
-     "en": "I've swum",
-     "kana": "アイヴ スワム"
-    }
-   ]
-  },
-  {
    "id": "v-wear",
-   "step": 4,
+   "step": 6,
    "f": [
     "wear",
     "wore",
@@ -2805,6 +4833,10 @@
     {
      "en": "I've never worn a kimono.",
      "ja": "着物は着たことがない。"
+    },
+    {
+     "en": "I'll wear a suit tomorrow.",
+     "ja": "明日はスーツを着ます。"
     }
    ],
    "q": [
@@ -2822,12 +4854,17 @@
      "j": "私　もう　着た",
      "en": "I've worn",
      "kana": "アイヴ ウォーン"
+    },
+    {
+     "j": "私　これから　着る",
+     "en": "I'll wear",
+     "kana": "アイル ウェア"
     }
    ]
   },
   {
    "id": "v-win",
-   "step": 4,
+   "step": 6,
    "f": [
     "win",
     "won",
@@ -2852,6 +4889,10 @@
     {
      "en": "I've never won anything.",
      "ja": "何かに当たったことは一度もない。"
+    },
+    {
+     "en": "I'll win next time.",
+     "ja": "次は勝ちます。"
     }
    ],
    "q": [
@@ -2869,13 +4910,18 @@
      "j": "私　もう　勝った",
      "en": "I've won",
      "kana": "アイヴ ワン"
+    },
+    {
+     "j": "私　これから　勝つ",
+     "en": "I'll win",
+     "kana": "アイル ウィン"
     }
    ],
    "note": "won は数字の one と同じ音。"
   },
   {
    "id": "v-wake",
-   "step": 4,
+   "step": 6,
    "f": [
     "wake",
     "woke",
@@ -2900,6 +4946,10 @@
     {
      "en": "I've woken up early every day this week.",
      "ja": "今週は毎日早く目が覚めている。"
+    },
+    {
+     "en": "I'll wake up at five tomorrow.",
+     "ja": "明日は 5 時に起きます。"
     }
    ],
    "q": [
@@ -2917,59 +4967,357 @@
      "j": "私　もう　目が覚めた",
      "en": "I've woken",
      "kana": "アイヴ ウォウクン"
+    },
+    {
+     "j": "私　これから　目が覚める",
+     "en": "I'll wake",
+     "kana": "アイル ウェイク"
     }
    ]
   },
   {
-   "id": "v-hit",
-   "step": 5,
+   "id": "v-cook",
+   "step": 6,
    "f": [
-    "hit",
-    "hit",
-    "hit"
+    "cook",
+    "cooked",
+    "cooked"
    ],
    "kana": [
-    "ヒット",
-    "ヒット",
-    "ヒット"
+    "クック",
+    "クックト",
+    "クックト"
    ],
-   "ja": "打つ・ぶつかる",
-   "pat": "aaa",
+   "ja": "料理する",
+   "pat": "ed-t",
    "ex": [
     {
-     "en": "I always hit my head here.",
-     "ja": "いつもここで頭をぶつける。"
+     "en": "I cook on weekends.",
+     "ja": "週末に料理をする。"
     },
     {
-     "en": "I hit my head.",
-     "ja": "頭をぶつけた。"
+     "en": "I cooked curry last night.",
+     "ja": "昨夜カレーを作った。"
     },
     {
-     "en": "I've hit my head here many times.",
-     "ja": "ここで何度も頭をぶつけた。"
+     "en": "I've cooked dinner.",
+     "ja": "夕食はもう作った。"
+    },
+    {
+     "en": "I'll cook tonight.",
+     "ja": "今夜は私が作ります。"
     }
    ],
    "q": [
     {
-     "j": "私　たたく",
-     "en": "I hit",
-     "kana": "アイ ヒット"
+     "j": "私　料理する",
+     "en": "I cook",
+     "kana": "アイ クック"
     },
     {
-     "j": "私　たたいた",
-     "en": "I hit",
-     "kana": "アイ ヒット"
+     "j": "私　料理した",
+     "en": "I cooked",
+     "kana": "アイ クックト"
     },
     {
-     "j": "私　もう　たたいた",
-     "en": "I've hit",
-     "kana": "アイヴ ヒット"
+     "j": "私　もう　料理した",
+     "en": "I've cooked",
+     "kana": "アイヴ クックト"
+    },
+    {
+     "j": "私　これから　料理する",
+     "en": "I'll cook",
+     "kana": "アイル クック"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は息だけの「ト」。"
+  },
+  {
+   "id": "v-enjoy",
+   "step": 6,
+   "f": [
+    "enjoy",
+    "enjoyed",
+    "enjoyed"
+   ],
+   "kana": [
+    "エンジョイ",
+    "エンジョイド",
+    "エンジョイド"
+   ],
+   "ja": "楽しむ",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I enjoy cooking.",
+     "ja": "料理が楽しい。"
+    },
+    {
+     "en": "I enjoyed the party.",
+     "ja": "パーティーを楽しんだ。"
+    },
+    {
+     "en": "I've enjoyed my stay.",
+     "ja": "滞在を楽しみました。"
+    },
+    {
+     "en": "I'll enjoy the day off.",
+     "ja": "休みを楽しみます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　楽しむ",
+     "en": "I enjoy",
+     "kana": "アイ エンジョイ"
+    },
+    {
+     "j": "私　楽しんだ",
+     "en": "I enjoyed",
+     "kana": "アイ エンジョイド"
+    },
+    {
+     "j": "私　もう　楽しんだ",
+     "en": "I've enjoyed",
+     "kana": "アイヴ エンジョイド"
+    },
+    {
+     "j": "私　これから　楽しむ",
+     "en": "I'll enjoy",
+     "kana": "アイル エンジョイ"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-visit",
+   "step": 6,
+   "f": [
+    "visit",
+    "visited",
+    "visited"
+   ],
+   "kana": [
+    "ヴィズィット",
+    "ヴィズィティッド",
+    "ヴィズィティッド"
+   ],
+   "ja": "訪ねる",
+   "pat": "ed-id",
+   "ex": [
+    {
+     "en": "I visit my parents every month.",
+     "ja": "毎月、両親を訪ねる。"
+    },
+    {
+     "en": "I visited Kyoto last year.",
+     "ja": "去年、京都を訪れた。"
+    },
+    {
+     "en": "I've visited Paris twice.",
+     "ja": "パリには 2 回行ったことがある。"
+    },
+    {
+     "en": "I'll visit you next week.",
+     "ja": "来週うかがいます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　訪ねる",
+     "en": "I visit",
+     "kana": "アイ ヴィズィット"
+    },
+    {
+     "j": "私　訪ねた",
+     "en": "I visited",
+     "kana": "アイ ヴィズィティッド"
+    },
+    {
+     "j": "私　もう　訪ねた",
+     "en": "I've visited",
+     "kana": "アイヴ ヴィズィティッド"
+    },
+    {
+     "j": "私　これから　訪ねる",
+     "en": "I'll visit",
+     "kana": "アイル ヴィズィット"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。t・d で終わる動詞は -ed が「イッド」と 1 拍ふえる。"
+  },
+  {
+   "id": "v-clean",
+   "step": 6,
+   "f": [
+    "clean",
+    "cleaned",
+    "cleaned"
+   ],
+   "kana": [
+    "クリーン",
+    "クリーンド",
+    "クリーンド"
+   ],
+   "ja": "掃除する",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I clean my room on Saturdays.",
+     "ja": "土曜に部屋を掃除する。"
+    },
+    {
+     "en": "I cleaned the kitchen.",
+     "ja": "台所を掃除した。"
+    },
+    {
+     "en": "I've cleaned the bathroom.",
+     "ja": "お風呂はもう掃除した。"
+    },
+    {
+     "en": "I'll clean up later.",
+     "ja": "あとで片づけます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　掃除する",
+     "en": "I clean",
+     "kana": "アイ クリーン"
+    },
+    {
+     "j": "私　掃除した",
+     "en": "I cleaned",
+     "kana": "アイ クリーンド"
+    },
+    {
+     "j": "私　もう　掃除した",
+     "en": "I've cleaned",
+     "kana": "アイヴ クリーンド"
+    },
+    {
+     "j": "私　これから　掃除する",
+     "en": "I'll clean",
+     "kana": "アイル クリーン"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-sing",
+   "step": 7,
+   "f": [
+    "sing",
+    "sang",
+    "sung"
+   ],
+   "kana": [
+    "スィング",
+    "セァング",
+    "サング"
+   ],
+   "ja": "歌う",
+   "pat": "iau",
+   "ex": [
+    {
+     "en": "I sing in the car.",
+     "ja": "車の中で歌う。"
+    },
+    {
+     "en": "I sang karaoke last night.",
+     "ja": "昨日の夜、カラオケで歌った。"
+    },
+    {
+     "en": "I've never sung in public.",
+     "ja": "人前で歌ったことはない。"
+    },
+    {
+     "en": "I'll sing one more song.",
+     "ja": "もう 1 曲歌います。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　歌う",
+     "en": "I sing",
+     "kana": "アイ スィング"
+    },
+    {
+     "j": "私　歌った",
+     "en": "I sang",
+     "kana": "アイ セァング"
+    },
+    {
+     "j": "私　もう　歌った",
+     "en": "I've sung",
+     "kana": "アイヴ サング"
+    },
+    {
+     "j": "私　これから　歌う",
+     "en": "I'll sing",
+     "kana": "アイル スィング"
+    }
+   ]
+  },
+  {
+   "id": "v-swim",
+   "step": 7,
+   "f": [
+    "swim",
+    "swam",
+    "swum"
+   ],
+   "kana": [
+    "スウィム",
+    "スウェァム",
+    "スワム"
+   ],
+   "ja": "泳ぐ",
+   "pat": "iau",
+   "ex": [
+    {
+     "en": "I swim twice a week.",
+     "ja": "週に 2 回泳ぐ。"
+    },
+    {
+     "en": "I swam in the sea.",
+     "ja": "海で泳いだ。"
+    },
+    {
+     "en": "I've swum in this river.",
+     "ja": "この川で泳いだことがある。"
+    },
+    {
+     "en": "I'll swim in the sea this summer.",
+     "ja": "この夏は海で泳ぎます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　泳ぐ",
+     "en": "I swim",
+     "kana": "アイ スウィム"
+    },
+    {
+     "j": "私　泳いだ",
+     "en": "I swam",
+     "kana": "アイ スウェァム"
+    },
+    {
+     "j": "私　もう　泳いだ",
+     "en": "I've swum",
+     "kana": "アイヴ スワム"
+    },
+    {
+     "j": "私　これから　泳ぐ",
+     "en": "I'll swim",
+     "kana": "アイル スウィム"
     }
    ]
   },
   {
    "id": "v-hurt",
-   "step": 5,
+   "step": 7,
    "f": [
     "hurt",
     "hurt",
@@ -2994,6 +5342,10 @@
     {
      "en": "I've hurt my knee.",
      "ja": "ひざを痛めてしまった。"
+    },
+    {
+     "en": "I'll hurt my back if I lift it.",
+     "ja": "持ち上げたら腰を痛めそう。"
     }
    ],
    "q": [
@@ -3011,12 +5363,17 @@
      "j": "私　もう　痛めた",
      "en": "I've hurt",
      "kana": "アイヴ ハート"
+    },
+    {
+     "j": "私　これから　痛める",
+     "en": "I'll hurt",
+     "kana": "アイル ハート"
     }
    ]
   },
   {
    "id": "v-cost",
-   "step": 5,
+   "step": 7,
    "f": [
     "cost",
     "cost",
@@ -3041,6 +5398,10 @@
     {
      "en": "It has cost me a lot.",
      "ja": "ずいぶん高くついた。"
+    },
+    {
+     "en": "It'll cost about 3,000 yen.",
+     "ja": "3,000 円くらいかかります。"
     }
    ],
    "q": [
@@ -3058,106 +5419,17 @@
      "j": "それ　もう　（お金が）かかった",
      "en": "It has cost",
      "kana": "イット ハズ コスト"
-    }
-   ]
-  },
-  {
-   "id": "v-shut",
-   "step": 5,
-   "f": [
-    "shut",
-    "shut",
-    "shut"
-   ],
-   "kana": [
-    "シャット",
-    "シャット",
-    "シャット"
-   ],
-   "ja": "閉める",
-   "pat": "aaa",
-   "ex": [
-    {
-     "en": "I shut the windows at night.",
-     "ja": "夜は窓を閉める。"
     },
     {
-     "en": "I shut the window.",
-     "ja": "窓を閉めた。"
-    },
-    {
-     "en": "I've shut the door.",
-     "ja": "ドアは閉めてある。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　閉める",
-     "en": "I shut",
-     "kana": "アイ シャット"
-    },
-    {
-     "j": "私　閉めた",
-     "en": "I shut",
-     "kana": "アイ シャット"
-    },
-    {
-     "j": "私　もう　閉めた",
-     "en": "I've shut",
-     "kana": "アイヴ シャット"
-    }
-   ]
-  },
-  {
-   "id": "v-set",
-   "step": 5,
-   "f": [
-    "set",
-    "set",
-    "set"
-   ],
-   "kana": [
-    "セット",
-    "セット",
-    "セット"
-   ],
-   "ja": "セットする・決める",
-   "pat": "aaa",
-   "ex": [
-    {
-     "en": "I set the alarm every night.",
-     "ja": "毎晩、目覚ましをセットする。"
-    },
-    {
-     "en": "I set the alarm for six.",
-     "ja": "目覚ましを 6 時にセットした。"
-    },
-    {
-     "en": "I've set the alarm.",
-     "ja": "目覚ましはセットしてある。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　セットする",
-     "en": "I set",
-     "kana": "アイ セット"
-    },
-    {
-     "j": "私　セットした",
-     "en": "I set",
-     "kana": "アイ セット"
-    },
-    {
-     "j": "私　もう　セットした",
-     "en": "I've set",
-     "kana": "アイヴ セット"
+     "j": "それ　これから　（お金が）かかる",
+     "en": "It'll cost",
+     "kana": "イトゥル コスト"
     }
    ]
   },
   {
    "id": "v-quit",
-   "step": 5,
+   "step": 7,
    "f": [
     "quit",
     "quit",
@@ -3182,6 +5454,10 @@
     {
      "en": "I've quit my job.",
      "ja": "仕事を辞めた。"
+    },
+    {
+     "en": "I'll quit smoking.",
+     "ja": "タバコをやめます。"
     }
    ],
    "q": [
@@ -3199,154 +5475,17 @@
      "j": "私　もう　やめた",
      "en": "I've quit",
      "kana": "アイヴ クウィット"
+    },
+    {
+     "j": "私　これから　やめる",
+     "en": "I'll quit",
+     "kana": "アイル クウィット"
     }
    ]
-  },
-  {
-   "id": "v-lend",
-   "step": 5,
-   "f": [
-    "lend",
-    "lent",
-    "lent"
-   ],
-   "kana": [
-    "レンド",
-    "レント",
-    "レント"
-   ],
-   "ja": "貸す",
-   "pat": "dt",
-   "ex": [
-    {
-     "en": "I often lend him books.",
-     "ja": "よく彼に本を貸す。"
-    },
-    {
-     "en": "I lent him my umbrella.",
-     "ja": "彼に傘を貸した。"
-    },
-    {
-     "en": "I've lent it to a friend.",
-     "ja": "それは友だちに貸してある。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　貸す",
-     "en": "I lend",
-     "kana": "アイ レンド"
-    },
-    {
-     "j": "私　貸した",
-     "en": "I lent",
-     "kana": "アイ レント"
-    },
-    {
-     "j": "私　もう　貸した",
-     "en": "I've lent",
-     "kana": "アイヴ レント"
-    }
-   ]
-  },
-  {
-   "id": "v-draw",
-   "step": 5,
-   "f": [
-    "draw",
-    "drew",
-    "drawn"
-   ],
-   "kana": [
-    "ドロー",
-    "ドルー",
-    "ドローン"
-   ],
-   "ja": "（線で）描く",
-   "pat": "en",
-   "ex": [
-    {
-     "en": "I draw pictures for work.",
-     "ja": "仕事で絵を描く。"
-    },
-    {
-     "en": "I drew this picture.",
-     "ja": "この絵は私が描いた。"
-    },
-    {
-     "en": "I've drawn a map for you.",
-     "ja": "地図を描いておいたよ。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　（線で）描く",
-     "en": "I draw",
-     "kana": "アイ ドロー"
-    },
-    {
-     "j": "私　（線で）描いた",
-     "en": "I drew",
-     "kana": "アイ ドルー"
-    },
-    {
-     "j": "私　もう　（線で）描いた",
-     "en": "I've drawn",
-     "kana": "アイヴ ドローン"
-    }
-   ]
-  },
-  {
-   "id": "v-throw",
-   "step": 5,
-   "f": [
-    "throw",
-    "threw",
-    "thrown"
-   ],
-   "kana": [
-    "スロウ",
-    "スルー",
-    "スロウン"
-   ],
-   "ja": "投げる",
-   "pat": "en",
-   "ex": [
-    {
-     "en": "I throw away old papers every month.",
-     "ja": "毎月、古い書類を捨てる。"
-    },
-    {
-     "en": "I threw the ball.",
-     "ja": "ボールを投げた。"
-    },
-    {
-     "en": "I've thrown it away.",
-     "ja": "もう捨ててしまった。"
-    }
-   ],
-   "q": [
-    {
-     "j": "私　投げる",
-     "en": "I throw",
-     "kana": "アイ スロウ"
-    },
-    {
-     "j": "私　投げた",
-     "en": "I threw",
-     "kana": "アイ スルー"
-    },
-    {
-     "j": "私　もう　投げた",
-     "en": "I've thrown",
-     "kana": "アイヴ スロウン"
-    }
-   ],
-   "note": "threw は through と同じ音。"
   },
   {
    "id": "v-show",
-   "step": 5,
+   "step": 7,
    "f": [
     "show",
     "showed",
@@ -3371,6 +5510,10 @@
     {
      "en": "I've shown it to my boss.",
      "ja": "上司には見せてある。"
+    },
+    {
+     "en": "I'll show you around.",
+     "ja": "案内しますよ。"
     }
    ],
    "q": [
@@ -3388,13 +5531,1092 @@
      "j": "私　もう　見せた",
      "en": "I've shown",
      "kana": "アイヴ ショウン"
+    },
+    {
+     "j": "私　これから　見せる",
+     "en": "I'll show",
+     "kana": "アイル ショウ"
     }
    ],
    "note": "2 つ目は ed、3 つ目だけ「ン」。"
   },
   {
+   "id": "v-wash",
+   "step": 7,
+   "f": [
+    "wash",
+    "washed",
+    "washed"
+   ],
+   "kana": [
+    "ウォッシュ",
+    "ウォッシュト",
+    "ウォッシュト"
+   ],
+   "ja": "洗う",
+   "pat": "ed-t",
+   "ex": [
+    {
+     "en": "I wash my car every week.",
+     "ja": "毎週、車を洗う。"
+    },
+    {
+     "en": "I washed the dishes.",
+     "ja": "皿を洗った。"
+    },
+    {
+     "en": "I've washed my hands.",
+     "ja": "手はもう洗った。"
+    },
+    {
+     "en": "I'll wash the dishes.",
+     "ja": "皿は私が洗います。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　洗う",
+     "en": "I wash",
+     "kana": "アイ ウォッシュ"
+    },
+    {
+     "j": "私　洗った",
+     "en": "I washed",
+     "kana": "アイ ウォッシュト"
+    },
+    {
+     "j": "私　もう　洗った",
+     "en": "I've washed",
+     "kana": "アイヴ ウォッシュト"
+    },
+    {
+     "j": "私　これから　洗う",
+     "en": "I'll wash",
+     "kana": "アイル ウォッシュ"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は息だけの「ト」。"
+  },
+  {
+   "id": "v-hope",
+   "step": 7,
+   "f": [
+    "hope",
+    "hoped",
+    "hoped"
+   ],
+   "kana": [
+    "ホウプ",
+    "ホウプト",
+    "ホウプト"
+   ],
+   "ja": "願う",
+   "pat": "ed-t",
+   "ex": [
+    {
+     "en": "I hope you like it.",
+     "ja": "気に入ってくれるといいな。"
+    },
+    {
+     "en": "I hoped for good weather.",
+     "ja": "いい天気を願った。"
+    },
+    {
+     "en": "I've hoped for this for years.",
+     "ja": "何年もこれを願ってきた。"
+    },
+    {
+     "en": "I'll hope for the best.",
+     "ja": "うまくいくよう願っています。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　願う",
+     "en": "I hope",
+     "kana": "アイ ホウプ"
+    },
+    {
+     "j": "私　願った",
+     "en": "I hoped",
+     "kana": "アイ ホウプト"
+    },
+    {
+     "j": "私　ずっと　願っている",
+     "en": "I've hoped",
+     "kana": "アイヴ ホウプト"
+    },
+    {
+     "j": "私　これから　願う",
+     "en": "I'll hope",
+     "kana": "アイル ホウプ"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は息だけの「ト」。"
+  },
+  {
+   "id": "v-miss",
+   "step": 7,
+   "f": [
+    "miss",
+    "missed",
+    "missed"
+   ],
+   "kana": [
+    "ミス",
+    "ミスト",
+    "ミスト"
+   ],
+   "ja": "逃す・恋しく思う",
+   "pat": "ed-t",
+   "ex": [
+    {
+     "en": "I miss the bus a lot.",
+     "ja": "よくバスに乗り遅れる。"
+    },
+    {
+     "en": "I missed the train.",
+     "ja": "電車に乗り遅れた。"
+    },
+    {
+     "en": "I've missed my flight.",
+     "ja": "飛行機に乗り遅れてしまった。"
+    },
+    {
+     "en": "I'll miss the last train.",
+     "ja": "終電を逃しそう。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　逃す",
+     "en": "I miss",
+     "kana": "アイ ミス"
+    },
+    {
+     "j": "私　逃した",
+     "en": "I missed",
+     "kana": "アイ ミスト"
+    },
+    {
+     "j": "私　もう　逃した",
+     "en": "I've missed",
+     "kana": "アイヴ ミスト"
+    },
+    {
+     "j": "私　これから　逃す",
+     "en": "I'll miss",
+     "kana": "アイル ミス"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は息だけの「ト」。miss は「恋しい」の意味でもよく使う（I miss you.）。"
+  },
+  {
+   "id": "v-worry",
+   "step": 7,
+   "f": [
+    "worry",
+    "worried",
+    "worried"
+   ],
+   "kana": [
+    "ウォーリー",
+    "ウォーリード",
+    "ウォーリード"
+   ],
+   "ja": "心配する",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I worry about money.",
+     "ja": "お金のことが心配。"
+    },
+    {
+     "en": "I worried all night.",
+     "ja": "一晩中心配した。"
+    },
+    {
+     "en": "I've worried about it for weeks.",
+     "ja": "何週間もそれを心配している。"
+    },
+    {
+     "en": "I'll worry about it later.",
+     "ja": "それはあとで考えます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　心配する",
+     "en": "I worry",
+     "kana": "アイ ウォーリー"
+    },
+    {
+     "j": "私　心配した",
+     "en": "I worried",
+     "kana": "アイ ウォーリード"
+    },
+    {
+     "j": "私　ずっと　心配している",
+     "en": "I've worried",
+     "kana": "アイヴ ウォーリード"
+    },
+    {
+     "j": "私　これから　心配する",
+     "en": "I'll worry",
+     "kana": "アイル ウォーリー"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-travel",
+   "step": 7,
+   "f": [
+    "travel",
+    "traveled",
+    "traveled"
+   ],
+   "kana": [
+    "トラヴェル",
+    "トラヴェルド",
+    "トラヴェルド"
+   ],
+   "ja": "旅行する",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I travel a lot for work.",
+     "ja": "仕事でよく出張する。"
+    },
+    {
+     "en": "I traveled around Europe.",
+     "ja": "ヨーロッパを旅して回った。"
+    },
+    {
+     "en": "I've traveled to Asia many times.",
+     "ja": "アジアには何度も旅行した。"
+    },
+    {
+     "en": "I'll travel to Hokkaido in summer.",
+     "ja": "夏に北海道へ旅行します。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　旅行する",
+     "en": "I travel",
+     "kana": "アイ トラヴェル"
+    },
+    {
+     "j": "私　旅行した",
+     "en": "I traveled",
+     "kana": "アイ トラヴェルド"
+    },
+    {
+     "j": "私　もう　旅行した",
+     "en": "I've traveled",
+     "kana": "アイヴ トラヴェルド"
+    },
+    {
+     "j": "私　これから　旅行する",
+     "en": "I'll travel",
+     "kana": "アイル トラヴェル"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-arrive",
+   "step": 7,
+   "f": [
+    "arrive",
+    "arrived",
+    "arrived"
+   ],
+   "kana": [
+    "アライヴ",
+    "アライヴド",
+    "アライヴド"
+   ],
+   "ja": "着く",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I arrive at work at eight.",
+     "ja": "8 時に職場に着く。"
+    },
+    {
+     "en": "I arrived late.",
+     "ja": "遅れて着いた。"
+    },
+    {
+     "en": "I've arrived at the hotel.",
+     "ja": "ホテルに着きました。"
+    },
+    {
+     "en": "I'll arrive around noon.",
+     "ja": "昼ごろ着きます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　着く",
+     "en": "I arrive",
+     "kana": "アイ アライヴ"
+    },
+    {
+     "j": "私　着いた",
+     "en": "I arrived",
+     "kana": "アイ アライヴド"
+    },
+    {
+     "j": "私　もう　着いた",
+     "en": "I've arrived",
+     "kana": "アイヴ アライヴド"
+    },
+    {
+     "j": "私　これから　着く",
+     "en": "I'll arrive",
+     "kana": "アイル アライヴ"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-join",
+   "step": 7,
+   "f": [
+    "join",
+    "joined",
+    "joined"
+   ],
+   "kana": [
+    "ジョイン",
+    "ジョインド",
+    "ジョインド"
+   ],
+   "ja": "加わる",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I join them for lunch every Friday.",
+     "ja": "毎週金曜は彼らと昼食をとる。"
+    },
+    {
+     "en": "I joined a gym.",
+     "ja": "ジムに入会した。"
+    },
+    {
+     "en": "I've joined the team.",
+     "ja": "チームに加わりました。"
+    },
+    {
+     "en": "I'll join you later.",
+     "ja": "あとで合流します。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　加わる",
+     "en": "I join",
+     "kana": "アイ ジョイン"
+    },
+    {
+     "j": "私　加わった",
+     "en": "I joined",
+     "kana": "アイ ジョインド"
+    },
+    {
+     "j": "私　もう　加わった",
+     "en": "I've joined",
+     "kana": "アイヴ ジョインド"
+    },
+    {
+     "j": "私　これから　加わる",
+     "en": "I'll join",
+     "kana": "アイル ジョイン"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-agree",
+   "step": 7,
+   "f": [
+    "agree",
+    "agreed",
+    "agreed"
+   ],
+   "kana": [
+    "アグリー",
+    "アグリード",
+    "アグリード"
+   ],
+   "ja": "賛成する",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "I agree with you.",
+     "ja": "あなたに賛成です。"
+    },
+    {
+     "en": "I agreed to help.",
+     "ja": "手伝うことに同意した。"
+    },
+    {
+     "en": "I've agreed to go.",
+     "ja": "行くことにもう同意した。"
+    },
+    {
+     "en": "I'll agree to that.",
+     "ja": "それなら賛成します。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　賛成する",
+     "en": "I agree",
+     "kana": "アイ アグリー"
+    },
+    {
+     "j": "私　賛成した",
+     "en": "I agreed",
+     "kana": "アイ アグリード"
+    },
+    {
+     "j": "私　もう　賛成した",
+     "en": "I've agreed",
+     "kana": "アイヴ アグリード"
+    },
+    {
+     "j": "私　これから　賛成する",
+     "en": "I'll agree",
+     "kana": "アイル アグリー"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。"
+  },
+  {
+   "id": "v-happen",
+   "step": 7,
+   "f": [
+    "happen",
+    "happened",
+    "happened"
+   ],
+   "kana": [
+    "ハプン",
+    "ハプンド",
+    "ハプンド"
+   ],
+   "ja": "起きる",
+   "pat": "ed-d",
+   "ex": [
+    {
+     "en": "It happens a lot.",
+     "ja": "よくあること。"
+    },
+    {
+     "en": "It happened last night.",
+     "ja": "昨夜それは起きた。"
+    },
+    {
+     "en": "It has happened before.",
+     "ja": "前にもあった。"
+    },
+    {
+     "en": "It'll happen again.",
+     "ja": "また起きる。"
+    }
+   ],
+   "q": [
+    {
+     "j": "それ　起きる",
+     "en": "It happens",
+     "kana": "イット ハプンズ"
+    },
+    {
+     "j": "それ　起きた",
+     "en": "It happened",
+     "kana": "イット ハプンド"
+    },
+    {
+     "j": "それ　もう　起きた",
+     "en": "It has happened",
+     "kana": "イット ハズ ハプンド"
+    },
+    {
+     "j": "それ　これから　起きる",
+     "en": "It'll happen",
+     "kana": "イトゥル ハプン"
+    }
+   ],
+   "note": "規則動詞（-ed を付けるだけ）。-ed は軽い「ド」。主語は I ではなく It（What happened? ＝ 何があったの？）。"
+  },
+  {
+   "id": "v-speak",
+   "step": 8,
+   "f": [
+    "speak",
+    "spoke",
+    "spoken"
+   ],
+   "kana": [
+    "スピーク",
+    "スポウク",
+    "スポウクン"
+   ],
+   "ja": "話す",
+   "pat": "en",
+   "ex": [
+    {
+     "en": "I speak a little English.",
+     "ja": "英語を少し話す。"
+    },
+    {
+     "en": "I spoke to the manager.",
+     "ja": "店長と話した。"
+    },
+    {
+     "en": "I've spoken to her about it.",
+     "ja": "その件は彼女に話してある。"
+    },
+    {
+     "en": "I'll speak to the manager.",
+     "ja": "店長に話します。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　（英語を）話す",
+     "en": "I speak",
+     "kana": "アイ スピーク"
+    },
+    {
+     "j": "私　（英語を）話した",
+     "en": "I spoke",
+     "kana": "アイ スポウク"
+    },
+    {
+     "j": "私　もう　（英語を）話した",
+     "en": "I've spoken",
+     "kana": "アイヴ スポウクン"
+    },
+    {
+     "j": "私　これから　（英語を）話す",
+     "en": "I'll speak",
+     "kana": "アイル スピーク"
+    }
+   ]
+  },
+  {
+   "id": "v-begin",
+   "step": 8,
+   "f": [
+    "begin",
+    "began",
+    "begun"
+   ],
+   "kana": [
+    "ビギン",
+    "ビギャン",
+    "ビガン"
+   ],
+   "ja": "始める・始まる",
+   "pat": "iau",
+   "ex": [
+    {
+     "en": "I begin work at nine.",
+     "ja": "9 時に仕事を始める。"
+    },
+    {
+     "en": "I began studying English last year.",
+     "ja": "去年、英語の勉強を始めた。"
+    },
+    {
+     "en": "I've begun a new project.",
+     "ja": "新しいプロジェクトを始めたところだ。"
+    },
+    {
+     "en": "I'll begin with the good news.",
+     "ja": "良い知らせから始めます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　開始する",
+     "en": "I begin",
+     "kana": "アイ ビギン"
+    },
+    {
+     "j": "私　開始した",
+     "en": "I began",
+     "kana": "アイ ビギャン"
+    },
+    {
+     "j": "私　もう　開始した",
+     "en": "I've begun",
+     "kana": "アイヴ ビガン"
+    },
+    {
+     "j": "私　これから　開始する",
+     "en": "I'll begin",
+     "kana": "アイル ビギン"
+    }
+   ]
+  },
+  {
+   "id": "v-hold",
+   "step": 8,
+   "f": [
+    "hold",
+    "held",
+    "held"
+   ],
+   "kana": [
+    "ホウルド",
+    "ヘルド",
+    "ヘルド"
+   ],
+   "ja": "持つ・開催する",
+   "pat": "abb",
+   "ex": [
+    {
+     "en": "I hold a meeting every Monday.",
+     "ja": "毎週月曜に会議を開く。"
+    },
+    {
+     "en": "I held a meeting yesterday.",
+     "ja": "昨日、会議を開いた。"
+    },
+    {
+     "en": "I've held this event three times.",
+     "ja": "このイベントは 3 回開いたことがある。"
+    },
+    {
+     "en": "I'll hold a meeting on Friday.",
+     "ja": "金曜に会議を開きます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　開催する",
+     "en": "I hold",
+     "kana": "アイ ホウルド"
+    },
+    {
+     "j": "私　開催した",
+     "en": "I held",
+     "kana": "アイ ヘルド"
+    },
+    {
+     "j": "私　もう　開催した",
+     "en": "I've held",
+     "kana": "アイヴ ヘルド"
+    },
+    {
+     "j": "私　これから　開催する",
+     "en": "I'll hold",
+     "kana": "アイル ホウルド"
+    }
+   ]
+  },
+  {
+   "id": "v-build",
+   "step": 8,
+   "f": [
+    "build",
+    "built",
+    "built"
+   ],
+   "kana": [
+    "ビルド",
+    "ビルト",
+    "ビルト"
+   ],
+   "ja": "建てる・作る",
+   "pat": "dt",
+   "ex": [
+    {
+     "en": "I build websites.",
+     "ja": "ウェブサイトを作っている。"
+    },
+    {
+     "en": "I built a new system.",
+     "ja": "新しいシステムを作った。"
+    },
+    {
+     "en": "I've built three apps this year.",
+     "ja": "今年はアプリを 3 つ作った。"
+    },
+    {
+     "en": "I'll build a new shelf.",
+     "ja": "新しい棚を作ります。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　建てる",
+     "en": "I build",
+     "kana": "アイ ビルド"
+    },
+    {
+     "j": "私　建てた",
+     "en": "I built",
+     "kana": "アイ ビルト"
+    },
+    {
+     "j": "私　もう　建てた",
+     "en": "I've built",
+     "kana": "アイヴ ビルト"
+    },
+    {
+     "j": "私　これから　建てる",
+     "en": "I'll build",
+     "kana": "アイル ビルド"
+    }
+   ]
+  },
+  {
+   "id": "v-hit",
+   "step": 8,
+   "f": [
+    "hit",
+    "hit",
+    "hit"
+   ],
+   "kana": [
+    "ヒット",
+    "ヒット",
+    "ヒット"
+   ],
+   "ja": "打つ・ぶつかる",
+   "pat": "aaa",
+   "ex": [
+    {
+     "en": "I always hit my head here.",
+     "ja": "いつもここで頭をぶつける。"
+    },
+    {
+     "en": "I hit my head.",
+     "ja": "頭をぶつけた。"
+    },
+    {
+     "en": "I've hit my head here many times.",
+     "ja": "ここで何度も頭をぶつけた。"
+    },
+    {
+     "en": "I'll hit the ball harder.",
+     "ja": "もっと強く打ちます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　たたく",
+     "en": "I hit",
+     "kana": "アイ ヒット"
+    },
+    {
+     "j": "私　たたいた",
+     "en": "I hit",
+     "kana": "アイ ヒット"
+    },
+    {
+     "j": "私　もう　たたいた",
+     "en": "I've hit",
+     "kana": "アイヴ ヒット"
+    },
+    {
+     "j": "私　これから　たたく",
+     "en": "I'll hit",
+     "kana": "アイル ヒット"
+    }
+   ]
+  },
+  {
+   "id": "v-set",
+   "step": 8,
+   "f": [
+    "set",
+    "set",
+    "set"
+   ],
+   "kana": [
+    "セット",
+    "セット",
+    "セット"
+   ],
+   "ja": "セットする・決める",
+   "pat": "aaa",
+   "ex": [
+    {
+     "en": "I set the alarm every night.",
+     "ja": "毎晩、目覚ましをセットする。"
+    },
+    {
+     "en": "I set the alarm for six.",
+     "ja": "目覚ましを 6 時にセットした。"
+    },
+    {
+     "en": "I've set the alarm.",
+     "ja": "目覚ましはセットしてある。"
+    },
+    {
+     "en": "I'll set the alarm for six.",
+     "ja": "目覚ましを 6 時にセットします。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　セットする",
+     "en": "I set",
+     "kana": "アイ セット"
+    },
+    {
+     "j": "私　セットした",
+     "en": "I set",
+     "kana": "アイ セット"
+    },
+    {
+     "j": "私　もう　セットした",
+     "en": "I've set",
+     "kana": "アイヴ セット"
+    },
+    {
+     "j": "私　これから　セットする",
+     "en": "I'll set",
+     "kana": "アイル セット"
+    }
+   ]
+  },
+  {
+   "id": "v-shut",
+   "step": 8,
+   "f": [
+    "shut",
+    "shut",
+    "shut"
+   ],
+   "kana": [
+    "シャット",
+    "シャット",
+    "シャット"
+   ],
+   "ja": "閉める",
+   "pat": "aaa",
+   "ex": [
+    {
+     "en": "I shut the windows at night.",
+     "ja": "夜は窓を閉める。"
+    },
+    {
+     "en": "I shut the window.",
+     "ja": "窓を閉めた。"
+    },
+    {
+     "en": "I've shut the door.",
+     "ja": "ドアは閉めてある。"
+    },
+    {
+     "en": "I'll shut the window.",
+     "ja": "窓を閉めます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　閉める",
+     "en": "I shut",
+     "kana": "アイ シャット"
+    },
+    {
+     "j": "私　閉めた",
+     "en": "I shut",
+     "kana": "アイ シャット"
+    },
+    {
+     "j": "私　もう　閉めた",
+     "en": "I've shut",
+     "kana": "アイヴ シャット"
+    },
+    {
+     "j": "私　これから　閉める",
+     "en": "I'll shut",
+     "kana": "アイル シャット"
+    }
+   ]
+  },
+  {
+   "id": "v-lend",
+   "step": 8,
+   "f": [
+    "lend",
+    "lent",
+    "lent"
+   ],
+   "kana": [
+    "レンド",
+    "レント",
+    "レント"
+   ],
+   "ja": "貸す",
+   "pat": "dt",
+   "ex": [
+    {
+     "en": "I often lend him books.",
+     "ja": "よく彼に本を貸す。"
+    },
+    {
+     "en": "I lent him my umbrella.",
+     "ja": "彼に傘を貸した。"
+    },
+    {
+     "en": "I've lent it to a friend.",
+     "ja": "それは友だちに貸してある。"
+    },
+    {
+     "en": "I'll lend you my umbrella.",
+     "ja": "傘を貸しますよ。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　貸す",
+     "en": "I lend",
+     "kana": "アイ レンド"
+    },
+    {
+     "j": "私　貸した",
+     "en": "I lent",
+     "kana": "アイ レント"
+    },
+    {
+     "j": "私　もう　貸した",
+     "en": "I've lent",
+     "kana": "アイヴ レント"
+    },
+    {
+     "j": "私　これから　貸す",
+     "en": "I'll lend",
+     "kana": "アイル レンド"
+    }
+   ]
+  },
+  {
+   "id": "v-draw",
+   "step": 8,
+   "f": [
+    "draw",
+    "drew",
+    "drawn"
+   ],
+   "kana": [
+    "ドロー",
+    "ドルー",
+    "ドローン"
+   ],
+   "ja": "（線で）描く",
+   "pat": "en",
+   "ex": [
+    {
+     "en": "I draw pictures for work.",
+     "ja": "仕事で絵を描く。"
+    },
+    {
+     "en": "I drew this picture.",
+     "ja": "この絵は私が描いた。"
+    },
+    {
+     "en": "I've drawn a map for you.",
+     "ja": "地図を描いておいたよ。"
+    },
+    {
+     "en": "I'll draw a map for you.",
+     "ja": "地図を描きますね。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　（線で）描く",
+     "en": "I draw",
+     "kana": "アイ ドロー"
+    },
+    {
+     "j": "私　（線で）描いた",
+     "en": "I drew",
+     "kana": "アイ ドルー"
+    },
+    {
+     "j": "私　もう　（線で）描いた",
+     "en": "I've drawn",
+     "kana": "アイヴ ドローン"
+    },
+    {
+     "j": "私　これから　（線で）描く",
+     "en": "I'll draw",
+     "kana": "アイル ドロー"
+    }
+   ]
+  },
+  {
+   "id": "v-throw",
+   "step": 8,
+   "f": [
+    "throw",
+    "threw",
+    "thrown"
+   ],
+   "kana": [
+    "スロウ",
+    "スルー",
+    "スロウン"
+   ],
+   "ja": "投げる",
+   "pat": "en",
+   "ex": [
+    {
+     "en": "I throw away old papers every month.",
+     "ja": "毎月、古い書類を捨てる。"
+    },
+    {
+     "en": "I threw the ball.",
+     "ja": "ボールを投げた。"
+    },
+    {
+     "en": "I've thrown it away.",
+     "ja": "もう捨ててしまった。"
+    },
+    {
+     "en": "I'll throw it away.",
+     "ja": "捨てておきます。"
+    }
+   ],
+   "q": [
+    {
+     "j": "私　投げる",
+     "en": "I throw",
+     "kana": "アイ スロウ"
+    },
+    {
+     "j": "私　投げた",
+     "en": "I threw",
+     "kana": "アイ スルー"
+    },
+    {
+     "j": "私　もう　投げた",
+     "en": "I've thrown",
+     "kana": "アイヴ スロウン"
+    },
+    {
+     "j": "私　これから　投げる",
+     "en": "I'll throw",
+     "kana": "アイル スロウ"
+    }
+   ],
+   "note": "threw は through と同じ音。"
+  },
+  {
    "id": "v-steal",
-   "step": 5,
+   "step": 8,
    "f": [
     "steal",
     "stole",
@@ -3419,6 +6641,10 @@
     {
      "en": "I've never stolen anything.",
      "ja": "何も盗んだことはない。"
+    },
+    {
+     "en": "I'll steal your idea.",
+     "ja": "そのアイデア、いただきます。"
     }
    ],
    "q": [
@@ -3436,12 +6662,17 @@
      "j": "私　もう　盗んだ",
      "en": "I've stolen",
      "kana": "アイヴ ストウルン"
+    },
+    {
+     "j": "私　これから　盗む",
+     "en": "I'll steal",
+     "kana": "アイル スティール"
     }
    ]
   },
   {
    "id": "v-hide",
-   "step": 5,
+   "step": 8,
    "f": [
     "hide",
     "hid",
@@ -3466,6 +6697,10 @@
     {
      "en": "I've hidden the present.",
      "ja": "プレゼントは隠してある。"
+    },
+    {
+     "en": "I'll hide the present.",
+     "ja": "プレゼントを隠しておきます。"
     }
    ],
    "q": [
@@ -3483,12 +6718,17 @@
      "j": "私　もう　隠した",
      "en": "I've hidden",
      "kana": "アイヴ ヒドゥン"
+    },
+    {
+     "j": "私　これから　隠す",
+     "en": "I'll hide",
+     "kana": "アイル ハイド"
     }
    ]
   },
   {
    "id": "v-bite",
-   "step": 5,
+   "step": 8,
    "f": [
     "bite",
     "bit",
@@ -3513,6 +6753,10 @@
     {
      "en": "I've bitten my tongue again.",
      "ja": "また舌をかんでしまった。"
+    },
+    {
+     "en": "I'll bite my tongue.",
+     "ja": "言いたいのをこらえます（舌をかむ）。"
     }
    ],
    "q": [
@@ -3530,12 +6774,17 @@
      "j": "私　もう　かんだ",
      "en": "I've bitten",
      "kana": "アイヴ ビトゥン"
+    },
+    {
+     "j": "私　これから　かむ",
+     "en": "I'll bite",
+     "kana": "アイル バイト"
     }
    ]
   },
   {
    "id": "v-feed",
-   "step": 5,
+   "step": 8,
    "f": [
     "feed",
     "fed",
@@ -3560,6 +6809,10 @@
     {
      "en": "I've fed the cat.",
      "ja": "猫にはもうごはんをあげた。"
+    },
+    {
+     "en": "I'll feed the cat.",
+     "ja": "猫にえさをやります。"
     }
    ],
    "q": [
@@ -3577,12 +6830,17 @@
      "j": "私　もう　えさをやった",
      "en": "I've fed",
      "kana": "アイヴ フェッド"
+    },
+    {
+     "j": "私　これから　えさをやる",
+     "en": "I'll feed",
+     "kana": "アイル フィード"
     }
    ]
   },
   {
    "id": "v-fight",
-   "step": 5,
+   "step": 8,
    "f": [
     "fight",
     "fought",
@@ -3607,6 +6865,10 @@
     {
      "en": "I've fought for this for years.",
      "ja": "このために何年も戦ってきた。"
+    },
+    {
+     "en": "I'll fight for it.",
+     "ja": "そのために戦います。"
     }
    ],
    "q": [
@@ -3624,12 +6886,17 @@
      "j": "私　もう　戦った",
      "en": "I've fought",
      "kana": "アイヴ フォート"
+    },
+    {
+     "j": "私　これから　戦う",
+     "en": "I'll fight",
+     "kana": "アイル ファイト"
     }
    ]
   },
   {
    "id": "v-blow",
-   "step": 6,
+   "step": 9,
    "f": [
     "blow",
     "blew",
@@ -3654,6 +6921,10 @@
     {
      "en": "I've blown my chance.",
      "ja": "チャンスをふいにしてしまった。"
+    },
+    {
+     "en": "I'll blow out the candles.",
+     "ja": "ろうそくを吹き消します。"
     }
    ],
    "q": [
@@ -3671,13 +6942,18 @@
      "j": "私　もう　吹いた（息を）",
      "en": "I've blown",
      "kana": "アイヴ ブロウン"
+    },
+    {
+     "j": "私　これから　吹く（息を）",
+     "en": "I'll blow",
+     "kana": "アイル ブロウ"
     }
    ],
    "note": "blew は色の blue と同じ音。"
   },
   {
    "id": "v-lead",
-   "step": 6,
+   "step": 9,
    "f": [
     "lead",
     "led",
@@ -3702,6 +6978,10 @@
     {
      "en": "I've led the team for years.",
      "ja": "何年もチームを率いている。"
+    },
+    {
+     "en": "I'll lead the way.",
+     "ja": "私が先に立って案内します。"
     }
    ],
    "q": [
@@ -3719,12 +6999,17 @@
      "j": "私　もう　率いた",
      "en": "I've led",
      "kana": "アイヴ レッド"
+    },
+    {
+     "j": "私　これから　率いる",
+     "en": "I'll lead",
+     "kana": "アイル リード"
     }
    ]
   },
   {
    "id": "v-lay",
-   "step": 6,
+   "step": 9,
    "f": [
     "lay",
     "laid",
@@ -3749,6 +7034,10 @@
     {
      "en": "I've laid the table.",
      "ja": "食卓の用意をした。"
+    },
+    {
+     "en": "I'll lay it on the table.",
+     "ja": "テーブルの上に置きます。"
     }
    ],
    "q": [
@@ -3766,13 +7055,18 @@
      "j": "私　もう　（物を）横たえた",
      "en": "I've laid",
      "kana": "アイヴ レイド"
+    },
+    {
+     "j": "私　これから　（物を）横たえる",
+     "en": "I'll lay",
+     "kana": "アイル レイ"
     }
    ],
    "note": "「物を」置くほう。自分が横になるのは lie。"
   },
   {
    "id": "v-lie",
-   "step": 6,
+   "step": 9,
    "f": [
     "lie",
     "lay",
@@ -3797,6 +7091,10 @@
     {
      "en": "I've lain awake all night.",
      "ja": "一晩中、眠れずに横になっていた。"
+    },
+    {
+     "en": "I'll lie down for a while.",
+     "ja": "少し横になります。"
     }
    ],
    "q": [
@@ -3814,13 +7112,18 @@
      "j": "私　もう　横になった",
      "en": "I've lain",
      "kana": "アイヴ レイン"
+    },
+    {
+     "j": "私　これから　横になる",
+     "en": "I'll lie",
+     "kana": "アイル ライ"
     }
    ],
    "note": "「うそをつく」の lie は lied / lied。会話では lie down の形で使うことが多い。"
   },
   {
    "id": "v-rise",
-   "step": 6,
+   "step": 9,
    "f": [
     "rise",
     "rose",
@@ -3845,6 +7148,10 @@
     {
      "en": "I've risen early all my life.",
      "ja": "ずっと早起きを続けてきた。"
+    },
+    {
+     "en": "I'll rise early tomorrow.",
+     "ja": "明日は早く起きます。"
     }
    ],
    "q": [
@@ -3862,12 +7169,17 @@
      "j": "私　もう　起き上がった",
      "en": "I've risen",
      "kana": "アイヴ リズン"
+    },
+    {
+     "j": "私　これから　起き上がる",
+     "en": "I'll rise",
+     "kana": "アイル ライズ"
     }
    ]
   },
   {
    "id": "v-shake",
-   "step": 6,
+   "step": 9,
    "f": [
     "shake",
     "shook",
@@ -3892,6 +7204,10 @@
     {
      "en": "I've shaken hands with a famous actor.",
      "ja": "有名な俳優と握手したことがある。"
+    },
+    {
+     "en": "I'll shake it well.",
+     "ja": "よく振ります。"
     }
    ],
    "q": [
@@ -3909,13 +7225,18 @@
      "j": "私　もう　振った",
      "en": "I've shaken",
      "kana": "アイヴ シェイクン"
+    },
+    {
+     "j": "私　これから　振る",
+     "en": "I'll shake",
+     "kana": "アイル シェイク"
     }
    ],
    "note": "take → took → taken と同じ変わり方。"
   },
   {
    "id": "v-shoot",
-   "step": 6,
+   "step": 9,
    "f": [
     "shoot",
     "shot",
@@ -3940,6 +7261,10 @@
     {
      "en": "I've shot a lot of videos.",
      "ja": "動画はたくさん撮ってきた。"
+    },
+    {
+     "en": "I'll shoot a video.",
+     "ja": "動画を撮ります。"
     }
    ],
    "q": [
@@ -3957,12 +7282,17 @@
      "j": "私　もう　撃った（撮影した）",
      "en": "I've shot",
      "kana": "アイヴ ショット"
+    },
+    {
+     "j": "私　これから　撃つ（撮影する）",
+     "en": "I'll shoot",
+     "kana": "アイル シュート"
     }
    ]
   },
   {
    "id": "v-ring",
-   "step": 6,
+   "step": 9,
    "f": [
     "ring",
     "rang",
@@ -3987,6 +7317,10 @@
     {
      "en": "I've rung the bell twice.",
      "ja": "ベルを 2 回鳴らした。"
+    },
+    {
+     "en": "I'll ring the bell.",
+     "ja": "ベルを鳴らします。"
     }
    ],
    "q": [
@@ -4004,12 +7338,17 @@
      "j": "私　もう　（ベルを）鳴らした",
      "en": "I've rung",
      "kana": "アイヴ ラング"
+    },
+    {
+     "j": "私　これから　（ベルを）鳴らす",
+     "en": "I'll ring",
+     "kana": "アイル リング"
     }
    ]
   },
   {
    "id": "v-sink",
-   "step": 6,
+   "step": 9,
    "f": [
     "sink",
     "sank",
@@ -4034,6 +7373,10 @@
     {
      "en": "I've sunk a lot of money into it.",
      "ja": "それに大金をつぎこんだ。"
+    },
+    {
+     "en": "I'll sink into the sofa.",
+     "ja": "ソファに沈みこみます。"
     }
    ],
    "q": [
@@ -4051,12 +7394,17 @@
      "j": "私　もう　沈んだ（沈みこんだ）",
      "en": "I've sunk",
      "kana": "アイヴ サンク"
+    },
+    {
+     "j": "私　これから　沈む（沈みこむ）",
+     "en": "I'll sink",
+     "kana": "アイル スィンク"
     }
    ]
   },
   {
    "id": "v-stick",
-   "step": 6,
+   "step": 9,
    "f": [
     "stick",
     "stuck",
@@ -4081,6 +7429,10 @@
     {
      "en": "I've stuck a note on the door.",
      "ja": "ドアにメモを貼っておいた。"
+    },
+    {
+     "en": "I'll stick it on the wall.",
+     "ja": "壁に貼ります。"
     }
    ],
    "q": [
@@ -4098,12 +7450,17 @@
      "j": "私　もう　貼った",
      "en": "I've stuck",
      "kana": "アイヴ スタック"
+    },
+    {
+     "j": "私　これから　貼る",
+     "en": "I'll stick",
+     "kana": "アイル スティック"
     }
    ]
   },
   {
    "id": "v-hang",
-   "step": 6,
+   "step": 9,
    "f": [
     "hang",
     "hung",
@@ -4128,6 +7485,10 @@
     {
      "en": "I've hung the picture on the wall.",
      "ja": "絵を壁に掛けた。"
+    },
+    {
+     "en": "I'll hang it on the wall.",
+     "ja": "壁に掛けます。"
     }
    ],
    "q": [
@@ -4145,12 +7506,17 @@
      "j": "私　もう　掛けた",
      "en": "I've hung",
      "kana": "アイヴ ハング"
+    },
+    {
+     "j": "私　これから　掛ける",
+     "en": "I'll hang",
+     "kana": "アイル ヘァング"
     }
    ]
   },
   {
    "id": "v-dig",
-   "step": 6,
+   "step": 9,
    "f": [
     "dig",
     "dug",
@@ -4175,6 +7541,10 @@
     {
      "en": "I've dug up some old photos.",
      "ja": "古い写真を掘り出してきた。"
+    },
+    {
+     "en": "I'll dig a hole.",
+     "ja": "穴を掘ります。"
     }
    ],
    "q": [
@@ -4192,12 +7562,17 @@
      "j": "私　もう　掘った",
      "en": "I've dug",
      "kana": "アイヴ ダグ"
+    },
+    {
+     "j": "私　これから　掘る",
+     "en": "I'll dig",
+     "kana": "アイル ディグ"
     }
    ]
   },
   {
    "id": "v-freeze",
-   "step": 6,
+   "step": 9,
    "f": [
     "freeze",
     "froze",
@@ -4222,6 +7597,10 @@
     {
      "en": "I've frozen the leftovers.",
      "ja": "残り物は冷凍してある。"
+    },
+    {
+     "en": "I'll freeze up on stage.",
+     "ja": "舞台で固まってしまいそう。"
     }
    ],
    "q": [
@@ -4239,12 +7618,17 @@
      "j": "私　もう　固まった（凍った）",
      "en": "I've frozen",
      "kana": "アイヴ フロウズン"
+    },
+    {
+     "j": "私　これから　固まる（凍る）",
+     "en": "I'll freeze",
+     "kana": "アイル フリーズ"
     }
    ]
   },
   {
    "id": "v-bend",
-   "step": 6,
+   "step": 9,
    "f": [
     "bend",
     "bent",
@@ -4269,6 +7653,10 @@
     {
      "en": "I've bent the wire.",
      "ja": "針金を曲げた。"
+    },
+    {
+     "en": "I'll bend the rules a little.",
+     "ja": "少しルールを曲げます。"
     }
    ],
    "q": [
@@ -4286,12 +7674,17 @@
      "j": "私　もう　曲げた",
      "en": "I've bent",
      "kana": "アイヴ ベント"
+    },
+    {
+     "j": "私　これから　曲げる",
+     "en": "I'll bend",
+     "kana": "アイル ベンド"
     }
    ]
   },
   {
    "id": "v-deal",
-   "step": 6,
+   "step": 9,
    "f": [
     "deal",
     "dealt",
@@ -4316,6 +7709,10 @@
     {
      "en": "I've dealt with him before.",
      "ja": "彼とは前にやりとりしたことがある。"
+    },
+    {
+     "en": "I'll deal with it.",
+     "ja": "私が対処します。"
     }
    ],
    "q": [
@@ -4333,6 +7730,11 @@
      "j": "私　もう　対処した",
      "en": "I've dealt",
      "kana": "アイヴ デルト"
+    },
+    {
+     "j": "私　これから　対処する",
+     "en": "I'll deal",
+     "kana": "アイル ディール"
     }
    ],
    "note": "「ディールト」ではなく「デルト」。"
