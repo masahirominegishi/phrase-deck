@@ -37,6 +37,19 @@
       <h1>フレーズデッキ</h1>
       <p class="sub">あなたの実話フレーズで覚える単語帳</p>
 
+      <div id="mineBox" class="drill-box">
+        <div class="drill-head">
+          <span class="drill-title">集中して覚えたい単語</span>
+          <span class="drill-count" id="mineCount"></span>
+        </div>
+        <div class="bar"><span id="mineBar" style="width:0%"></span></div>
+        <p class="hint" id="mineHint"></p>
+        <button class="big-btn" id="startMineBtn">集中して覚える</button>
+        <button class="big-btn secondary" id="drillPickBtn">🎯 次のレッスンで使う3文</button>
+        <div id="drillPick"></div>
+        <div id="mineGroups"></div>
+      </div>
+
       <div id="tbBox" class="drill-box tb-box">
         <div class="drill-head">
           <span class="drill-title">📖 教科書（Snapshots）</span>
@@ -61,19 +74,6 @@
         <button class="big-btn secondary" id="yakuMapBtn">🗺 お約束の一覧（12 種類）</button>
         <button class="big-btn secondary" id="replyTodayBtn">会話で使う（今日の 3 話）</button>
         <button class="link-btn" id="replyListBtn">会話の一覧から選ぶ</button>
-      </div>
-
-      <div id="mineBox" class="drill-box">
-        <div class="drill-head">
-          <span class="drill-title">今週のフレーズ</span>
-          <span class="drill-count" id="mineCount"></span>
-        </div>
-        <div class="bar"><span id="mineBar" style="width:0%"></span></div>
-        <p class="hint" id="mineHint"></p>
-        <button class="big-btn" id="startMineBtn">今週のフレーズをやる</button>
-        <button class="big-btn secondary" id="drillPickBtn">🎯 次のレッスンで使う3文</button>
-        <div id="drillPick"></div>
-        <div id="mineGroups"></div>
       </div>
 
       <div id="reviewBox" class="drill-box review-box" hidden>

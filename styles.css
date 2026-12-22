@@ -347,7 +347,7 @@ h2 { font-size: 16px; color: var(--muted); margin: 26px 0 10px; }
 .pick-card .link-btn { margin-top: 10px; }
 .pick-card .hint { margin: 10px 0 0; }
 
-/* ---------- 選んで覚える（今週のフレーズ・選ぶ画面） ---------- */
+/* ---------- 選んで覚える（集中して覚えたい単語・選ぶ画面） ---------- */
 #mineBox .big-btn.secondary { margin-top: 10px; }
 .mine-group {
   display: flex; justify-content: space-between; font-size: 13px;

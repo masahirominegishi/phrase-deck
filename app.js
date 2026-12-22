@@ -45,7 +45,7 @@ const DRILL_KEY = 'phrasedeck.drill.v1';
 const DRILL_GOAL = 3;                  // 卒業に必要な「連続で言えた日数」
 const DRILL_REQUEUE_GAP = 3;           // 言えなかったカードが再登場するまでの枚数
 
-/* ---------- 選んで覚える（今週のフレーズ） ----------
+/* ---------- 選んで覚える（集中して覚えたい単語） ----------
    GABA のレッスン後に、習ったフレーズから覚えたいものだけを選ぶ。
    選ぶのは Mac の Claude と一緒に行い、カードは data/phrases.json に入る。
    選んだカードには picked（選んだ日）が付き、徹底モードと同じ
@@ -82,7 +82,7 @@ let current = null;
 let revealed = false;
 let sessionTheme = null;   // 直近セッションのテーマ
 let drill = {};            // 徹底モードの進捗 { id: {streak, lastDay, done, doneAt} }
-let drillMode = false;     // false | 'mine'（今週のフレーズ） | 'pack'（骨組みパック） | 'review'（卒業ぶんの復習）
+let drillMode = false;     // false | 'mine'（集中して覚えたい単語） | 'pack'（骨組みパック） | 'review'（卒業ぶんの復習）
 let drillPackNo = 0;       // 今やっているパック番号（'pack' セッション用）
 
 /* ---------- 永続化 ---------- */
@@ -352,7 +352,7 @@ function graduatedIds() {
   return ITEMS.filter(it => isDrillItem(it) && drillState(it.id).done).map(it => it.id);
 }
 
-// 今週のフレーズ: 今日クリアすべき文＝まだ卒業しておらず、今日まだ言えていないもの。
+// 集中して覚えたい単語: 今日クリアすべき文＝まだ卒業しておらず、今日まだ言えていないもの。
 function buildMineQueue() {
   const today = todayISO();
   const todo = pickedItems()
@@ -894,7 +894,7 @@ function renderVoiceUI() {
     () => speak('It’s been a while. Have you tried peaches from Yamanashi?');
 }
 
-// ホーム一番上「今週のフレーズ」。骨組みパックの枠（drillBox）は出さない。
+// ホーム一番上「集中して覚えたい単語」。骨組みパックの枠（drillBox）は出さない。
 function renderMineHome() {
   const s = mineSummary();
   const bar = document.getElementById('mineBar');
@@ -905,7 +905,7 @@ function renderMineHome() {
   if (!s.total) {
     document.getElementById('mineCount').textContent = '';
     bar.parentElement.hidden = true;
-    hint.textContent = 'レッスンが終わったら Mac の Claude に「GABA 終わった」と伝えてください。覚えたいフレーズを一緒に選んで、ここに入れます。';
+    hint.textContent = 'GABA のレッスンのたびに、覚えたい単語・フレーズを 5 つほど選んでここに入れます。レッスンが終わったら Mac の Claude に「GABA 終わった」と伝えてください。';
     start.hidden = true; pickBtn.hidden = true;
   } else {
     bar.parentElement.hidden = false;
@@ -919,7 +919,7 @@ function renderMineHome() {
         ? `今日やる分が ${s.remaining} 文あります。3日続けて言えたら卒業です。`
         : `今日の分は終わりました。明日また続きをやりましょう。`;
       start.hidden = false;
-      start.textContent = s.remaining ? `今週のフレーズをやる（今日 ${s.remaining} 文）` : `もう一周する（${s.active} 文）`;
+      start.textContent = s.remaining ? `集中して覚える（今日 ${s.remaining} 文）` : `もう一周する（${s.active} 文）`;
     }
     pickBtn.hidden = !s.active;
   }
