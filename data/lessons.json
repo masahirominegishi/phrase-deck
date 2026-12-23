@@ -1,0 +1,1126 @@
+{
+ "version": 1,
+ "lessons": [
+  {
+   "no": 190,
+   "date": "2026-12-20",
+   "items": [
+    {
+     "id": "gaba-20261220-01",
+     "type": "phrase",
+     "en": [
+      "I compared 10 non-alcohol beers"
+     ],
+     "ja": "ノンアルコールビールを 10 種類、飲み比べた。",
+     "situation_ja": "近況 ─ 飲まない日にやったことを話す。",
+     "theme": "あいさつ・近況",
+     "difficulty": 2,
+     "advice_ja": "compare＝比べる。飲み比べも compare で言える。英語では non-alcoholic beer の形もよく使う。続けて The best one was 〜.（一番よかったのは〜）と足せる。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-02",
+     "type": "phrase",
+     "en": [
+      "Many people drink more than usual at (this time of the year/ the end of the year)",
+      "Many people drink more than usual at this time of the year",
+      "Many people drink more than usual at the end of the year"
+     ],
+     "ja": "この時期（年末）は、いつもより多く飲む人が多い。",
+     "situation_ja": "説明 ─ 忘年会の季節の話。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "more than usual＝いつもより多く。at this time of the year＝この時期。at the end of the year＝年末。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-03",
+     "type": "phrase",
+     "en": [
+      "There is a sandy beach in Odaiba"
+     ],
+     "ja": "お台場には砂浜がある。",
+     "situation_ja": "説明 ─ 住んでいる所の良いところを言う。",
+     "theme": "一般表現",
+     "difficulty": 1,
+     "advice_ja": "sandy beach＝砂浜。There is 〜 in …＝…には〜がある。場所の紹介の出だしに使える。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-04",
+     "type": "phrase",
+     "en": [
+      "The government owns and manages the beach"
+     ],
+     "ja": "その砂浜は行政が持っていて、管理している。",
+     "situation_ja": "説明 ─ 砂浜がだれのものかを言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "own＝所有する。manage＝管理する。owns and manages と 2 つの動詞を and でつなぐ。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-05",
+     "type": "phrase",
+     "en": [
+      "I like being able to have a picnic on/at the beach",
+      "I like being able to have a picnic on the beach",
+      "I like being able to have a picnic at the beach"
+     ],
+     "ja": "砂浜でピクニックができるのが気に入っている。",
+     "situation_ja": "説明 ─ 住んでいる所の好きな点を言う。",
+     "theme": "一般表現",
+     "difficulty": 3,
+     "advice_ja": "I like being able to 〜＝〜できるのが好き。like のあとなので be able to が being able to になる。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-06",
+     "type": "phrase",
+     "en": [
+      "There is no natural shade on the beach"
+     ],
+     "ja": "砂浜には自然の日陰がない。",
+     "situation_ja": "説明 ─ 住んでいる所の悪い点を言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "shade＝日陰。natural shade＝木などの自然の日陰。There is no 〜＝〜がない。続けて So it's very hot in summer. と足せる。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-07",
+     "type": "phrase",
+     "en": [
+      "I've never been to \"A\"",
+      "I've never been to Okinawa"
+     ],
+     "ja": "〜には行ったことがない。",
+     "situation_ja": "会話 ─ 行ったことがあるか聞かれたとき。",
+     "theme": "一般表現",
+     "difficulty": 1,
+     "advice_ja": "I've never been to 〜＝〜に一度も行ったことがない。gone ではなく been を使う。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-08",
+     "type": "phrase",
+     "en": [
+      "I recommend going to some art events in Odaiba"
+     ],
+     "ja": "お台場のアートイベントに行くのをおすすめします。",
+     "situation_ja": "説明 ─ 相手におすすめを伝える。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "recommend のあとは 〜ing（recommend going）。recommend to go とは言わない。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-09",
+     "type": "phrase",
+     "en": [
+      "It's closed for renovations/maintenance",
+      "It's closed for renovations",
+      "It's closed for maintenance"
+     ],
+     "ja": "改装（点検）のため閉まっている。",
+     "situation_ja": "説明 ─ 施設が今やっていない理由を言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "closed for 〜＝〜のため休業。renovations＝改装。maintenance＝点検・整備。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-10",
+     "type": "phrase",
+     "en": [
+      "It's under maintenance"
+     ],
+     "ja": "点検中です。",
+     "situation_ja": "説明 ─ 施設や機械が使えない理由を言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "under maintenance＝点検中・整備中。under construction（工事中）と同じ形。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-11",
+     "type": "phrase",
+     "en": [
+      "Originally, it was a shopping mall"
+     ],
+     "ja": "もともとはショッピングモールだった。",
+     "situation_ja": "説明 ─ 建物の昔の姿を言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "Originally＝もともとは。文の頭に置く。続けて Now it's 〜.（今は〜）と対にすると伝わりやすい。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-12",
+     "type": "phrase",
+     "en": [
+      "It's a shame that the Ferris wheel has gone"
+     ],
+     "ja": "観覧車がなくなってしまって残念だ。",
+     "situation_ja": "会話 ─ なくなったものを惜しむ。",
+     "theme": "一般表現",
+     "difficulty": 3,
+     "advice_ja": "It's a shame that 〜＝〜なのは残念だ（shame はここでは「恥」ではない）。has gone＝なくなってしまった。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-13",
+     "type": "phrase",
+     "en": [
+      "I'm not interested in basketball"
+     ],
+     "ja": "バスケットボールには興味がない。",
+     "situation_ja": "会話 ─ 興味がないことを伝える。",
+     "theme": "一般表現",
+     "difficulty": 1,
+     "advice_ja": "be interested in 〜＝〜に興味がある。not を入れるだけ。少しやわらげるなら I'm not really interested in 〜。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-14",
+     "type": "phrase",
+     "en": [
+      "Someday I want to buy a classic car"
+     ],
+     "ja": "いつかクラシックカーを買いたい。",
+     "situation_ja": "会話 ─ いつかやりたいことを言う。",
+     "theme": "一般表現",
+     "difficulty": 1,
+     "advice_ja": "Someday＝いつか。文の頭に置ける。classic car＝クラシックカー。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-15",
+     "type": "phrase",
+     "en": [
+      "I hate long commutes"
+     ],
+     "ja": "長い通勤は大嫌いだ。",
+     "situation_ja": "会話 ─ 住む場所の話で通勤について言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "commute＝通勤（名詞にも動詞にもなる）。hate＝大嫌い。強すぎるときは I don't like long commutes。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-16",
+     "type": "phrase",
+     "en": [
+      "People who live in Tokyo/ People live in the countryside / People in London",
+      "People who live in Tokyo",
+      "People who live in the countryside",
+      "People in London"
+     ],
+     "ja": "東京に住んでいる人／田舎に住んでいる人／ロンドンの人。",
+     "situation_ja": "説明 ─ 「〜に住んでいる人は」と話し始める。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "People who live in 〜＝〜に住んでいる人。短く People in 〜 でもよい。countryside＝田舎。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-17",
+     "type": "phrase",
+     "en": [
+      "Shinagawa is the nearest hub (to me)",
+      "Shinagawa is the nearest hub",
+      "Shinagawa is the nearest hub to me"
+     ],
+     "ja": "（私にとって）一番近いターミナル駅は品川だ。",
+     "situation_ja": "説明 ─ 交通の便を説明する。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "hub＝交通の中心になる駅。nearest＝一番近い。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-18",
+     "type": "phrase",
+     "en": [
+      "I usually take a bus to Shinagawa"
+     ],
+     "ja": "品川へはたいていバスで行く。",
+     "situation_ja": "説明 ─ ふだんの移動手段を言う。",
+     "theme": "一般表現",
+     "difficulty": 1,
+     "advice_ja": "take a bus to 〜＝〜までバスで行く。usually は動詞の前。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-19",
+     "type": "word",
+     "en": [
+      "Ferris wheel"
+     ],
+     "ja": "観覧車",
+     "situation_ja": "説明 ─ 遊園地やお台場の話。",
+     "theme": "一般表現",
+     "difficulty": 1,
+     "advice_ja": "Ferris は作った人の名前なので大文字で始める。例: There used to be a Ferris wheel in Odaiba.",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    },
+    {
+     "id": "gaba-20261220-20",
+     "type": "word",
+     "en": [
+      "bubble tea"
+     ],
+     "ja": "タピオカミルクティー",
+     "situation_ja": "会話 ─ 飲み物の話。",
+     "theme": "お店・レストラン",
+     "difficulty": 1,
+     "advice_ja": "タピオカの粒を bubble（泡）と呼ぶ。boba tea とも言う。例: My son likes bubble tea.",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#190"
+    }
+   ]
+  },
+  {
+   "no": 189,
+   "date": "2026-12-13",
+   "items": [
+    {
+     "id": "gaba-20261213-01",
+     "type": "phrase",
+     "en": [
+      "I went to Takamatsu for (1 night) 2 days",
+      "I went to Takamatsu for 2 days",
+      "I went to Takamatsu for 1 night"
+     ],
+     "ja": "高松へ（1 泊）2 日で行ってきた。",
+     "situation_ja": "近況 ─ 出張や旅行の長さを言う。",
+     "theme": "高松の暮らし・食",
+     "difficulty": 1,
+     "advice_ja": "for 2 days＝2 日間。1 泊は for 1 night。期間は for で言う。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-02",
+     "type": "phrase",
+     "en": [
+      "I was busy with many tasks"
+     ],
+     "ja": "たくさんの用事で忙しかった。",
+     "situation_ja": "近況 ─ 忙しかった理由を言う。",
+     "theme": "あいさつ・近況",
+     "difficulty": 1,
+     "advice_ja": "be busy with 〜＝〜で忙しい。task＝やること・用事。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-03",
+     "type": "phrase",
+     "en": [
+      "I had a very important meeting about/regarding \"A\"",
+      "I had a very important meeting about the budget",
+      "I had a very important meeting regarding the budget"
+     ],
+     "ja": "〜について、とても大事な会議があった。",
+     "situation_ja": "近況 ─ 仕事の会議の話。",
+     "theme": "魚市場・仕事",
+     "difficulty": 2,
+     "advice_ja": "about も regarding も「〜について」。regarding のほうが硬く、仕事向き。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-04",
+     "type": "phrase",
+     "en": [
+      "Next year, the budget will be bigger, and the conditions will be better"
+     ],
+     "ja": "来年は予算が大きくなり、条件も良くなる。",
+     "situation_ja": "仕事 ─ 来年の見通しを言う。",
+     "theme": "魚市場・仕事",
+     "difficulty": 2,
+     "advice_ja": "budget＝予算。conditions＝条件（複数形で言う）。will be bigger / will be better と比べる形を並べる。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-05",
+     "type": "phrase",
+     "en": [
+      "Using a rental car is cheaper than owning a car"
+     ],
+     "ja": "レンタカーを使うほうが、車を持つより安い。",
+     "situation_ja": "説明 ─ 2 つを比べて理由を言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "Using 〜 is cheaper than owning 〜。〜ing を主語にして比べる。own＝所有する。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-06",
+     "type": "phrase",
+     "en": [
+      "Renting a car is cheaper"
+     ],
+     "ja": "車を借りるほうが安い。",
+     "situation_ja": "説明 ─ 短く結論を言う。",
+     "theme": "一般表現",
+     "difficulty": 1,
+     "advice_ja": "rent＝お金を払って借りる。Renting a car で「車を借りること」。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-07",
+     "type": "phrase",
+     "en": [
+      "We will sell the company car in Tokyo, and use the money to rent an apartment in Takamatsu"
+     ],
+     "ja": "東京の社用車を売って、そのお金で高松にマンションを借りる。",
+     "situation_ja": "仕事 ─ 会社の計画を説明する。",
+     "theme": "魚市場・仕事",
+     "difficulty": 3,
+     "advice_ja": "company car＝社用車。use the money to 〜＝そのお金を〜するのに使う。英語の apartment は日本の賃貸マンションのこと。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-08",
+     "type": "phrase",
+     "en": [
+      "There are 5 available apartments in the building"
+     ],
+     "ja": "その建物には空いている部屋が 5 つある。",
+     "situation_ja": "説明 ─ 物件の空きを言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "available＝空いている・使える。available apartments＝空室。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-09",
+     "type": "phrase",
+     "en": [
+      "2/3 = 2 thirds",
+      "two thirds"
+     ],
+     "ja": "3 分の 2",
+     "situation_ja": "説明 ─ 割合を言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "分子が 2 以上のときは thirds と s が付く。Two thirds of 〜＝〜の 3 分の 2。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-10",
+     "type": "phrase",
+     "en": [
+      "1/3 = 1 third",
+      "one third"
+     ],
+     "ja": "3 分の 1",
+     "situation_ja": "説明 ─ 割合を言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "one third または a third。4 分の 1 は a quarter。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-11",
+     "type": "phrase",
+     "en": [
+      "I've already booked return plane tickets for the next 6 months"
+     ],
+     "ja": "この先 6 か月分の往復の航空券を、もう予約してある。",
+     "situation_ja": "仕事 ─ 出張の手配の話。",
+     "theme": "魚市場・仕事",
+     "difficulty": 3,
+     "advice_ja": "I've already booked＝もう予約した。return ticket＝往復の切符（イギリス式。アメリカでは round-trip ticket）。for the next 6 months＝この先 6 か月分。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-12",
+     "type": "phrase",
+     "en": [
+      "I cannot choose the seats or change the flights"
+     ],
+     "ja": "席を選ぶことも、便を変えることもできない。",
+     "situation_ja": "説明 ─ 安い航空券の決まりを言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "cannot A or B＝A も B もできない。打ち消しのときは and ではなく or を使う。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-13",
+     "type": "phrase",
+     "en": [
+      "I want to renovate the apartment"
+     ],
+     "ja": "その部屋をリフォームしたい。",
+     "situation_ja": "会話 ─ 部屋をどうしたいか言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "renovate＝改装する。日本語の「リフォーム」は英語では renovate。reform は制度を変えるときの言葉。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-14",
+     "type": "phrase",
+     "en": [
+      "We will sell the company car for about 3 million yen"
+     ],
+     "ja": "社用車を 300 万円くらいで売る予定だ。",
+     "situation_ja": "仕事 ─ 売る値段を言う。",
+     "theme": "魚市場・仕事",
+     "difficulty": 2,
+     "advice_ja": "sell 〜 for 値段＝〜をいくらで売る。300 万は 3 million。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-15",
+     "type": "phrase",
+     "en": [
+      "She's a bit strange/weird",
+      "She's a bit strange",
+      "She's a bit weird"
+     ],
+     "ja": "彼女はちょっと変わっている。",
+     "situation_ja": "会話 ─ 人の印象を言う。",
+     "theme": "一人の時間・性格",
+     "difficulty": 1,
+     "advice_ja": "a bit＝ちょっと。weird は strange よりくだけた言い方。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-16",
+     "type": "phrase",
+     "en": [
+      "She's unreliable/ I cannot rely on her",
+      "She's unreliable",
+      "I cannot rely on her"
+     ],
+     "ja": "彼女は当てにならない。／彼女には頼れない。",
+     "situation_ja": "会話 ─ 人が信用できないと言う。",
+     "theme": "一人の時間・性格",
+     "difficulty": 2,
+     "advice_ja": "rely on 〜＝〜に頼る。reliable＝頼りになる。un を付けて unreliable＝当てにならない。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-17",
+     "type": "phrase",
+     "en": [
+      "the entire world"
+     ],
+     "ja": "世界全体・世界じゅう",
+     "situation_ja": "説明 ─ 範囲の広さを強めて言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "entire＝全体の・まるごとの。the whole world とほぼ同じ。例: The entire world knows it.",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-18",
+     "type": "phrase",
+     "en": [
+      "I inherited this vineyard from my father"
+     ],
+     "ja": "このぶどう畑は父から受け継いだ。",
+     "situation_ja": "説明 ─ 親から継いだものの話。",
+     "theme": "一般表現",
+     "difficulty": 3,
+     "advice_ja": "inherit A from B＝B から A を相続する・受け継ぐ。vineyard（ヴィニャード）＝ぶどう畑。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-19",
+     "type": "phrase",
+     "en": [
+      "I need to cut down on (my) drinking",
+      "I need to cut down on drinking",
+      "I need to cut down on my drinking"
+     ],
+     "ja": "お酒を減らさないといけない。",
+     "situation_ja": "会話 ─ 健康や習慣の話。",
+     "theme": "一人の時間・性格",
+     "difficulty": 2,
+     "advice_ja": "cut down on 〜＝〜を減らす。食べ物にも使える（cut down on sugar）。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-20",
+     "type": "phrase",
+     "en": [
+      "My wife always says I should only drink 2 small cans"
+     ],
+     "ja": "妻はいつも「小さい缶 2 本だけにしなさい」と言う。",
+     "situation_ja": "会話 ─ 家でお酒について言われること。",
+     "theme": "一人の時間・性格",
+     "difficulty": 2,
+     "advice_ja": "always says (that) I should 〜＝いつも〜すべきだと言う。only は drink の前に置く。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-21",
+     "type": "phrase",
+     "en": [
+      "I'm worried about my drinking"
+     ],
+     "ja": "自分のお酒の量が心配だ。",
+     "situation_ja": "会話 ─ 気になっていることを打ち明ける。",
+     "theme": "一人の時間・性格",
+     "difficulty": 1,
+     "advice_ja": "be worried about 〜＝〜が心配。my drinking＝自分の飲酒（の習慣）。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-22",
+     "type": "phrase",
+     "en": [
+      "to treat oneself",
+      "treat yourself"
+     ],
+     "ja": "自分にごほうびをあげる",
+     "situation_ja": "会話 ─ がんばった自分に何かするとき。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "treat＝おごる・もてなす。treat myself で自分へのごほうび。Treat yourself!＝たまにはぜいたくしなよ。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-23",
+     "type": "phrase",
+     "en": [
+      "I will treat myself to a nice lunch"
+     ],
+     "ja": "自分へのごほうびに、おいしい昼ごはんを食べる。",
+     "situation_ja": "会話 ─ ごほうびの予定を言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "treat myself to 〜＝自分へのごほうびに〜をする。to のあとに物を置く。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-24",
+     "type": "word",
+     "en": [
+      "rely"
+     ],
+     "ja": "頼る",
+     "situation_ja": "会話 ─ だれかを当てにする・しない。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "rely on 〜 の形で使う。例: I rely on my staff. 過去形は relied。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-25",
+     "type": "word",
+     "en": [
+      "reliable"
+     ],
+     "ja": "頼りになる・信頼できる",
+     "situation_ja": "会話 ─ 人や物を評価する。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "人にも物にも使える（a reliable car）。反対は unreliable。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-26",
+     "type": "word",
+     "en": [
+      "entire"
+     ],
+     "ja": "全体の・まるごとの",
+     "situation_ja": "説明 ─ 「全部」を強めて言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "the entire 〜 の形で使う。例: I spent the entire day at home. whole とほぼ同じ。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    },
+    {
+     "id": "gaba-20261213-27",
+     "type": "word",
+     "en": [
+      "inherit"
+     ],
+     "ja": "相続する・受け継ぐ",
+     "situation_ja": "説明 ─ 親から継いだものの話。",
+     "theme": "一般表現",
+     "difficulty": 3,
+     "advice_ja": "inherit A from B。性格や体質が似たときにも使える。例: He inherited the company from his father.",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#189"
+    }
+   ]
+  },
+  {
+   "no": 188,
+   "date": "2026-12-04",
+   "items": [
+    {
+     "id": "gaba-20261204-01",
+     "type": "phrase",
+     "en": [
+      "I'm busy (on weekdays/ during the week)",
+      "I'm busy on weekdays",
+      "I'm busy during the week"
+     ],
+     "ja": "平日は忙しい。",
+     "situation_ja": "近況 ─ ふだんの生活を言う。",
+     "theme": "あいさつ・近況",
+     "difficulty": 1,
+     "advice_ja": "on weekdays も during the week も「平日は」。週末は on weekends。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-02",
+     "type": "phrase",
+     "en": [
+      "I get tired more easily now that I'm in my 50s"
+     ],
+     "ja": "50 代になって、前より疲れやすくなった。",
+     "situation_ja": "近況 ─ 年齢と体力の話。",
+     "theme": "あいさつ・近況",
+     "difficulty": 3,
+     "advice_ja": "get tired easily＝疲れやすい。now that 〜＝〜になった今は。in my 50s＝50 代で。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-03",
+     "type": "phrase",
+     "en": [
+      "I pretend to be energetic"
+     ],
+     "ja": "元気なふりをしている。",
+     "situation_ja": "近況 ─ 疲れていても人前では、という話。",
+     "theme": "一人の時間・性格",
+     "difficulty": 2,
+     "advice_ja": "pretend to 〜＝〜のふりをする。energetic（エナジェティック）＝元気いっぱいの。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-04",
+     "type": "phrase",
+     "en": [
+      "What time will the test start?"
+     ],
+     "ja": "試験は何時に始まりますか？",
+     "situation_ja": "質問 ─ 相手の予定を詳しく聞く。",
+     "theme": "一般表現",
+     "difficulty": 1,
+     "advice_ja": "What time will 〜 start? で始まる時刻を聞く。What time does the test start? でも同じ。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-05",
+     "type": "phrase",
+     "en": [
+      "How long is the test?"
+     ],
+     "ja": "試験はどのくらいの長さですか？",
+     "situation_ja": "質問 ─ かかる時間を聞く。",
+     "theme": "一般表現",
+     "difficulty": 1,
+     "advice_ja": "How long is 〜?＝〜はどのくらいの長さ？ 映画・会議・フライトにもそのまま使える。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-06",
+     "type": "phrase",
+     "en": [
+      "What kind of test is it?"
+     ],
+     "ja": "どんな試験ですか？",
+     "situation_ja": "質問 ─ 種類を聞いて話を広げる。",
+     "theme": "一般表現",
+     "difficulty": 1,
+     "advice_ja": "What kind of 〜 is it?＝どんな種類の〜？ 相手の話を広げる定番の聞き返し。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-07",
+     "type": "phrase",
+     "en": [
+      "to apply for a job (at a company)",
+      "apply for a job",
+      "apply for a job at a company"
+     ],
+     "ja": "（会社の）仕事に応募する",
+     "situation_ja": "説明 ─ 就職・転職の話。",
+     "theme": "魚市場・仕事",
+     "difficulty": 2,
+     "advice_ja": "apply for 〜＝〜に応募する。会社は at で言う。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-08",
+     "type": "phrase",
+     "en": [
+      "I applied for a job at Sony"
+     ],
+     "ja": "ソニーの仕事に応募した。",
+     "situation_ja": "説明 ─ 就職活動の話。",
+     "theme": "魚市場・仕事",
+     "difficulty": 2,
+     "advice_ja": "apply の過去形は applied。apply for a job at 会社名。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-09",
+     "type": "phrase",
+     "en": [
+      "He passed the JLPT N1 test"
+     ],
+     "ja": "彼は日本語能力試験の N1 に受かった。",
+     "situation_ja": "説明 ─ 人の実力を紹介する。",
+     "theme": "魚市場・仕事",
+     "difficulty": 2,
+     "advice_ja": "pass the test＝試験に受かる。JLPT＝日本語能力試験。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-10",
+     "type": "phrase",
+     "en": [
+      "He was an intern at our company for a week"
+     ],
+     "ja": "彼は 1 週間、うちの会社でインターンをしていた。",
+     "situation_ja": "仕事 ─ 会社に来ていた人の話。",
+     "theme": "魚市場・仕事",
+     "difficulty": 2,
+     "advice_ja": "intern（インターン）は人を指す。at our company＝うちの会社で。for a week＝1 週間。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-11",
+     "type": "phrase",
+     "en": [
+      "to wear/put on makeup",
+      "wear makeup",
+      "put on makeup"
+     ],
+     "ja": "化粧をしている／化粧をする",
+     "situation_ja": "説明 ─ 身じたくの話。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "wear makeup＝化粧をしている状態。put on makeup＝化粧をする動作。服と同じ使い分け。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-12",
+     "type": "phrase",
+     "en": [
+      "Sorry. Would you mind not kicking my seat please?"
+     ],
+     "ja": "すみません。座席を蹴らないでいただけますか？",
+     "situation_ja": "お願い ─ 飛行機や電車で後ろの人に頼む。",
+     "theme": "一般表現",
+     "difficulty": 3,
+     "advice_ja": "Would you mind not 〜ing?＝〜しないでいただけますか。ていねいな頼み方。not は 〜ing の前に置く。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-13",
+     "type": "phrase",
+     "en": [
+      "to make noise"
+     ],
+     "ja": "音を立てる・うるさくする",
+     "situation_ja": "説明 ─ 騒音の話。",
+     "theme": "一般表現",
+     "difficulty": 1,
+     "advice_ja": "make noise＝音を立てる。make a lot of noise＝大きな音を立てる。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-14",
+     "type": "phrase",
+     "en": [
+      "Some teenagers are making a lot of noise"
+     ],
+     "ja": "10 代の子たちが大きな音を立てている。",
+     "situation_ja": "説明 ─ 絵や場面を見て様子を言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "are making＝今している最中。teenagers＝13〜19 歳の若者。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-15",
+     "type": "phrase",
+     "en": [
+      "Could you turn down your music please? My wife is trying to sleep"
+     ],
+     "ja": "音楽の音を下げてもらえますか？ 妻が寝ようとしているので。",
+     "situation_ja": "お願い ─ 近所の人にていねいに頼む。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "turn down＝音を下げる（上げるは turn up）。頼んだあとに理由を一文足すと角が立たない。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-16",
+     "type": "phrase",
+     "en": [
+      "Some teenagers are being noisy/loud",
+      "Some teenagers are being noisy",
+      "Some teenagers are being loud"
+     ],
+     "ja": "10 代の子たちが騒いでいる。",
+     "situation_ja": "説明 ─ 絵や場面を見て様子を言う。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "are being noisy＝今、一時的に騒いでいる。are noisy だと「いつもうるさい」になる。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-17",
+     "type": "phrase",
+     "en": [
+      "I don't mind my son's noise"
+     ],
+     "ja": "息子の出す音は気にならない。",
+     "situation_ja": "会話 ─ 家の中の音の話。",
+     "theme": "一人の時間・性格",
+     "difficulty": 2,
+     "advice_ja": "I don't mind 〜＝〜は気にしない・かまわない。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-18",
+     "type": "phrase",
+     "en": [
+      "He doesn't have/use an sound-proofing in his room",
+      "He doesn't have any sound-proofing in his room",
+      "He doesn't use any sound-proofing in his room"
+     ],
+     "ja": "彼は部屋に防音をしていない。",
+     "situation_ja": "説明 ─ 息子さんの部屋の話。",
+     "theme": "一般表現",
+     "difficulty": 3,
+     "advice_ja": "sound-proofing＝防音（材）。数えない言葉なので、自然なのは any sound-proofing（先生の記録は an になっている）。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-19",
+     "type": "phrase",
+     "en": [
+      "in the evening"
+     ],
+     "ja": "夕方に・晩に",
+     "situation_ja": "説明 ─ 時間帯を言う。",
+     "theme": "一般表現",
+     "difficulty": 1,
+     "advice_ja": "in the morning / in the afternoon / in the evening。夜だけは at night。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-20",
+     "type": "phrase",
+     "en": [
+      "to compare A to/with B",
+      "compare A to B",
+      "compare A with B"
+     ],
+     "ja": "A を B と比べる",
+     "situation_ja": "説明 ─ 2 つを比べる話。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "to でも with でもよい。例: I compared the price with other shops.",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-21",
+     "type": "phrase",
+     "en": [
+      "They are enjoying some wine and chatting about their different lives"
+     ],
+     "ja": "ワインを楽しみながら、それぞれの違う暮らしについておしゃべりしている。",
+     "situation_ja": "説明 ─ 絵の人物の様子を言う。",
+     "theme": "一般表現",
+     "difficulty": 3,
+     "advice_ja": "are enjoying 〜 and chatting about 〜。2 つの動作を and でつなぐ。chat about 〜＝〜について雑談する。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-22",
+     "type": "phrase",
+     "en": [
+      "to be proud of \"A\"",
+      "I'm proud of my son"
+     ],
+     "ja": "〜を誇りに思う",
+     "situation_ja": "会話 ─ 人や自分をほめる。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "be proud of 〜。例: I'm proud of my son.（息子を誇りに思う）。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-23",
+     "type": "word",
+     "en": [
+      "pretend"
+     ],
+     "ja": "ふりをする",
+     "situation_ja": "会話 ─ 本当はそうでないのに、そう見せる。",
+     "theme": "一般表現",
+     "difficulty": 2,
+     "advice_ja": "pretend to 〜 の形で使う。例: I pretended not to see him.（見なかったふりをした）。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    },
+    {
+     "id": "gaba-20261204-24",
+     "type": "word",
+     "en": [
+      "sound-proofing"
+     ],
+     "ja": "防音（材）",
+     "situation_ja": "説明 ─ 部屋の音の話。",
+     "theme": "一般表現",
+     "difficulty": 3,
+     "advice_ja": "soundproof＝防音の（a soundproof room）。数えない言葉。",
+     "related": [],
+     "added": "2026-12-23",
+     "lesson": "#188"
+    }
+   ]
+  }
+ ]
+}

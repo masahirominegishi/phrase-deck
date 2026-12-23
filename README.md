@@ -17,6 +17,7 @@ phrase-deck/
 ├── index.html / app.js / styles.css   # アプリ本体 (素のPWA・ビルド不要)
 ├── manifest.webmanifest / sw.js / icon.svg
 ├── data/phrases.json                  # 空のシード (フレーズは端末内に保存)
+├── data/lessons.json                  # GABA のレッスンで出た単語・フレーズのカード (ここから iPhone で選ぶ)
 ├── data/modals.json                   # 助動詞の反射の問題 (95問)
 ├── data/verbs.json                    # 動詞の 3 つの形 (135 個・9 ステップ・現在/過去/完了/未来)
 ├── data/starts.json                   # 出だしの反射 (193 個・10 ステップ・GABA の記録から)
@@ -37,9 +38,12 @@ GitHub Pages で配信 → iPhone Safari で開く → 共有 →「ホーム画
 > アプリの更新でホーム画面のリンクを消す必要はありません。開くたびに自動で最新コードを取得します。
 
 ### 集中して覚えたい単語（レッスン後に選んで覚える。2026-12-23 に「今週のフレーズ」から改名し、ホームの一番上へ）
-1. レッスン後、Mac の Claude に「GABA 終わった」→ Claude がレッスン記録を取って番号つきで並べる。
-2. 覚えたい番号を返す → Claude がカードを書いて `data/phrases.json` に `picked` 付きで足し、push。
-3. iPhone でアプリを開くと、ホーム一番上「集中して覚えたい単語」に入っている。3日続けて「言えた」で卒業 →「卒業した文の復習」へ。
+1. レッスン後、Mac の Claude に「GABA 終わった」→ Claude が my.gaba.jp からその回の記録を取り、出た単語・フレーズを全部カードにして `data/lessons.json` に足し、push。
+2. iPhone でアプリを開き、ホーム一番上「集中して覚えたい単語」→「＋ レッスンから選ぶ」。レッスンごとに並ぶので、覚えたいものを押す（もう一度押すと外れる）。
+3. 選んだものだけが箱に入る。3日続けて「言えた」で卒業 →「卒業した文の復習」へ。
+- `data/lessons.json` = `{lessons:[{no,date,items:[カード]}]}`。カードの形は phrases.json と同じ（`picked` は書かない）。id は `gaba-YYYYMMDD-NN`、英語の 1 つ目はレッスン記録の一字一句そのまま。公開ファイル。
+- 選んだ印は端末内（`phrasedeck.picks.v1` = id → 選んだ日。バックアップに含む）。選んでいない候補は一覧にもふだんの復習にも出ない。
+- 9/28 に Mac で選んだ 8 文は `data/phrases.json` に `picked` 付きで入っている（そのまま生きている）。
 （計画書: docs/選んで覚える計画.md。骨組みパックはホームから外し、データと卒業記録は残してある）
 
 ### 助動詞の反射（2026-10-08〜）

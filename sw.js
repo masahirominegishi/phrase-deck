@@ -2,7 +2,7 @@
    反映が遅れないよう、ネットワーク優先 + HTTPキャッシュ無視:
    - オンライン時は毎回サーバの最新を取得 (GitHub Pages の 10分キャッシュも回避)
    - オフライン時のみ手元のキャッシュから返す (アプリは動き続ける) */
-const CACHE = 'phrasedeck-v37';
+const CACHE = 'phrasedeck-v38';
 const SHELL = [
   './',
   './index.html',
@@ -11,6 +11,7 @@ const SHELL = [
   './manifest.webmanifest',
   './icon.svg',
   './data/phrases.json',
+  './data/lessons.json',
   './data/modals.json',
   './data/verbs.json',
   './data/starts.json',

@@ -66,6 +66,20 @@ const TB_JA_KEY = 'phrasedeck.tb.showja';      // '1' ならダイアログの�
 function tbShowJa() { try { return localStorage.getItem(TB_JA_KEY) === '1'; } catch { return false; } }
 function pickedItems() { return ITEMS.filter(isPicked); }
 
+/* ---------- レッスンから選ぶ（iPhone で選ぶ画面・2026-12-23〜） ----------
+   GABA のレッスンで出た単語・フレーズは、カードの形で data/lessons.json に入っている
+   （Mac の Claude がレッスンのたびに足す）。ここから押して選んだものだけが
+   「集中して覚えたい単語」に入る。選んだ印は端末内（id → 選んだ日）。 */
+const LESSONS_URL = 'data/lessons.json';
+const PICKS_KEY = 'phrasedeck.picks.v1';
+let LESSONS = [];     // [{ no, date, items: [カード] }]
+let PICKS = {};       // { id: 'YYYY-MM-DD' }
+function loadPicks() {
+  try { PICKS = JSON.parse(localStorage.getItem(PICKS_KEY)) || {}; }
+  catch { PICKS = {}; }
+}
+function savePicks() { localStorage.setItem(PICKS_KEY, JSON.stringify(PICKS)); }
+
 const THEMES = [
   '裁判員の話', '魚市場・仕事', 'お店・レストラン', '高松の暮らし・食',
   '一人の時間・性格', '果物・地方', 'あいさつ・近況', '一般表現',
@@ -158,6 +172,10 @@ async function loadData() {
     seedJson = await res.json();
   } catch { /* オフラインでも DECK だけで動く */ }
   SEED = seedJson.items || [];
+  try {
+    const res = await fetch(LESSONS_URL + '?_=' + Date.now());
+    LESSONS = (await res.json()).lessons || [];
+  } catch { LESSONS = []; }
   loadDeck();
   migrateSeedToDeck();
   rebuildItems();
@@ -186,6 +204,14 @@ function rebuildItems() {
     if (seen.has(it.id)) continue;
     seen.add(it.id);
     ITEMS.push(it);
+  }
+  // レッスンから選んだもの。選んでいない候補は ITEMS に入れない（一覧や復習に混ざらない）。
+  for (const l of LESSONS) {
+    for (const it of l.items || []) {
+      if (!PICKS[it.id] || seen.has(it.id)) continue;
+      seen.add(it.id);
+      ITEMS.push(Object.assign({}, it, { picked: PICKS[it.id] }));
+    }
   }
   BY_ID = {};
   ITEMS.forEach(it => BY_ID[it.id] = it);
@@ -902,17 +928,24 @@ function renderMineHome() {
   const pickBtn = document.getElementById('drillPickBtn');
   const hint = document.getElementById('mineHint');
   document.getElementById('drillPick').innerHTML = '';
+  const lpBtn = document.getElementById('minePickBtn');
+  const candN = LESSONS.reduce((n, l) => n + (l.items || []).length, 0);
+  lpBtn.hidden = !candN;
+  if (candN) {
+    const newest = LESSONS.reduce((a, l) => (!a || l.date > a.date ? l : a), null);
+    lpBtn.textContent = `＋ レッスンから選ぶ（最新 ${shortDay(newest.date)}）`;
+  }
   if (!s.total) {
     document.getElementById('mineCount').textContent = '';
     bar.parentElement.hidden = true;
-    hint.textContent = 'GABA のレッスンのたびに、覚えたい単語・フレーズを 5 つほど選んでここに入れます。レッスンが終わったら Mac の Claude に「GABA 終わった」と伝えてください。';
+    hint.textContent = 'GABA のレッスンのたびに、覚えたい単語・フレーズを 5 つほど選んでここに入れます。下の「レッスンから選ぶ」を押してください。';
     start.hidden = true; pickBtn.hidden = true;
   } else {
     bar.parentElement.hidden = false;
     document.getElementById('mineCount').textContent = `卒業 ${s.done}/${s.total}`;
     bar.style.width = Math.round(s.done / s.total * 100) + '%';
     if (!s.active) {
-      hint.textContent = '選んだものは全部卒業しました。次のレッスンのあとで、また Claude と選んでください。';
+      hint.textContent = '選んだものは全部卒業しました。「レッスンから選ぶ」で、次に覚えたいものを足してください。';
       start.hidden = true;
     } else {
       hint.textContent = s.remaining
@@ -926,6 +959,59 @@ function renderMineHome() {
   document.getElementById('mineGroups').innerHTML = mineGroups().map(g => `
     <div class="mine-group"><span>${esc(shortDay(g.day))} に選んだ ${g.total} 文</span>
       <span class="meta">卒業 ${g.done}</span></div>`).join('');
+}
+
+// レッスンから選ぶ画面。行を押すと選ぶ／もう一度押すと外す。
+function lessonPickedCount(l) { return (l.items || []).filter(it => PICKS[it.id]).length; }
+function openLessonPick() {
+  showView('pickView');
+  renderLessonPick();
+  window.scrollTo(0, 0);
+}
+function renderLessonPick() {
+  const area = document.getElementById('pickArea');
+  const lessons = LESSONS.slice().sort((a, b) => (a.date < b.date ? 1 : -1));
+  if (!lessons.length) {
+    area.innerHTML = '<p class="hint">レッスンの記録が読み込めていません。通信のある場所で開き直してください。</p>';
+    return;
+  }
+  area.innerHTML = lessons.map(l => `
+    <div class="lp-lesson">
+      <div class="lp-head"><span>${esc(shortDay(l.date))} のレッスン（#${esc(String(l.no))}）</span>
+        <span class="meta" data-lp-count="${esc(String(l.no))}"></span></div>
+      ${(l.items || []).map(it => `
+        <button class="lp-row${PICKS[it.id] ? ' on' : ''}" data-id="${esc(it.id)}" data-no="${esc(String(l.no))}">
+          <span class="lp-mark"></span>
+          <span class="lp-text">
+            <span class="lp-en">${it.type === 'word' ? '<span class="lp-word">単語</span>' : ''}${esc(it.en[0])}</span>
+            <span class="lp-ja">${esc(it.ja)}</span>
+          </span>
+        </button>`).join('')}
+    </div>`).join('') + `
+    <div class="lp-foot"><button class="big-btn" id="lpDoneBtn"></button></div>`;
+  area.querySelectorAll('.lp-row').forEach(b => {
+    b.onclick = () => {
+      const id = b.dataset.id;
+      if (PICKS[id]) delete PICKS[id]; else PICKS[id] = todayISO();
+      savePicks();
+      rebuildItems();
+      b.classList.toggle('on', !!PICKS[id]);
+      updateLessonPickCounts();
+    };
+  });
+  document.getElementById('lpDoneBtn').onclick = goHome;
+  updateLessonPickCounts();
+}
+function updateLessonPickCounts() {
+  let all = 0;
+  for (const l of LESSONS) {
+    const n = lessonPickedCount(l);
+    all += n;
+    const el = document.querySelector(`[data-lp-count="${l.no}"]`);
+    if (el) el.textContent = n ? `${n} 個 選んだ` : '';
+  }
+  const done = document.getElementById('lpDoneBtn');
+  if (done) done.textContent = all ? `選び終わった（${all} 個）` : 'ホームへ戻る';
 }
 
 // 卒業した文を貯めておく箱。パックをまたいで、いつでも全部やれる。
@@ -1610,6 +1696,7 @@ function buildBackup() {
     stars: [...STARS],
     daily: daily,
     drill: drill,
+    picks: PICKS,
     modal: mstat,
     verb: vstat,
     start: sstat,
@@ -1652,6 +1739,7 @@ function applyBackup(obj) {
   if (Array.isArray(obj.stars)) { STARS = new Set(obj.stars); saveStars(); }
   if (obj.daily && typeof obj.daily === 'object') { daily = obj.daily; saveDaily(); }
   if (obj.drill && typeof obj.drill === 'object') { drill = obj.drill; saveDrill(); }
+  if (obj.picks && typeof obj.picks === 'object') { PICKS = obj.picks; savePicks(); }
   if (obj.textbook && Array.isArray(obj.textbook.lessons)) { TB = obj.textbook; saveTextbook(); }
   if (obj.tbstat && typeof obj.tbstat === 'object') { tbstat = normTbStat(obj.tbstat); saveTbStat(); }
   if (obj.modal && typeof obj.modal === 'object') { mstat = obj.modal; if (!mstat.items) mstat.items = {}; if (!Array.isArray(mstat.sessions)) mstat.sessions = []; saveModalStat(); }
@@ -3489,6 +3577,7 @@ async function init() {
   loadStars();
   loadDaily();
   loadDrill();
+  loadPicks();
   loadModalStat();
   loadVerbStat();
   loadStartStat();
@@ -3512,6 +3601,7 @@ async function init() {
   document.getElementById('homeBtn').onclick = goHome;
   document.getElementById('startMineBtn').onclick = startMine;
   document.getElementById('drillPickBtn').onclick = renderDrillPick;
+  document.getElementById('minePickBtn').onclick = openLessonPick;
   document.getElementById('startReviewBtn').onclick = startReview;
   document.getElementById('startTodayBtn').onclick = () => startSession(null);
   document.getElementById('goListBtn').onclick = goList;
